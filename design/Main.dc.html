@@ -1,0 +1,312 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+  :root{
+    --bg: oklch(0.969 0.012 72);
+    --surface: oklch(0.995 0.004 75);
+    --surface-2: oklch(0.945 0.016 68);
+    --ink: oklch(0.24 0.02 50);
+    --ink-soft: oklch(0.475 0.022 55);
+    --ink-faint: oklch(0.63 0.018 55);
+    --line: oklch(0.865 0.015 60);
+    --line-soft: oklch(0.915 0.012 62);
+    --accent2: oklch(0.575 0.09 142);
+    --shadow-soft: 0 12px 30px -16px rgba(64,40,20,0.38), 0 2px 8px -3px rgba(64,40,20,0.14);
+    --serif: 'Gowun Batang','Noto Serif KR',serif;
+    --sans: 'Noto Sans KR',-apple-system,BlinkMacSystemFont,'Malgun Gothic',sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{font-family:var(--sans);background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;}
+  a{color:var(--accent);text-decoration:none;}
+  a:hover{color:color-mix(in oklch, var(--accent) 70%, black);}
+  img{display:block;max-width:100%;}
+  button{font-family:inherit;cursor:pointer;border:none;background:none;}
+  input{font-family:inherit;}
+  .card-hover{transition:transform .18s ease, box-shadow .18s ease;}
+  .card-hover:hover{transform:translateY(-3px);box-shadow:var(--shadow-soft);}
+  .chip-hover{transition:border-color .15s ease, color .15s ease;}
+  .chip-hover:hover{border-color:var(--accent) !important;color:var(--accent) !important;}
+  .nav-link:hover{color:var(--accent) !important;}
+  .btn-primary{transition:opacity .15s ease;}
+  .btn-primary:hover{opacity:.87;}
+  .icon-btn:hover{border-color:var(--accent) !important;color:var(--accent) !important;}
+</style>
+</helmet>
+<div style="--accent:{{accent}};background:var(--bg);width:100%;">
+
+  <!-- Header -->
+  <div style="display:flex;align-items:center;justify-content:space-between;padding:22px 60px;border-bottom:1px solid var(--line);background:var(--surface);">
+    <div style="display:flex;align-items:center;gap:10px;">
+      <svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true">
+        <circle cx="19" cy="11" r="7" style="fill:var(--accent);opacity:0.22;"/>
+        <path d="M4 21 L14 9 L24 21" style="stroke:var(--accent);" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="14" cy="9" r="1.8" style="fill:var(--accent);"/>
+      </svg>
+      <span style="font-family:var(--serif);font-size:22px;font-weight:700;color:var(--ink);letter-spacing:-0.01em;">동남구 이야기</span>
+    </div>
+    <nav style="display:flex;align-items:center;gap:34px;">
+      <a href="#" class="nav-link" style="font-size:15px;font-weight:700;color:var(--accent);">홈</a>
+      <a href="#" class="nav-link" style="font-size:15px;font-weight:500;color:var(--ink-soft);">맛집·카페</a>
+      <a href="#" class="nav-link" style="font-size:15px;font-weight:500;color:var(--ink-soft);">관광·나들이</a>
+      <a href="#" class="nav-link" style="font-size:15px;font-weight:500;color:var(--ink-soft);">생활정보</a>
+      <a href="#" class="nav-link" style="font-size:15px;font-weight:500;color:var(--ink-soft);">행사·축제</a>
+      <a href="#" class="nav-link" style="font-size:15px;font-weight:500;color:var(--ink-soft);">동네이야기</a>
+    </nav>
+    <button class="icon-btn" style="display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:999px;border:1px solid var(--line);color:var(--ink-soft);">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.2" y2="16.2"/></svg>
+    </button>
+  </div>
+
+  <!-- Hero -->
+  <div style="max-width:1320px;margin:0 auto;padding:56px 60px;display:grid;grid-template-columns:1fr 0.92fr;gap:56px;align-items:center;">
+    <div style="display:flex;flex-direction:column;align-items:flex-start;">
+      <span style="font-size:13px;font-weight:700;letter-spacing:0.02em;color:color-mix(in oklch, var(--accent) 80%, black);background:color-mix(in oklch, var(--accent) 11%, white);padding:7px 16px;border-radius:999px;">천안시 동남구 지역 정보</span>
+      <h1 style="font-family:var(--serif);font-size:46px;line-height:1.28;font-weight:700;color:var(--ink);margin:20px 0 0;">천안 동남구,<br>골목마다 이야기가 있다</h1>
+      <p style="font-size:17px;line-height:1.65;color:var(--ink-soft);margin:18px 0 0;max-width:440px;">맛집부터 동네 축제까지, 동남구 곳곳의 소식을 가장 가까이서 전합니다.</p>
+
+      <div style="display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 6px 6px 22px;max-width:480px;width:100%;box-shadow:var(--shadow-soft);margin-top:32px;">
+        <span style="color:var(--ink-faint);display:flex;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.2" y2="16.2"/></svg></span>
+        <input type="text" placeholder="궁금한 동네 이야기를 검색해보세요" style="flex:1;border:none;outline:none;background:transparent;font-size:15px;color:var(--ink);padding:9px 0;min-width:0;">
+        <button class="btn-primary" style="background:var(--accent);color:white;border-radius:999px;padding:11px 24px;font-size:14px;font-weight:700;white-space:nowrap;">검색</button>
+      </div>
+
+      <div style="display:flex;gap:10px;margin-top:16px;flex-wrap:wrap;">
+        <span class="chip-hover" style="border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-size:13px;color:var(--ink-soft);background:var(--surface);">신부동</span>
+        <span class="chip-hover" style="border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-size:13px;color:var(--ink-soft);background:var(--surface);">쌍용동</span>
+        <span class="chip-hover" style="border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-size:13px;color:var(--ink-soft);background:var(--surface);">봉명동</span>
+        <span class="chip-hover" style="border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-size:13px;color:var(--ink-soft);background:var(--surface);">#행사</span>
+      </div>
+    </div>
+
+    <div style="position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-soft);aspect-ratio:6/5;">
+      <img src="hero.jpg" alt="천안 동남구의 가을 골목 풍경" style="width:100%;height:100%;object-fit:cover;">
+      <div style="position:absolute;left:16px;bottom:14px;background:rgba(30,20,12,0.55);color:white;font-size:11px;padding:5px 11px;border-radius:999px;">사진: Unsplash</div>
+    </div>
+  </div>
+
+  <!-- Category quick-nav -->
+  <div style="max-width:1320px;margin:16px auto 0;padding:0 60px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;">
+    <a href="#" class="card-hover" style="display:flex;flex-direction:column;gap:14px;padding:24px 20px;background:var(--surface);border:1px solid var(--line);border-radius:16px;">
+      <div style="width:46px;height:46px;border-radius:13px;background:color-mix(in oklch, var(--accent) 12%, white);display:flex;align-items:center;justify-content:center;color:var(--accent);">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h11v6a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V8z"/><path d="M16 9h1.5a2.3 2.3 0 0 1 0 4.6H16"/><path d="M8 3.5c0 1-1 1-1 2s1 1 1 2M12 3.5c0 1-1 1-1 2s1 1 1 2"/></svg>
+      </div>
+      <div>
+        <div style="font-size:16px;font-weight:700;color:var(--ink);">맛집·카페</div>
+        <div style="font-size:13px;color:var(--ink-soft);margin-top:4px;line-height:1.5;">동남구 로컬 맛집과 카페</div>
+      </div>
+    </a>
+    <a href="#" class="card-hover" style="display:flex;flex-direction:column;gap:14px;padding:24px 20px;background:var(--surface);border:1px solid var(--line);border-radius:16px;">
+      <div style="width:46px;height:46px;border-radius:13px;background:color-mix(in oklch, var(--accent) 12%, white);display:flex;align-items:center;justify-content:center;color:var(--accent);">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19 9.5 8l3.2 5.2L15 10l6 9H3z"/><circle cx="8" cy="6" r="1.6"/></svg>
+      </div>
+      <div>
+        <div style="font-size:16px;font-weight:700;color:var(--ink);">관광·나들이</div>
+        <div style="font-size:13px;color:var(--ink-soft);margin-top:4px;line-height:1.5;">가볍게 다녀오는 나들이 코스</div>
+      </div>
+    </a>
+    <a href="#" class="card-hover" style="display:flex;flex-direction:column;gap:14px;padding:24px 20px;background:var(--surface);border:1px solid var(--line);border-radius:16px;">
+      <div style="width:46px;height:46px;border-radius:13px;background:color-mix(in oklch, var(--accent) 12%, white);display:flex;align-items:center;justify-content:center;color:var(--accent);">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 4l8 7.5"/><path d="M6 10v9h12v-9"/><line x1="12" y1="14" x2="12" y2="19"/></svg>
+      </div>
+      <div>
+        <div style="font-size:16px;font-weight:700;color:var(--ink);">생활정보</div>
+        <div style="font-size:13px;color:var(--ink-soft);margin-top:4px;line-height:1.5;">전통시장부터 행정 소식까지</div>
+      </div>
+    </a>
+    <a href="#" class="card-hover" style="display:flex;flex-direction:column;gap:14px;padding:24px 20px;background:var(--surface);border:1px solid var(--line);border-radius:16px;">
+      <div style="width:46px;height:46px;border-radius:13px;background:color-mix(in oklch, var(--accent) 12%, white);display:flex;align-items:center;justify-content:center;color:var(--accent);">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v1.2a1.6 1.6 0 0 0 0 3.1V15a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1.7a1.6 1.6 0 0 0 0-3.1V9z"/><line x1="9" y1="7.5" x2="9" y2="16.5" stroke-dasharray="2 2"/></svg>
+      </div>
+      <div>
+        <div style="font-size:16px;font-weight:700;color:var(--ink);">행사·축제</div>
+        <div style="font-size:13px;color:var(--ink-soft);margin-top:4px;line-height:1.5;">이달의 행사와 축제 일정</div>
+      </div>
+    </a>
+    <a href="#" class="card-hover" style="display:flex;flex-direction:column;gap:14px;padding:24px 20px;background:var(--surface);border:1px solid var(--line);border-radius:16px;">
+      <div style="width:46px;height:46px;border-radius:13px;background:color-mix(in oklch, var(--accent2) 14%, white);display:flex;align-items:center;justify-content:center;color:var(--accent2);">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4V5z"/></svg>
+      </div>
+      <div>
+        <div style="font-size:16px;font-weight:700;color:var(--ink);">동네이야기</div>
+        <div style="font-size:13px;color:var(--ink-soft);margin-top:4px;line-height:1.5;">주민들이 전하는 동네 소식</div>
+      </div>
+    </a>
+  </div>
+
+  <!-- Latest + Sidebar -->
+  <div style="max-width:1320px;margin:0 auto;padding:64px 60px 0;display:grid;grid-template-columns:2fr 1fr;gap:48px;align-items:start;">
+    <div>
+      <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:24px;">
+        <h2 style="font-family:var(--serif);font-size:26px;font-weight:700;color:var(--ink);margin:0;">최신 이야기</h2>
+        <a href="#" style="font-size:14px;font-weight:700;color:var(--ink-soft);display:flex;align-items:center;gap:4px;">전체보기
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 6 15 12 9 18"/></svg>
+        </a>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;">
+        <a href="#" class="card-hover" style="display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;">
+          <div style="width:100%;aspect-ratio:16/10;overflow:hidden;"><img src="cafe.jpg" alt="신부동 카페거리 저녁 풍경" style="width:100%;height:100%;object-fit:cover;"></div>
+          <div style="padding:20px;display:flex;flex-direction:column;gap:10px;">
+            <span style="align-self:flex-start;font-size:12px;font-weight:700;color:color-mix(in oklch, var(--accent) 78%, black);background:color-mix(in oklch, var(--accent) 10%, white);padding:4px 12px;border-radius:999px;">맛집·카페</span>
+            <h3 style="margin:0;font-size:18px;font-weight:700;color:var(--ink);line-height:1.4;">신부동 카페거리, 어디까지 가봤니</h3>
+            <p style="margin:0;font-size:14px;color:var(--ink-soft);line-height:1.6;">좁은 골목 사이사이 들어선 개성 있는 카페들 — 신부동을 천천히 걸어봤습니다.</p>
+            <div style="display:flex;align-items:center;gap:14px;margin-top:4px;font-size:12.5px;color:var(--ink-faint);">
+              <span style="display:flex;align-items:center;gap:5px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="16" rx="2.5"/><line x1="3.5" y1="9.5" x2="20.5" y2="9.5"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/></svg>2026.09.02</span>
+              <span style="display:flex;align-items:center;gap:5px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.8-7 10-7 10 7 10 7-3.8 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>1,204</span>
+            </div>
+          </div>
+        </a>
+        <a href="#" class="card-hover" style="display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;">
+          <div style="width:100%;aspect-ratio:16/10;overflow:hidden;"><img src="market.jpg" alt="봉명동 전통시장 풍경" style="width:100%;height:100%;object-fit:cover;"></div>
+          <div style="padding:20px;display:flex;flex-direction:column;gap:10px;">
+            <span style="align-self:flex-start;font-size:12px;font-weight:700;color:color-mix(in oklch, var(--accent) 78%, black);background:color-mix(in oklch, var(--accent) 10%, white);padding:4px 12px;border-radius:999px;">생활정보</span>
+            <h3 style="margin:0;font-size:18px;font-weight:700;color:var(--ink);line-height:1.4;">봉명동 전통시장 완전정복</h3>
+            <p style="margin:0;font-size:14px;color:var(--ink-soft);line-height:1.6;">제철 먹거리부터 오래된 노포까지, 봉명동 시장을 도는 법을 정리했습니다.</p>
+            <div style="display:flex;align-items:center;gap:14px;margin-top:4px;font-size:12.5px;color:var(--ink-faint);">
+              <span style="display:flex;align-items:center;gap:5px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="16" rx="2.5"/><line x1="3.5" y1="9.5" x2="20.5" y2="9.5"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/></svg>2026.08.29</span>
+              <span style="display:flex;align-items:center;gap:5px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.8-7 10-7 10 7 10 7-3.8 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>892</span>
+            </div>
+          </div>
+        </a>
+        <a href="#" class="card-hover" style="display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;">
+          <div style="width:100%;aspect-ratio:16/10;overflow:hidden;"><img src="festival.jpg" alt="천안 흥타령춤축제 야간 풍경" style="width:100%;height:100%;object-fit:cover;"></div>
+          <div style="padding:20px;display:flex;flex-direction:column;gap:10px;">
+            <span style="align-self:flex-start;font-size:12px;font-weight:700;color:color-mix(in oklch, var(--accent) 78%, black);background:color-mix(in oklch, var(--accent) 10%, white);padding:4px 12px;border-radius:999px;">행사·축제</span>
+            <h3 style="margin:0;font-size:18px;font-weight:700;color:var(--ink);line-height:1.4;">천안 흥타령춤축제 미리보기</h3>
+            <p style="margin:0;font-size:14px;color:var(--ink-soft);line-height:1.6;">올해도 어김없이 찾아오는 천안의 대표 축제, 놓치면 아쉬운 순서만 골랐습니다.</p>
+            <div style="display:flex;align-items:center;gap:14px;margin-top:4px;font-size:12.5px;color:var(--ink-faint);">
+              <span style="display:flex;align-items:center;gap:5px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="16" rx="2.5"/><line x1="3.5" y1="9.5" x2="20.5" y2="9.5"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/></svg>2026.08.25</span>
+              <span style="display:flex;align-items:center;gap:5px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.8-7 10-7 10 7 10 7-3.8 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>2,310</span>
+            </div>
+          </div>
+        </a>
+        <a href="#" class="card-hover" style="display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;">
+          <div style="width:100%;aspect-ratio:16/10;overflow:hidden;"><img src="autumnpark.jpg" alt="쌍용동 나들이 코스 가을 풍경" style="width:100%;height:100%;object-fit:cover;"></div>
+          <div style="padding:20px;display:flex;flex-direction:column;gap:10px;">
+            <span style="align-self:flex-start;font-size:12px;font-weight:700;color:color-mix(in oklch, var(--accent) 78%, black);background:color-mix(in oklch, var(--accent) 10%, white);padding:4px 12px;border-radius:999px;">관광·나들이</span>
+            <h3 style="margin:0;font-size:18px;font-weight:700;color:var(--ink);line-height:1.4;">쌍용동 주말 나들이 코스 5</h3>
+            <p style="margin:0;font-size:14px;color:var(--ink-soft);line-height:1.6;">차 없이도, 반나절이면 충분한 쌍용동 근교 산책 코스를 모았습니다.</p>
+            <div style="display:flex;align-items:center;gap:14px;margin-top:4px;font-size:12.5px;color:var(--ink-faint);">
+              <span style="display:flex;align-items:center;gap:5px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="16" rx="2.5"/><line x1="3.5" y1="9.5" x2="20.5" y2="9.5"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/></svg>2026.08.21</span>
+              <span style="display:flex;align-items:center;gap:5px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.8-7 10-7 10 7 10 7-3.8 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>1,033</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Sidebar -->
+    <div style="display:flex;flex-direction:column;gap:28px;">
+      <div style="background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;">
+        <div style="font-size:16px;font-weight:700;color:var(--ink);margin-bottom:18px;">인기 글 TOP 5</div>
+        <div style="display:flex;flex-direction:column;gap:14px;">
+          <a href="#" style="display:flex;align-items:baseline;gap:12px;">
+            <span style="font-family:var(--serif);font-size:20px;font-weight:700;color:var(--accent);width:24px;flex-shrink:0;">01</span>
+            <span style="font-size:14.5px;color:var(--ink);line-height:1.5;">신부동 카페거리, 어디까지 가봤니</span>
+          </a>
+          <a href="#" style="display:flex;align-items:baseline;gap:12px;">
+            <span style="font-family:var(--serif);font-size:20px;font-weight:700;color:var(--accent);width:24px;flex-shrink:0;">02</span>
+            <span style="font-size:14.5px;color:var(--ink);line-height:1.5;">쌍용동 주말 나들이 코스 5</span>
+          </a>
+          <a href="#" style="display:flex;align-items:baseline;gap:12px;">
+            <span style="font-family:var(--serif);font-size:20px;font-weight:700;color:var(--accent);width:24px;flex-shrink:0;">03</span>
+            <span style="font-size:14.5px;color:var(--ink);line-height:1.5;">봉명동 전통시장 완전정복</span>
+          </a>
+          <a href="#" style="display:flex;align-items:baseline;gap:12px;">
+            <span style="font-family:var(--serif);font-size:20px;font-weight:700;color:var(--accent);width:24px;flex-shrink:0;">04</span>
+            <span style="font-size:14.5px;color:var(--ink);line-height:1.5;">천안 흥타령춤축제 미리보기</span>
+          </a>
+          <a href="#" style="display:flex;align-items:baseline;gap:12px;">
+            <span style="font-family:var(--serif);font-size:20px;font-weight:700;color:var(--accent);width:24px;flex-shrink:0;">05</span>
+            <span style="font-size:14.5px;color:var(--ink);line-height:1.5;">청수동 조용한 동네책방 소개</span>
+          </a>
+        </div>
+      </div>
+
+      <div style="background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;">
+        <div style="font-size:16px;font-weight:700;color:var(--ink);margin-bottom:16px;">동네별로 보기</div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          <span class="chip-hover" style="border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--ink-soft);">신부동</span>
+          <span class="chip-hover" style="border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--ink-soft);">쌍용동</span>
+          <span class="chip-hover" style="border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--ink-soft);">봉명동</span>
+          <span class="chip-hover" style="border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--ink-soft);">청수동</span>
+          <span class="chip-hover" style="border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--ink-soft);">성정동</span>
+          <span class="chip-hover" style="border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--ink-soft);">신방동</span>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:250px;border:1.5px dashed var(--line);border-radius:16px;background:var(--surface-2);color:var(--ink-faint);font-size:13px;">
+        <span style="font-weight:700;letter-spacing:0.03em;">AD</span>
+        <span>광고 영역 (Google AdSense)</span>
+        <span style="font-size:11.5px;">300 × 250</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer style="border-top:1px solid var(--line);background:var(--surface);margin-top:80px;">
+    <div style="max-width:1320px;margin:0 auto;padding:56px 60px 28px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;">
+      <div>
+        <div style="display:flex;align-items:center;gap:9px;">
+          <svg width="24" height="24" viewBox="0 0 30 30" fill="none" aria-hidden="true">
+            <circle cx="19" cy="11" r="7" style="fill:var(--accent);opacity:0.22;"/>
+            <path d="M4 21 L14 9 L24 21" style="stroke:var(--accent);" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="14" cy="9" r="1.8" style="fill:var(--accent);"/>
+          </svg>
+          <span style="font-family:var(--serif);font-size:18px;font-weight:700;color:var(--ink);">동남구 이야기</span>
+        </div>
+        <p style="font-size:13.5px;color:var(--ink-soft);line-height:1.7;margin:14px 0 0;max-width:280px;">천안시 동남구의 맛집, 나들이, 생활정보를 기록하는 지역 정보 블로그입니다.</p>
+      </div>
+      <div>
+        <div style="font-size:13px;font-weight:700;color:var(--ink);margin-bottom:14px;">카테고리</div>
+        <div style="display:flex;flex-direction:column;gap:11px;">
+          <a href="#" style="font-size:14px;color:var(--ink-soft);">맛집·카페</a>
+          <a href="#" style="font-size:14px;color:var(--ink-soft);">관광·나들이</a>
+          <a href="#" style="font-size:14px;color:var(--ink-soft);">생활정보</a>
+          <a href="#" style="font-size:14px;color:var(--ink-soft);">행사·축제</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:13px;font-weight:700;color:var(--ink);margin-bottom:14px;">사이트</div>
+        <div style="display:flex;flex-direction:column;gap:11px;">
+          <a href="#" style="font-size:14px;color:var(--ink-soft);">소개</a>
+          <a href="#" style="font-size:14px;color:var(--ink-soft);">개인정보처리방침</a>
+          <a href="#" style="font-size:14px;color:var(--ink-soft);">이용약관</a>
+          <a href="#" style="font-size:14px;color:var(--ink-soft);">제휴·광고 문의</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:13px;font-weight:700;color:var(--ink);margin-bottom:14px;">동네별로 보기</div>
+        <div style="display:flex;flex-wrap:wrap;gap:7px;">
+          <span style="border:1px solid var(--line-soft);border-radius:999px;padding:5px 12px;font-size:12.5px;color:var(--ink-soft);">신부동</span>
+          <span style="border:1px solid var(--line-soft);border-radius:999px;padding:5px 12px;font-size:12.5px;color:var(--ink-soft);">쌍용동</span>
+          <span style="border:1px solid var(--line-soft);border-radius:999px;padding:5px 12px;font-size:12.5px;color:var(--ink-soft);">봉명동</span>
+        </div>
+      </div>
+    </div>
+    <div style="border-top:1px solid var(--line-soft);padding:20px 60px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+      <span style="font-size:12.5px;color:var(--ink-faint);">© 2026 동남구 이야기. 본 사이트의 정보는 참고용이며 실제와 다를 수 있습니다.</span>
+      <span style="font-size:11.5px;color:var(--ink-faint);">사진: Unsplash — Stacy, Marianne Lariviere, Jacopo Maiarelli, Melanie Magdalena, Johannes Plenio, Adrian Eperjessy</span>
+    </div>
+  </footer>
+
+</div>
+</x-dc>
+<script data-dc-script data-props='{"accent":{"editor":"color","default":"#C1592E","options":["#C1592E","#A8763A","#5B7553","#8C6A4F"]}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { accent: this.props.accent ?? '#C1592E' };
+  }
+}
+</script>
+</body>
+</html>

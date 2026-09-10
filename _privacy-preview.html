@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>천안놀러가 (천안동남구) 개인정보처리방침</title>
+<meta name="description" content="천안놀러가 (천안동남구)의 개인정보 수집·이용·보관 및 광고 쿠키 운영에 관한 안내입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Song+Myung&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ---------- tokens ---------- */
+:root{
+  --paper:#EFE8D8;
+  --paper-2:#E6DBC3;
+  --ink:#2A211A;
+  --ink-soft:#5B4F42;
+  --ink-faint:#8C7F6E;
+  --line:#D9CDB2;
+  --willow:#5C6B42;
+  --willow-deep:#414C30;
+  --willow-pale:#8B9968;
+  --brick:#B54A2C;
+  --brick-deep:#8C3A22;
+  --gold:#B8873A;
+  --paper-rgb:239,232,216;
+  --ink-rgb:42,33,26;
+
+  --display:'Song Myung', 'Nanum Myeongjo', serif;
+  --body:'IBM Plex Sans KR', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
+  --mono:'IBM Plex Mono', ui-monospace, monospace;
+
+  --wrap:1180px;
+}
+
+/* ---------- reset ---------- */
+*,*::before,*::after{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;}
+img{display:block;max-width:100%;}
+h1,h2,h3,p,figure{margin:0;}
+ul{margin:0;padding:0;list-style:none;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;background:none;border:none;color:inherit;}
+input{font-family:inherit;}
+
+:focus-visible{outline:2.5px solid var(--brick);outline-offset:3px;border-radius:2px;}
+
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums;}
+
+/* ---------- layout helpers ---------- */
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 32px;}
+.row{display:flex;align-items:center;}
+.stack{display:flex;flex-direction:column;}
+
+/* ---------- willow signature motif ---------- */
+.willow{position:absolute;top:0;left:6%;width:190px;height:360px;pointer-events:none;z-index:1;}
+.willow svg{width:100%;height:100%;overflow:visible;}
+.willow-stem{fill:none;stroke:var(--willow-deep);stroke-width:2.4;stroke-linecap:round;}
+.willow-branch{fill:none;stroke:var(--willow);stroke-width:1.3;stroke-linecap:round;}
+.willow-tendril{fill:none;stroke:var(--willow);stroke-width:1;stroke-linecap:round;}
+.willow-tendril.pale{stroke:var(--willow-pale);}
+@media (prefers-reduced-motion:no-preference){
+  .willow-sway{animation:sway 7s ease-in-out infinite;transform-origin:100px 4px;}
+  .willow-sway-slow{animation:sway 9s ease-in-out infinite;animation-delay:-2s;transform-origin:100px 4px;}
+}
+@keyframes sway{
+  0%,100%{transform:rotate(-1.6deg);}
+  50%{transform:rotate(1.8deg);}
+}
+
+/* ---------- header ---------- */
+.site-header{position:relative;z-index:20;border-bottom:1px solid var(--line);background:rgba(var(--paper-rgb),0.92);backdrop-filter:blur(6px);}
+.site-header .wrap{height:78px;justify-content:space-between;}
+.brand{gap:10px;font-family:var(--display);font-size:21px;color:var(--ink);}
+.brand svg{flex-shrink:0;}
+.nav-links{gap:30px;}
+.nav-links a{font-size:14.5px;color:var(--ink-soft);white-space:nowrap;}
+.nav-links a[aria-current="page"]{color:var(--brick);font-weight:600;}
+.nav-links a:hover{color:var(--brick);}
+.header-actions{gap:14px;}
+.icon-btn{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);color:var(--ink-soft);}
+.icon-btn:hover{border-color:var(--brick);color:var(--brick);}
+.menu-toggle{display:none;}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:clip;padding:96px 0 88px;}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr 0.8fr;gap:40px;align-items:end;}
+.hero-copy{padding-left:96px;opacity:0;transform:translateY(14px);animation:rise .9s cubic-bezier(.2,.7,.2,1) .15s forwards;}
+@media (prefers-reduced-motion:reduce){.hero-copy{opacity:1;transform:none;animation:none;}}
+@keyframes rise{to{opacity:1;transform:translateY(0);}}
+.eyebrow{display:inline-block;font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;color:var(--willow-deep);background:rgba(92,107,66,0.12);padding:6px 14px;border-radius:3px;}
+.hero h1{font-family:var(--display);font-size:clamp(38px,5.6vw,64px);line-height:1.22;color:var(--ink);margin:22px 0 0;letter-spacing:-0.01em;}
+.hero h1 em{font-style:normal;color:var(--brick);}
+.hero-sub{font-size:17px;color:var(--ink-soft);margin:20px 0 0;max-width:420px;line-height:1.75;}
+.search{margin-top:34px;display:flex;align-items:center;gap:10px;background:var(--paper);border:1.5px solid var(--ink);border-radius:2px;padding:5px 5px 5px 20px;max-width:460px;box-shadow:5px 5px 0 var(--line);}
+.search input{flex:1;border:none;outline:none;background:transparent;font-size:15px;color:var(--ink);padding:10px 0;min-width:0;}
+.search input::placeholder{color:var(--ink-faint);}
+.search button{background:var(--brick);color:var(--paper);border-radius:1px;padding:12px 24px;font-size:14px;font-weight:600;white-space:nowrap;transition:background .15s ease;}
+.search button:hover{background:var(--brick-deep);}
+.quick-tags{gap:9px;margin-top:18px;flex-wrap:wrap;}
+.chip{border:1px solid var(--line);border-radius:2px;padding:6px 14px;font-size:13px;color:var(--ink-soft);transition:border-color .15s ease,color .15s ease;}
+.chip:hover{border-color:var(--brick);color:var(--brick);}
+
+.hero-photo{position:relative;z-index:2;justify-self:end;width:88%;aspect-ratio:4/5;border:1.5px solid var(--ink);border-radius:1px;overflow:hidden;box-shadow:10px 10px 0 rgba(var(--ink-rgb),0.08);}
+.hero-photo img{width:100%;height:100%;object-fit:cover;}
+.hero-photo figcaption{position:absolute;left:0;right:0;bottom:0;background:rgba(42,33,26,0.65);color:var(--paper);font-size:11px;padding:6px 12px;}
+
+/* ---------- divider ---------- */
+.divider{display:flex;align-items:center;justify-content:center;gap:14px;padding:8px 0;color:var(--willow);opacity:.75;}
+.divider .line{height:1px;flex:1;max-width:220px;background:var(--line);}
+
+/* ---------- category tiles ---------- */
+.tiles{padding:44px 0 8px;}
+.tile-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;}
+.tile{display:flex;flex-direction:column;gap:14px;padding:22px 18px;border:1px solid var(--line);border-radius:2px;transition:border-color .15s ease,transform .15s ease;}
+.tile:hover{border-color:var(--willow);transform:translateY(-2px);}
+@media (prefers-reduced-motion:reduce){.tile:hover{transform:none;}}
+.tile-icon{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--willow-deep);background:rgba(92,107,66,0.12);}
+.tile-title{font-size:15.5px;font-weight:600;color:var(--ink);}
+.tile-desc{font-size:12.5px;color:var(--ink-faint);line-height:1.5;margin-top:2px;}
+
+/* ---------- main grid ---------- */
+.main-grid{padding:56px 0 0;display:grid;grid-template-columns:2fr 1fr;gap:56px;align-items:start;}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:22px;}
+.section-head h2{font-family:var(--display);font-size:26px;color:var(--ink);}
+.see-all{font-size:13.5px;color:var(--ink-soft);font-weight:500;}
+.see-all:hover{color:var(--brick);}
+
+.card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:2px;overflow:hidden;transition:transform .15s ease,box-shadow .15s ease;}
+.card:hover{transform:translateY(-3px);box-shadow:8px 10px 0 rgba(var(--ink-rgb),0.06);}
+@media (prefers-reduced-motion:reduce){.card:hover{transform:none;}}
+.card-media{width:100%;aspect-ratio:16/10;overflow:hidden;}
+.card-media img{width:100%;height:100%;object-fit:cover;}
+.card-body{padding:18px;display:flex;flex-direction:column;gap:9px;}
+.tag{align-self:flex-start;font-size:11.5px;font-weight:600;color:var(--willow-deep);background:rgba(92,107,66,0.12);padding:3px 11px;border-radius:2px;}
+.tag.brick{color:var(--brick-deep);background:rgba(181,74,44,0.1);}
+.card h3{font-size:17.5px;font-weight:600;color:var(--ink);line-height:1.4;}
+.card p{font-size:13.5px;color:var(--ink-soft);line-height:1.6;}
+.meta{display:flex;gap:13px;margin-top:2px;font-size:12px;color:var(--ink-faint);}
+.meta span{display:flex;align-items:center;gap:5px;}
+
+/* ---------- sidebar ---------- */
+.side-box{border:1px solid var(--line);border-radius:2px;padding:22px;}
+.side-box + .side-box{margin-top:24px;}
+.side-title{font-size:13px;font-weight:700;letter-spacing:.03em;color:var(--ink-faint);text-transform:uppercase;margin-bottom:16px;}
+.rank-list{display:flex;flex-direction:column;gap:13px;}
+.rank-list li{display:flex;align-items:baseline;gap:12px;}
+.rank-list a{font-size:14px;color:var(--ink);line-height:1.5;}
+.rank-list a:hover{color:var(--brick);}
+.rank-num{font-family:var(--mono);font-size:13px;color:var(--brick);width:18px;flex-shrink:0;}
+.dong-tags{display:flex;flex-wrap:wrap;gap:8px;}
+.ad-slot{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:250px;border:1.5px dashed var(--line);color:var(--ink-faint);font-size:12.5px;background:var(--paper-2);}
+
+/* ---------- pull note ---------- */
+.note{margin-top:56px;padding:30px 8px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);display:flex;flex-direction:column;gap:10px;}
+.note p{font-family:var(--display);font-size:19px;color:var(--ink-soft);line-height:1.7;}
+.note span{font-family:var(--mono);font-size:11.5px;color:var(--ink-faint);letter-spacing:.04em;}
+
+/* ---------- simple page hero (about / privacy / other content pages) ---------- */
+.page-hero{padding:64px 0 40px;border-bottom:1px solid var(--line);}
+.page-hero .eyebrow{margin-bottom:18px;}
+.page-hero h1{font-family:var(--display);font-size:clamp(28px,4.2vw,42px);color:var(--ink);margin:0;letter-spacing:-0.01em;}
+.page-hero p{font-size:15.5px;color:var(--ink-soft);margin:16px 0 0;max-width:560px;line-height:1.75;}
+
+/* ---------- content page (about, etc.) ---------- */
+.content-page{padding:52px 0 100px;max-width:720px;}
+.content-page section{margin-bottom:46px;}
+.content-page section:last-child{margin-bottom:0;}
+.content-page h2{font-family:var(--display);font-size:22px;color:var(--ink);margin:0 0 14px;}
+.content-page p{font-size:15.5px;color:var(--ink-soft);line-height:1.85;margin:0 0 14px;}
+.content-page p:last-child{margin-bottom:0;}
+.content-page .check-list{display:flex;flex-direction:column;gap:10px;margin-top:4px;}
+.content-page .check-list li{display:flex;gap:10px;font-size:15px;color:var(--ink-soft);line-height:1.6;}
+.content-page .check-list .tag{margin-top:2px;flex-shrink:0;}
+.contact-box{border:1px solid var(--line);border-radius:2px;padding:26px 28px;margin-top:6px;}
+.contact-box a{color:var(--brick);font-weight:600;}
+.contact-box a:hover{color:var(--brick-deep);}
+
+/* ---------- legal document (privacy policy, terms, etc.) ---------- */
+.legal{padding:52px 0 100px;max-width:760px;}
+.legal .updated{font-family:var(--mono);font-size:12.5px;color:var(--ink-faint);margin-bottom:36px;}
+.legal article{margin-bottom:34px;}
+.legal article:last-child{margin-bottom:0;}
+.legal h2{font-size:16.5px;font-weight:700;color:var(--ink);margin:0 0 10px;}
+.legal p{font-size:14.5px;color:var(--ink-soft);line-height:1.85;margin:0 0 10px;}
+.legal p:last-child{margin-bottom:0;}
+.legal ul{margin:0 0 10px;padding-left:0;}
+.legal li{font-size:14.5px;color:var(--ink-soft);line-height:1.85;padding-left:16px;position:relative;}
+.legal li::before{content:"–";position:absolute;left:0;color:var(--ink-faint);}
+.legal table{width:100%;border-collapse:collapse;margin:14px 0 18px;font-size:13.5px;}
+.legal th,.legal td{border:1px solid var(--line);padding:10px 12px;text-align:left;color:var(--ink-soft);vertical-align:top;}
+.legal th{background:var(--paper-2);color:var(--ink);font-weight:600;width:26%;}
+.legal .placeholder{color:var(--brick-deep);background:rgba(181,74,44,0.08);padding:1px 5px;border-radius:2px;}
+
+/* ---------- footer ---------- */
+.site-footer{margin-top:88px;border-top:1px solid var(--line);}
+.footer-grid{padding:52px 0 26px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px;}
+.footer-desc{font-size:13px;color:var(--ink-soft);line-height:1.7;margin-top:12px;max-width:260px;}
+.footer-head{font-size:12.5px;font-weight:700;color:var(--ink);margin-bottom:13px;}
+.footer-links{display:flex;flex-direction:column;gap:10px;}
+.footer-links a{font-size:13.5px;color:var(--ink-soft);}
+.footer-links a:hover{color:var(--brick);}
+.footer-bottom{border-top:1px solid var(--line);padding:18px 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--ink-faint);}
+
+/* ---------- responsive ---------- */
+@media (max-width:980px){
+  .tile-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
+  .main-grid{grid-template-columns:1fr;}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr;}
+  .footer-grid > div:nth-child(4){display:none;}
+}
+@media (max-width:760px){
+  .nav-links{position:fixed;inset:78px 0 auto 0;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:0;padding:8px 0;transform:translateY(-8px);opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease;}
+  .nav-links[data-open="true"]{opacity:1;transform:translateY(0);pointer-events:auto;}
+  .nav-links a{width:100%;padding:14px 32px;border-bottom:1px solid var(--line);}
+  .menu-toggle{display:flex;}
+  .hero{padding:56px 0 60px;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-copy{padding-left:0;}
+  .willow{left:-10px;width:137px;height:260px;opacity:.85;}
+  .hero-photo{justify-self:stretch;width:100%;margin-top:36px;aspect-ratio:16/10;}
+  .tile-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .card-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:28px;}
+  .footer-grid > div:first-child{grid-column:1 / -1;}
+  .legal table,.legal thead,.legal tbody,.legal th,.legal td,.legal tr{display:block;}
+  .legal th{width:auto;border-bottom:none;}
+  .legal td{border-top:none;margin-bottom:10px;}
+}
+@media (max-width:480px){
+  .wrap{padding:0 20px;}
+  .tile-grid{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap row">
+    <a href="index.html" class="brand row">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+        <path d="M13,2 C11,7 15,10 12,15 C10,18 13,21 11,24" stroke="#5C6B42" stroke-width="2" stroke-linecap="round" fill="none"/>
+        <path d="M12,8 C16,10 18,14 17,18" stroke="#5C6B42" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+        <path d="M11,15 C7,17 5,20 7,24" stroke="#5C6B42" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+      </svg>
+      천안놀러가 <span class="brand-sub">(천안동남구)</span>
+    </a>
+    <nav class="nav-links row" id="navLinks">
+      <a href="index.html">홈</a>
+      <a href="#">맛집·카페</a>
+      <a href="#">관광·나들이</a>
+      <a href="#">생활정보</a>
+      <a href="#">행사·축제</a>
+      <a href="#">동네이야기</a>
+    </nav>
+    <div class="header-actions row">
+      <button class="icon-btn" aria-label="검색 열기">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.2" y2="16.2"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navLinks">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow">PRIVACY POLICY</span>
+      <h1>개인정보처리방침</h1>
+      <p>천안놀러가 (천안동남구)가 이용자의 개인정보를 어떻게 수집하고, 이용하고, 보호하는지 안내합니다.</p>
+    </div>
+  </section>
+
+  <div class="wrap legal">
+    <div class="updated">최종 수정일 · 2026.09.05</div>
+
+    <article>
+      <h2>제1조 (목적)</h2>
+      <p>&ldquo;천안놀러가 (천안동남구)&rdquo;(이하 &ldquo;사이트&rdquo;, 운영자: 애드블스)는 이용자의 개인정보를 소중히 다루며, 「개인정보 보호법」 등 관련 법령을 준수하기 위하여 다음과 같이 개인정보처리방침을 수립·공개합니다.</p>
+    </article>
+
+    <article>
+      <h2>제2조 (수집하는 개인정보의 항목 및 수집 방법)</h2>
+      <p>사이트는 별도의 회원가입 절차 없이 콘텐츠를 제공하며, 다음의 경우에 한해 개인정보를 수집합니다.</p>
+      <ul>
+        <li>댓글 작성 시: 닉네임, 이메일 주소(선택), IP 주소, 작성일시</li>
+        <li>문의하기 이용 시: 이메일 주소, 문의 내용</li>
+        <li>사이트 이용 과정에서 자동으로 생성·수집되는 정보: 접속 로그, 쿠키, 방문 기록, 이용 기기 및 브라우저 정보, 광고 식별자</li>
+      </ul>
+    </article>
+
+    <article>
+      <h2>제3조 (개인정보의 수집 및 이용 목적)</h2>
+      <ul>
+        <li>댓글 관리 및 스팸·악성 게시물 방지</li>
+        <li>문의 응대 및 민원 처리</li>
+        <li>서비스 품질 개선을 위한 통계 분석</li>
+        <li>맞춤형 광고 게재 (제8조 참고)</li>
+      </ul>
+    </article>
+
+    <article>
+      <h2>제4조 (개인정보의 보유 및 이용 기간)</h2>
+      <p>이용자의 개인정보는 원칙적으로 수집·이용 목적이 달성되면 지체 없이 파기합니다. 다만 관계 법령에 따라 보존할 필요가 있는 경우, 해당 법령에서 정한 기간 동안 보관합니다.</p>
+      <table>
+        <tr><th>보존 항목</th><td>표시·광고에 관한 기록</td></tr>
+        <tr><th>보존 근거</th><td>전자상거래 등에서의 소비자보호에 관한 법률</td></tr>
+        <tr><th>보존 기간</th><td>6개월</td></tr>
+      </table>
+      <table>
+        <tr><th>보존 항목</th><td>소비자의 불만 또는 분쟁처리에 관한 기록</td></tr>
+        <tr><th>보존 근거</th><td>전자상거래 등에서의 소비자보호에 관한 법률</td></tr>
+        <tr><th>보존 기간</th><td>3년</td></tr>
+      </table>
+      <table>
+        <tr><th>보존 항목</th><td>접속에 관한 기록(로그인 기록)</td></tr>
+        <tr><th>보존 근거</th><td>통신비밀보호법</td></tr>
+        <tr><th>보존 기간</th><td>3개월</td></tr>
+      </table>
+    </article>
+
+    <article>
+      <h2>제5조 (개인정보의 제3자 제공)</h2>
+      <p>사이트는 이용자의 개인정보를 원칙적으로 외부에 제공하지 않습니다. 다만 이용자가 사전에 동의한 경우, 또는 법령의 규정에 의한 경우는 예외로 합니다.</p>
+    </article>
+
+    <article>
+      <h2>제6조 (개인정보 처리의 위탁)</h2>
+      <p>사이트는 서비스 운영을 위해 아래와 같이 개인정보 처리 업무를 외부 업체에 위탁하고 있습니다.</p>
+      <table>
+        <tr><th>수탁업체</th><td>Google LLC</td></tr>
+        <tr><th>위탁 업무</th><td>웹사이트 방문 통계 분석(Google Analytics 등), 맞춤형 광고 게재(Google 애드센스)</td></tr>
+      </table>
+      <table>
+        <tr><th>수탁업체</th><td class="placeholder">[호스팅·서버 업체명을 입력하세요]</td></tr>
+        <tr><th>위탁 업무</th><td>웹사이트 호스팅 및 서버 운영</td></tr>
+      </table>
+    </article>
+
+    <article>
+      <h2>제7조 (이용자 및 법정대리인의 권리와 그 행사방법)</h2>
+      <p>이용자는 언제든지 자신의 개인정보에 대해 열람, 정정, 삭제, 처리정지를 요구할 수 있습니다. 권리 행사는 제11조의 개인정보 보호책임자에게 서면, 전화, 이메일 등을 통해 하실 수 있으며, 사이트는 이에 대해 지체 없이 필요한 조치를 취합니다.</p>
+    </article>
+
+    <article>
+      <h2>제8조 (쿠키의 운영 및 광고 서비스 안내)</h2>
+      <p>사이트는 이용자에게 맞춤화된 서비스를 제공하기 위해 쿠키(cookie)를 사용합니다. 쿠키란 웹사이트를 운영하는 서버가 이용자의 브라우저에 보내는 소량의 정보이며, 이용자의 기기에 저장됩니다.</p>
+      <p>사이트는 Google을 포함한 제3자 광고 서비스 제공업체를 통해 광고를 게재합니다. 이들 광고 제공업체는 이용자의 관심에 맞는 광고를 제공하기 위해 쿠키를 사용하여 사이트 및 다른 웹사이트 방문 정보를 수집할 수 있습니다.</p>
+      <p>이용자는 웹브라우저 설정에서 쿠키 저장을 거부하거나 삭제할 수 있습니다(예: 크롬 → 설정 → 개인정보 및 보안 → 쿠키 및 기타 사이트 데이터). 다만 쿠키 저장을 거부할 경우 일부 서비스 이용에 어려움이 발생할 수 있습니다.</p>
+      <p>Google의 광고 쿠키 사용 및 맞춤 광고 거부 방법은 아래에서 확인하실 수 있습니다.</p>
+      <ul>
+        <li>Google 광고 설정 — adssettings.google.com</li>
+        <li>Google 개인정보처리방침 — policies.google.com/privacy</li>
+        <li>온라인 맞춤 광고 옵트아웃 — aboutads.info/choices</li>
+      </ul>
+    </article>
+
+    <article>
+      <h2>제9조 (개인정보의 파기절차 및 방법)</h2>
+      <p>사이트는 개인정보 수집 및 이용 목적이 달성된 후에는 해당 정보를 지체 없이 파기합니다. 전자적 파일 형태의 정보는 복구할 수 없는 기술적 방법으로 삭제하며, 종이 문서에 기록된 정보는 분쇄하거나 소각합니다.</p>
+    </article>
+
+    <article>
+      <h2>제10조 (개인정보의 안전성 확보조치)</h2>
+      <ul>
+        <li>개인정보에 대한 접근 권한의 관리 및 최소화</li>
+        <li>개인정보를 저장하는 시스템에 대한 접근 통제</li>
+        <li>개인정보 처리 현황에 대한 정기적인 자체 점검</li>
+      </ul>
+    </article>
+
+    <article>
+      <h2>제11조 (개인정보 보호책임자)</h2>
+      <p>사이트는 개인정보 처리에 관한 업무를 총괄하여 책임지고, 이용자의 불만 처리 및 피해 구제를 위해 아래와 같이 개인정보 보호책임자를 지정하고 있습니다.</p>
+      <table>
+        <tr><th>운영자(회사명)</th><td>애드블스</td></tr>
+        <tr><th>성명</th><td>박서희</td></tr>
+        <tr><th>이메일</th><td>psaksg@gmail.com</td></tr>
+      </table>
+    </article>
+
+    <article>
+      <h2>제12조 (권익침해 구제방법)</h2>
+      <p>개인정보 침해에 대한 신고나 상담이 필요하신 경우, 아래 기관에 문의하실 수 있습니다.</p>
+      <ul>
+        <li>개인정보침해신고센터 — 국번없이 118 (privacy.kisa.or.kr)</li>
+        <li>개인정보분쟁조정위원회 — 1833-6972 (www.kopico.go.kr)</li>
+        <li>대검찰청 사이버범죄수사단 — 국번없이 1301 (spo.go.kr)</li>
+        <li>경찰청 사이버수사국 — 국번없이 182 (ecrm.cyber.go.kr)</li>
+      </ul>
+    </article>
+
+    <article>
+      <h2>부칙</h2>
+      <p>이 개인정보처리방침은 2026.09.05부터 적용됩니다.</p>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a href="index.html" class="brand row">
+        <svg width="22" height="22" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+          <path d="M13,2 C11,7 15,10 12,15 C10,18 13,21 11,24" stroke="#5C6B42" stroke-width="2" stroke-linecap="round" fill="none"/>
+        </svg>
+        천안놀러가 <span class="brand-sub">(천안동남구)</span>
+      </a>
+      <p class="footer-desc">천안시 동남구를 중심으로 가볼만한곳, 추천 숙소, 맛집, 놀거리를 기록하는 로컬 여행 가이드입니다.</p>
+    </div>
+    <div>
+      <div class="footer-head">카테고리</div>
+      <div class="footer-links">
+        <a href="#">맛집·카페</a>
+        <a href="#">관광·나들이</a>
+        <a href="#">생활정보</a>
+        <a href="#">행사·축제</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-head">사이트</div>
+      <div class="footer-links">
+        <a href="about.html">소개</a>
+        <a href="privacy.html">개인정보처리방침</a>
+        <a href="#">제휴·광고 문의</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-head">동네별로 보기</div>
+      <div class="footer-links">
+        <a href="#">신부동</a>
+        <a href="#">쌍용동</a>
+        <a href="#">봉명동</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 천안놀러가 (천안동남구). 본 사이트의 정보는 참고용이며 실제와 다를 수 있습니다.</span>
+  </div>
+</footer>
+
+<script>
+var btn = document.getElementById('menuToggle');
+var nav = document.getElementById('navLinks');
+if (btn && nav) {
+  btn.addEventListener('click', function(){
+    var open = nav.getAttribute('data-open') === 'true';
+    nav.setAttribute('data-open', String(!open));
+    btn.setAttribute('aria-expanded', String(!open));
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.setAttribute('data-open', 'false');
+      btn.setAttribute('aria-expanded', 'false');
+    });
+  });
+}
+
+</script>
+</body>
+</html>

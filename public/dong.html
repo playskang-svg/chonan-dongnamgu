@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>천안 동네별 가볼만한곳·맛집·숙소 Tree 가이드 | 천안놀러가</title>
+<meta name="description" content="불당동, 신방동, 신부동, 성성동, 청당동 등 천안 전 지역 32개 동·읍·면의 가볼만한곳, 로컬 맛집, 추천 숙소, 생활 상권을 Tree 액자식 구조로 한눈에 비교 탐색하세요.">
+<link rel="canonical" href="https://chonan-dongnamgu.noluga.com/dong">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="천안놀러가 (천안동남구)">
+<meta property="og:title" content="천안 동네별 가볼만한곳·맛집·숙소 Tree 가이드 | 천안놀러가">
+<meta property="og:description" content="천안 32개 동·읍·면의 가볼만한곳, 네이버 평점 맛집, 추천 숙소, 생활 상권 Tree 액자식 안내.">
+<meta property="og:url" content="https://chonan-dongnamgu.noluga.com/dong">
+<meta property="og:image" content="https://chonan-dongnamgu.noluga.com/assets/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Song+Myung&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap row">
+    <a href="/" class="brand row">
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+        <path d="M13,2 C11,7 15,10 12,15 C10,18 13,21 11,24" stroke="#5C6B42" stroke-width="2" stroke-linecap="round" fill="none"/>
+        <path d="M12,8 C16,10 18,14 17,18" stroke="#5C6B42" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+        <path d="M11,15 C7,17 5,20 7,24" stroke="#5C6B42" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+      </svg>
+      천안놀러가 <span class="brand-sub">(천안동남구)</span>
+    </a>
+    <nav class="nav-links row" id="navLinks">
+      <a href="/">홈</a>
+      <a href="/stay">숙소·호텔</a>
+      <a href="/travel">가볼만한곳</a>
+      <a href="/food">맛집·카페</a>
+      <a href="/life">생활·상권</a>
+      <a href="/events">축제·행사</a>
+    </nav>
+    <div class="header-actions row">
+      <button class="icon-btn" aria-label="검색 열기">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.2" y2="16.2"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navLinks">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Tree 계층 브레드크럼 -->
+  <div class="wrap">
+    <div class="tree-breadcrumb" id="treeBreadcrumb">
+      <a href="/" style="color:var(--ink);text-decoration:none;">천안시</a>
+      <span class="tree-sep">›</span>
+      <span id="bcDistrict">동남구</span>
+      <span class="tree-sep">›</span>
+      <span class="tree-current" id="bcDong">신방동</span>
+      <span class="tree-sep">›</span>
+      <span style="color:var(--ink-faint);">Tree 액자식 로컬 가이드</span>
+    </div>
+  </div>
+
+  <div class="wrap main-grid" style="padding-top:4px;">
+    <div>
+      <!-- [외부 액자] 선택된 동 정보 컨테이너 -->
+      <div class="dong-tree-frame" id="dongTreeFrame">
+        <div class="dong-tree-header">
+          <div class="dong-tree-badge-row">
+            <span class="dong-district-badge dongnam" id="dongBadge">동남구 도심·명소</span>
+            <span class="chip" style="font-size:11.5px;background:rgba(var(--paper-rgb),0.8);border:1px solid var(--line);">Tree 액자식 구성</span>
+          </div>
+          <h1 class="dong-tree-title" id="dongTitle">신방동</h1>
+          <p class="dong-tree-tagline" id="dongTagline">신방통정지구의 활기찬 먹자골목과 신방중앙공원, 천안천 수변을 품은 대표 주거지</p>
+          <div class="dong-tree-keywords" id="dongKeywords">
+            <span class="chip">#신방통정지구</span>
+            <span class="chip">#신방중앙공원</span>
+            <span class="chip">#자반고신방점</span>
+            <span class="chip">#천안천자전거길</span>
+          </div>
+        </div>
+
+        <!-- [내부 액자 4대 트리 그리드] -->
+        <div class="tree-grid" id="treeGrid">
+          <!-- 1. 가볼만한곳 트리 카드 -->
+          <div class="tree-node-card places">
+            <div>
+              <div class="tree-node-header">
+                <span class="tree-node-icon">🌿</span>
+                <h2 class="tree-node-title">가볼만한곳 & 힐링 명소</h2>
+              </div>
+              <ul class="tree-node-list" id="placesList">
+                <!-- 동적 렌더링 -->
+              </ul>
+            </div>
+            <div class="tree-node-action">
+              <a href="/travel">천안 전체 가볼만한곳 보기 →</a>
+            </div>
+          </div>
+
+          <!-- 2. 맛집 & 카페 트리 카드 -->
+          <div class="tree-node-card food">
+            <div>
+              <div class="tree-node-header">
+                <span class="tree-node-icon">🍽️</span>
+                <h2 class="tree-node-title">네이버 평점 맛집 & 카페</h2>
+              </div>
+              <ul class="tree-node-list" id="foodList">
+                <!-- 동적 렌더링 -->
+              </ul>
+            </div>
+            <div class="tree-node-action">
+              <a href="/articles/cheonan-food-guide">동남구 맛집 BEST 8 가이드 →</a>
+            </div>
+          </div>
+
+          <!-- 3. 숙소 & 교통 트리 카드 -->
+          <div class="tree-node-card stay">
+            <div>
+              <div class="tree-node-header">
+                <span class="tree-node-icon">🏨</span>
+                <h2 class="tree-node-title">추천 숙소 & 교통 접근성</h2>
+              </div>
+              <p style="font-size:14px;color:var(--ink);line-height:1.7;margin:0 0 14px;" id="stayDesc">
+                <!-- 동적 렌더링 -->
+              </p>
+            </div>
+            <div class="tree-node-action">
+              <a href="/stay">천안 숙소 실시간 최저가 비교 →</a>
+            </div>
+          </div>
+
+          <!-- 4. 생활 & 상권 트리 카드 -->
+          <div class="tree-node-card life">
+            <div>
+              <div class="tree-node-header">
+                <span class="tree-node-icon">🛒</span>
+                <h2 class="tree-node-title">생활 인프라 & 로컬 상권</h2>
+              </div>
+              <p style="font-size:14px;color:var(--ink);line-height:1.7;margin:0 0 14px;" id="lifeDesc">
+                <!-- 동적 렌더링 -->
+              </p>
+            </div>
+            <div class="tree-node-action">
+              <a href="/life">생활·상권 소식 전체보기 →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 보조 안내 박스 -->
+      <div class="note">
+        <p>“우측(모바일 하단)의 <strong>천안 동네별로 보기</strong>에서 원하는 동을 누르시면, 즉시 해당 동의 Tree 액자식 정보로 전환됩니다.”</p>
+        <span>천안놀러가 로컬 데이터 에이전트 큐레이션</span>
+      </div>
+    </div>
+
+    <!-- 우측 사이드바: 32개 동네 선택기 & 순위 -->
+    <aside>
+      <div class="side-box">
+        <div class="side-title">천안 동네별로 보기 (전 지역)</div>
+        <div style="font-size:11.5px;font-weight:700;color:var(--willow);margin:8px 0 6px;letter-spacing:0.02em;">서북구 핫플·상권</div>
+        <div class="dong-tags" id="seobukTags">
+          <a href="/dong?name=불당동" class="chip" data-dong="불당동">불당동</a>
+          <a href="/dong?name=신불당" class="chip" data-dong="신불당">신불당</a>
+          <a href="/dong?name=두정동" class="chip" data-dong="두정동">두정동</a>
+          <a href="/dong?name=성성동" class="chip" data-dong="성성동">성성동</a>
+          <a href="/dong?name=백석동" class="chip" data-dong="백석동">백석동</a>
+          <a href="/dong?name=쌍용동" class="chip" data-dong="쌍용동">쌍용동</a>
+          <a href="/dong?name=차암동" class="chip" data-dong="차암동">차암동</a>
+          <a href="/dong?name=성환읍" class="chip" data-dong="성환읍">성환읍</a>
+          <a href="/dong?name=직산읍" class="chip" data-dong="직산읍">직산읍</a>
+          <a href="/dong?name=성거읍" class="chip" data-dong="성거읍">성거읍</a>
+          <a href="/dong?name=입장면" class="chip" data-dong="입장면">입장면</a>
+          <a href="/dong?name=와촌동" class="chip" data-dong="와촌동">와촌동</a>
+          <a href="/dong?name=업성동" class="chip" data-dong="업성동">업성동</a>
+        </div>
+        <div style="font-size:11.5px;font-weight:700;color:var(--brick);margin:14px 0 6px;letter-spacing:0.02em;">동남구 도심·명소</div>
+        <div class="dong-tags" id="dongnamTags">
+          <a href="/dong?name=신부동" class="chip" data-dong="신부동">신부동</a>
+          <a href="/dong?name=청당동" class="chip" data-dong="청당동">청당동</a>
+          <a href="/dong?name=청수동" class="chip" data-dong="청수동">청수동</a>
+          <a href="/dong?name=신방동" class="chip" data-dong="신방동">신방동</a>
+          <a href="/dong?name=안서동" class="chip" data-dong="안서동">안서동</a>
+          <a href="/dong?name=유량동" class="chip" data-dong="유량동">유량동</a>
+          <a href="/dong?name=원성동" class="chip" data-dong="원성동">원성동</a>
+          <a href="/dong?name=봉명동" class="chip" data-dong="봉명동">봉명동</a>
+          <a href="/dong?name=대흥동" class="chip" data-dong="대흥동">대흥동</a>
+          <a href="/dong?name=사직동" class="chip" data-dong="사직동">사직동</a>
+          <a href="/dong?name=삼룡동" class="chip" data-dong="삼룡동">삼룡동</a>
+          <a href="/dong?name=구성동" class="chip" data-dong="구성동">구성동</a>
+          <a href="/dong?name=용곡동" class="chip" data-dong="용곡동">용곡동</a>
+          <a href="/dong?name=목천읍" class="chip" data-dong="목천읍">목천읍</a>
+          <a href="/dong?name=광덕면" class="chip" data-dong="광덕면">광덕면</a>
+          <a href="/dong?name=북면" class="chip" data-dong="북면">북면</a>
+          <a href="/dong?name=병천면" class="chip" data-dong="병천면">병천면</a>
+          <a href="/dong?name=풍세면" class="chip" data-dong="풍세면">풍세면</a>
+          <a href="/dong?name=수신면" class="chip" data-dong="수신면">수신면</a>
+        </div>
+      </div>
+
+      <div class="side-box">
+        <div class="side-title">천안 가볼만한곳 모아보기</div>
+        <ol class="rank-list">
+          <li><span class="rank-num num">01</span><a href="/travel">[BEST] 독립기념관 단풍나무숲길</a></li>
+          <li><span class="rank-num num">02</span><a href="/articles/cheonan-food-guide">[맛집] 네이버 평점 맛집 BEST 8</a></li>
+          <li><span class="rank-num num">03</span><a href="/travel">[아이와] 어린이꿈누리터 & 소노벨</a></li>
+          <li><span class="rank-num num">04</span><a href="/travel">[실내] 타운홀 47층 전망대 & 아라리오</a></li>
+          <li><span class="rank-num num">05</span><a href="/travel">[데이트] 각원사 청동대좌불 & 단대호수</a></li>
+        </ol>
+      </div>
+
+      <div class="side-box ad-slot">
+        <span style="font-weight:700;letter-spacing:.05em;color:var(--willow);">AD</span>
+        <span style="font-size:16px;font-weight:700;color:var(--ink);">광고 문의</span>
+        <a href="tel:010-5516-0301" class="num" style="font-size:16px;font-weight:700;color:var(--brick);text-decoration:none;margin-top:2px;">(010-5516-0301)</a>
+        <span style="font-size:11.5px;color:var(--ink-soft);margin-top:4px;">배너 광고 및 제휴 협업</span>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a href="/" class="brand row">
+        <svg width="22" height="22" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+          <path d="M13,2 C11,7 15,10 12,15 C10,18 13,21 11,24" stroke="#5C6B42" stroke-width="2" stroke-linecap="round" fill="none"/>
+        </svg>
+        천안놀러가 <span class="brand-sub">(천안동남구)</span>
+      </a>
+      <p class="footer-desc">천안시 동남구를 중심으로 가볼만한곳, 추천 숙소, 맛집, 놀거리를 기록하는 로컬 여행 가이드입니다.</p>
+    </div>
+    <div>
+      <div class="footer-head">카테고리</div>
+      <div class="footer-links">
+        <a href="/travel">가볼만한곳</a>
+        <a href="/food">맛집·카페</a>
+        <a href="/stay">천안 숙소·호텔</a>
+        <a href="/life">생활·상권</a>
+        <a href="/events">축제·행사</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-head">사이트</div>
+      <div class="footer-links">
+        <a href="/about">소개</a>
+        <a href="/privacy">개인정보처리방침</a>
+        <a href="#">제휴·광고 문의</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-head">테마별 가볼만한곳</div>
+      <div class="footer-links">
+        <a href="/travel">천안 8경 가볼만한곳</a>
+        <a href="/travel">아이와 가볼만한곳</a>
+        <a href="/travel">실내 가볼만한곳</a>
+        <a href="/travel">근교 가볼만한곳</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 천안놀러가 (천안동남구). 본 사이트의 정보는 참고용이며 실제와 다를 수 있습니다.</span>
+  </div>
+</footer>
+
+<script src="/dong-data.js"></script>
+<script src="/main.js"></script>
+</body>
+</html>
