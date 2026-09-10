@@ -1,0 +1,16 @@
+{
+  "site": "chonan",
+  "label": "천안 동남구",
+  "domain": "chonan-dongnamgu.noluga.com",
+  "repo": "playskang-svg/chonan-dongnamgu",
+  "type": "crosslink",
+  "createdAt": "2026-09-10T21:30:04.651Z",
+  "createdBy": "actions/34532238785",
+  "modes": [
+    "inline",
+    "section"
+  ],
+  "maxPerPost": 2,
+  "pairs": 3,
+  "instructions": "# 사이트 간 연결 — 천안 동남구\n\n같은 운영자의 이웃 사이트로 독자를 넘긴다. 이사 얘기에는 집수리가, 집수리에는 가전이,\n이사 뒤에는 인터넷 개통이 이어진다. 동선은 이미 이어져 있는데 사이트끼리 남남이면 그 트래픽을 흘려보낸다.\n\n## 규칙\n\n1. **아래 목록에 있는 URL만 건다.** 전부 실재를 확인한 주소다. 새 주소를 지어내지 않는다.\n2. 한 글에 타사이트 링크는 **최대 2개**. 내부링크·제휴링크와 별도로 센다.\n3. 문맥이 맞을 때만 건다. \"관련 글\" 이라며 아무 데나 붙이면 스팸으로 읽힌다.\n4. `rel=\"noopener\"` 를 붙인다. `nofollow` 는 붙이지 않는다 — 우리 사이트끼리다.\n5. 커밋하지 않는다. 배포하지 않는다.\n\n## 연결 방식 — 상황에 맞게 섞는다\n\n### ① 본문 인라인 (우선)\n문맥 안 키워드에 링크를 건다. 가장 자연스럽고 SEO 효과가 크다.\n예: `이사 전에 **수전 교체**를 끝내두면` 이라는 문장에서 '수전 교체'에 수리위키 해당 글을 건다.\n\n### ③ 연관 사이트 섹션\n내 글 중 70% 는 짝이 될 이웃 글이 없다. 인라인만으로는 도달률이 낮다.\n푸터나 사이드바에 '함께 보면 좋은 곳' 블록을 **한 번만** 만들어 이웃 사이트 대문을 건다.\n이미 그런 블록이 있으면 새로 만들지 말고 항목만 채운다.\n\n- 천안놀러가 — https://cheonan.noluga.com  (천안 전역 정보가 필요할 때(서북구·전역 비교))\n- 애드블스 허브 — https://adbles.com  (다른 생활 주제로 넘어갈 때)\n- 일본여행 — https://japan.noluga.com  (국내 여행지와 비교하거나 출국 전 국내 동선을 다룰 때)\n\n## 연결할 짝\n\n### https://chonan-dongnamgu.noluga.com/articles/sinbudong-cafe-street\n- 천안놀러가 → https://cheonan.noluga.com/articles/sinbudong-cafe-street\n  - 걸 자리: 천안 전역 정보가 필요할 때(서북구·전역 비교)\n\n### https://chonan-dongnamgu.noluga.com/articles/cheonan-accommodations-guide\n- 천안놀러가 → https://cheonan.noluga.com/articles/cheonan-accommodations-guide\n  - 걸 자리: 천안 전역 정보가 필요할 때(서북구·전역 비교)\n\n### https://chonan-dongnamgu.noluga.com/articles/cheonan-food-guide\n- 천안놀러가 → https://cheonan.noluga.com/articles/cheonan-food-guide\n  - 걸 자리: 천안 전역 정보가 필요할 때(서북구·전역 비교)\n\n\n끝나면 `git diff --stat` 으로 무엇을 바꿨는지 출력한다."
+}

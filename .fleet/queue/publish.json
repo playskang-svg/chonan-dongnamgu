@@ -1,0 +1,192 @@
+{
+  "site": "chonan",
+  "label": "천안 동남구",
+  "domain": "chonan-dongnamgu.noluga.com",
+  "repo": "playskang-svg/chonan-dongnamgu",
+  "type": "publish",
+  "createdAt": "2026-09-10T21:30:04.475Z",
+  "updatedAt": "2026-09-10T21:30:04.475Z",
+  "createdBy": "actions/34532238785",
+  "titles": [
+    {
+      "keyword": "천안키즈풀빌라",
+      "volume": 1200,
+      "grade": "1위가능",
+      "title": "천안키즈풀빌라, 3대 OTA 실시간 가격비교와 주차 편한 곳",
+      "hook": "여기어때·야놀자·아고다 가격비교와 주차 걱정 해결",
+      "intent": "가격 거품 빼고 주차 스트레스 없는 숙소 선정",
+      "alternatives": [
+        "천안키즈풀빌라, 터미널 도보 5분 출장·가족 숙박 최적 조건",
+        "천안키즈풀빌라, 신부동 먹자골목 vs 천안역 역세권 어디가 맞을까?",
+        "천안키즈풀빌라, 금요일 현장 결제보다 3만원 아끼는 예약 요령"
+      ]
+    },
+    {
+      "keyword": "천안나무향기",
+      "volume": 1280,
+      "grade": "1위가능",
+      "title": "천안나무향기, 3대 OTA 실시간 가격비교와 주차 편한 곳",
+      "hook": "여기어때·야놀자·아고다 가격비교와 주차 걱정 해결",
+      "intent": "가격 거품 빼고 주차 스트레스 없는 숙소 선정",
+      "alternatives": [
+        "천안나무향기, 터미널 도보 5분 출장·가족 숙박 최적 조건",
+        "천안나무향기, 신부동 먹자골목 vs 천안역 역세권 어디가 맞을까?",
+        "천안나무향기, 금요일 현장 결제보다 3만원 아끼는 예약 요령"
+      ]
+    },
+    {
+      "keyword": "천안소노벨조식",
+      "volume": 1500,
+      "grade": "상위가능",
+      "title": "천안소노벨조식, 3대 OTA 실시간 가격비교와 주차 편한 곳",
+      "hook": "여기어때·야놀자·아고다 가격비교와 주차 걱정 해결",
+      "intent": "가격 거품 빼고 주차 스트레스 없는 숙소 선정",
+      "alternatives": [
+        "천안소노벨조식, 터미널 도보 5분 출장·가족 숙박 최적 조건",
+        "천안소노벨조식, 신부동 먹자골목 vs 천안역 역세권 어디가 맞을까?",
+        "천안소노벨조식, 금요일 현장 결제보다 3만원 아끼는 예약 요령"
+      ]
+    },
+    {
+      "keyword": "천안쌍용도서관",
+      "volume": 1170,
+      "grade": "1위가능",
+      "title": "천안쌍용도서관, 3대 OTA 실시간 가격비교와 주차 편한 곳",
+      "hook": "여기어때·야놀자·아고다 가격비교와 주차 걱정 해결",
+      "intent": "가격 거품 빼고 주차 스트레스 없는 숙소 선정",
+      "alternatives": [
+        "천안쌍용도서관, 터미널 도보 5분 출장·가족 숙박 최적 조건",
+        "천안쌍용도서관, 신부동 먹자골목 vs 천안역 역세권 어디가 맞을까?",
+        "천안쌍용도서관, 금요일 현장 결제보다 3만원 아끼는 예약 요령"
+      ]
+    },
+    {
+      "keyword": "천안역아파트",
+      "volume": 1130,
+      "grade": "1위가능",
+      "title": "천안역아파트, 3대 OTA 실시간 가격비교와 주차 편한 곳",
+      "hook": "여기어때·야놀자·아고다 가격비교와 주차 걱정 해결",
+      "intent": "가격 거품 빼고 주차 스트레스 없는 숙소 선정",
+      "alternatives": [
+        "천안역아파트, 터미널 도보 5분 출장·가족 숙박 최적 조건",
+        "천안역아파트, 신부동 먹자골목 vs 천안역 역세권 어디가 맞을까?",
+        "천안역아파트, 금요일 현장 결제보다 3만원 아끼는 예약 요령"
+      ]
+    },
+    {
+      "keyword": "천안대명리조트",
+      "volume": 1370,
+      "grade": "상위가능",
+      "title": "천안대명리조트, 3대 OTA 실시간 가격비교와 주차 편한 곳",
+      "hook": "여기어때·야놀자·아고다 가격비교와 주차 걱정 해결",
+      "intent": "가격 거품 빼고 주차 스트레스 없는 숙소 선정",
+      "alternatives": [
+        "천안대명리조트, 터미널 도보 5분 출장·가족 숙박 최적 조건",
+        "천안대명리조트, 신부동 먹자골목 vs 천안역 역세권 어디가 맞을까?",
+        "천안대명리조트, 금요일 현장 결제보다 3만원 아끼는 예약 요령"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "collected_at": "2026-09-10T21:30:04.228Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안키즈풀빌라",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-10T21:30:04.270Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안나무향기",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-10T21:30:04.311Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안소노벨조식",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-10T21:30:04.351Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안쌍용도서관",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-10T21:30:04.391Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안역아파트",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        },
+        {
+          "name": "코레일 레츠코레일 (KTX/SRT 천안아산역·천안역)",
+          "url": "https://www.letskorail.com"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-10T21:30:04.437Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안대명리조트",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    }
+  ]
+}
