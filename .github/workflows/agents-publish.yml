@@ -24,7 +24,7 @@ concurrency:
 
 jobs:
   publish:
-    # 킬스위치 두 겹: AGENTS_ENABLED=false 는 전부, AUTOPUBLISH_ENABLED=false 는 발행만 멈춘다.
+    # 킬스위치 두 겹: AGENTS_ENABLED=false 는 전부, AUTOPUBLISH_ENABLED=false 는 발행만 멈추다.
     if: vars.AGENTS_ENABLED != 'false' && vars.AUTOPUBLISH_ENABLED != 'false'
     runs-on: ubuntu-latest
     timeout-minutes: 60
@@ -32,6 +32,7 @@ jobs:
       SITE_KEY: chonan
       AGENTS_DIR: ${{ github.workspace }}/_agents
       AGENT_STATE_DIR: ${{ github.workspace }}/.fleet/state
+      SITE_DIR: ${{ github.workspace }}
       GH_TOKEN: ${{ github.token }}
       DRY_RUN: ${{ inputs.dry_run || 'false' }}
     steps:
