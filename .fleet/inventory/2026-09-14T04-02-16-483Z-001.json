@@ -1,0 +1,16 @@
+{
+  "site": "chonan",
+  "label": "천안 동남구",
+  "domain": "chonan-dongnamgu.noluga.com",
+  "title": "천안키즈풀빌라, 3대 OTA 실시간 가격비교와 주차 편한 곳",
+  "slug": null,
+  "keyword": "천안키즈풀빌라",
+  "createdAt": "2026-09-14T04:02:16.488Z",
+  "createdOn": "d4ca3daef9871d9b021206b22abc4e6187257f9e",
+  "files": [
+    "public/articles/cheonan-kids-poolvilla.html",
+    "public/sitemap.xml",
+    "public/stay.html"
+  ],
+  "patch": "2026-09-14T04-02-16-483Z-001.patch"
+}
