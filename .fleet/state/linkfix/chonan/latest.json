@@ -3,22 +3,22 @@
   "label": "천안 동남구",
   "domain": "chonan-dongnamgu.noluga.com",
   "repo": "playskang-svg/chonan-dongnamgu",
-  "scannedAt": "2026-09-15T00:04:35.250Z",
-  "pagesCrawled": 46,
-  "sitemapUrls": 14,
-  "externalChecked": 36,
+  "scannedAt": "2026-09-15T23:49:12.450Z",
+  "pagesCrawled": 47,
+  "sitemapUrls": 15,
+  "externalChecked": 40,
   "summary": {
-    "medium": 1
+    "medium": 2
   },
-  "occurrences": 77,
+  "occurrences": 82,
   "findings": [
     {
       "severity": "medium",
       "kind": "empty-href",
       "scope": "site-wide",
       "page": "https://chonan-dongnamgu.noluga.com (전역)",
-      "occurrences": 77,
-      "pages": 45,
+      "occurrences": 81,
+      "pages": 46,
       "hrefs": [
         "#"
       ],
@@ -48,7 +48,17 @@
           "nav": true
         }
       ],
-      "note": "45쪽 77건에 같은 결함이 있다. 페이지마다 고칠 문제가 아니라 공통 컴포넌트·레이아웃 한 곳의 문제다."
+      "note": "46쪽 81건에 같은 결함이 있다. 페이지마다 고칠 문제가 아니라 공통 컴포넌트·레이아웃 한 곳의 문제다."
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-vehicle-registration-office",
+      "href": "https://www.law.go.kr/lsInfoP.do?lsiSeq=190371",
+      "status": 404,
+      "refs": 1,
+      "text": "국가법령정보센터의 자동차등록령 원문",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     }
   ],
   "detail": {
@@ -273,6 +283,42 @@
         "severity": "high",
         "kind": "empty-href",
         "page": "https://chonan-dongnamgu.noluga.com/articles/sinbudong-cafe-street",
+        "href": "#",
+        "text": "봉명동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-vehicle-registration-office",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-vehicle-registration-office",
+        "href": "#",
+        "text": "신부동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-vehicle-registration-office",
+        "href": "#",
+        "text": "청수동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-vehicle-registration-office",
         "href": "#",
         "text": "봉명동",
         "nav": true,
