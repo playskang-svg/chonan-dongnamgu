@@ -3,22 +3,22 @@
   "label": "천안 동남구",
   "domain": "chonan-dongnamgu.noluga.com",
   "repo": "playskang-svg/chonan-dongnamgu",
-  "scannedAt": "2026-09-13T23:44:26.686Z",
-  "pagesCrawled": 45,
-  "sitemapUrls": 13,
-  "externalChecked": 35,
+  "scannedAt": "2026-09-15T00:04:35.250Z",
+  "pagesCrawled": 46,
+  "sitemapUrls": 14,
+  "externalChecked": 36,
   "summary": {
-    "medium": 2
+    "medium": 1
   },
-  "occurrences": 72,
+  "occurrences": 77,
   "findings": [
     {
       "severity": "medium",
       "kind": "empty-href",
       "scope": "site-wide",
       "page": "https://chonan-dongnamgu.noluga.com (전역)",
-      "occurrences": 71,
-      "pages": 44,
+      "occurrences": 77,
+      "pages": 45,
       "hrefs": [
         "#"
       ],
@@ -48,13 +48,7 @@
           "nav": true
         }
       ],
-      "note": "44쪽 71건에 같은 결함이 있다. 페이지마다 고칠 문제가 아니라 공통 컴포넌트·레이아웃 한 곳의 문제다."
-    },
-    {
-      "severity": "medium",
-      "kind": "orphan-page",
-      "page": "https://chonan-dongnamgu.noluga.com/dong",
-      "note": "사이트맵에는 있으나 내부 링크가 하나도 없다. 크롤러가 도달하기 어렵다"
+      "note": "45쪽 77건에 같은 결함이 있다. 페이지마다 고칠 문제가 아니라 공통 컴포넌트·레이아웃 한 곳의 문제다."
     }
   ],
   "detail": {
@@ -407,6 +401,60 @@
         "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-food-guide",
         "href": "#",
         "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-kids-poolvilla",
+        "href": "#",
+        "text": "제휴·광고 문의",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-kids-poolvilla",
+        "href": "#",
+        "text": "신부동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-kids-poolvilla",
+        "href": "#",
+        "text": "대흥동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-kids-poolvilla",
+        "href": "#",
+        "text": "신방동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-kids-poolvilla",
+        "href": "#",
+        "text": "청수동",
+        "nav": true,
+        "note": "빈 링크. 눌러도 아무 일이 없다"
+      },
+      {
+        "severity": "high",
+        "kind": "empty-href",
+        "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-kids-poolvilla",
+        "href": "#",
+        "text": "목천읍",
         "nav": true,
         "note": "빈 링크. 눌러도 아무 일이 없다"
       },
