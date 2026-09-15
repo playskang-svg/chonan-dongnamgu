@@ -1,0 +1,5595 @@
+{
+  "site": "chonan",
+  "expandedAt": "2026-09-15T21:57:19.320Z",
+  "candidates": [
+    {
+      "keyword": "천안독립기념관",
+      "from": "천안 청당동",
+      "volume": 89290,
+      "volumePc": 7590,
+      "volumeMobile": 81700,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안맛집",
+      "from": "천안맛집",
+      "volume": 80660,
+      "volumePc": 9460,
+      "volumeMobile": 71200,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안",
+      "from": "천안",
+      "volume": 78000,
+      "volumePc": 20200,
+      "volumeMobile": 57800,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안가볼만한곳",
+      "from": "천안역",
+      "volume": 48450,
+      "volumePc": 4950,
+      "volumeMobile": 43500,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "청송소노벨",
+      "from": "청수동",
+      "volume": 42680,
+      "volumePc": 6080,
+      "volumeMobile": 36600,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안아산역",
+      "from": "천안역",
+      "volume": 41370,
+      "volumePc": 7470,
+      "volumeMobile": 33900,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안소노벨",
+      "from": "천안역",
+      "volume": 39480,
+      "volumePc": 6180,
+      "volumeMobile": 33300,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안역",
+      "from": "천안역",
+      "volume": 37790,
+      "volumePc": 4590,
+      "volumeMobile": 33200,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "독립기념관",
+      "from": "청수동",
+      "volume": 36980,
+      "volumePc": 7380,
+      "volumeMobile": 29600,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "소노벨",
+      "from": "청수동",
+      "volume": 32960,
+      "volumePc": 8460,
+      "volumeMobile": 24500,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "신부동맛집",
+      "from": "천안맛집",
+      "volume": 20010,
+      "volumePc": 1910,
+      "volumeMobile": 18100,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안상록CC",
+      "from": "천안맛집",
+      "volume": 18680,
+      "volumePc": 5280,
+      "volumeMobile": 13400,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안터미널",
+      "from": "천안역",
+      "volume": 14590,
+      "volumePc": 1990,
+      "volumeMobile": 12600,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안카페",
+      "from": "천안맛집",
+      "volume": 14100,
+      "volumePc": 1200,
+      "volumeMobile": 12900,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "대흥동맛집",
+      "from": "천안맛집",
+      "volume": 12700,
+      "volumePc": 1600,
+      "volumeMobile": 11100,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안신부동맛집",
+      "from": "천안역",
+      "volume": 9680,
+      "volumePc": 1090,
+      "volumeMobile": 8590,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안중앙시장",
+      "from": "천안역",
+      "volume": 9340,
+      "volumePc": 950,
+      "volumeMobile": 8390,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안아파트",
+      "from": "천안역",
+      "volume": 9270,
+      "volumePc": 2170,
+      "volumeMobile": 7100,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안놀거리",
+      "from": "천안역",
+      "volume": 8630,
+      "volumePc": 1240,
+      "volumeMobile": 7390,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "청당동맛집",
+      "from": "천안역",
+      "volume": 8520,
+      "volumePc": 1420,
+      "volumeMobile": 7100,
+      "adComp": "높음",
+      "adDepth": 9
+    },
+    {
+      "keyword": "천안아산역맛집",
+      "from": "천안역",
+      "volume": 8120,
+      "volumePc": 1030,
+      "volumeMobile": 7090,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안터미널맛집",
+      "from": "천안맛집",
+      "volume": 7740,
+      "volumePc": 660,
+      "volumeMobile": 7080,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안두정동맛집",
+      "from": "천안맛집",
+      "volume": 7600,
+      "volumePc": 1030,
+      "volumeMobile": 6570,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안호텔",
+      "from": "천안역",
+      "volume": 7190,
+      "volumePc": 1510,
+      "volumeMobile": 5680,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안불당동맛집",
+      "from": "천안맛집",
+      "volume": 7080,
+      "volumePc": 1020,
+      "volumeMobile": 6060,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안펜션",
+      "from": "천안맛집",
+      "volume": 7020,
+      "volumePc": 1170,
+      "volumeMobile": 5850,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안글램핑",
+      "from": "천안맛집",
+      "volume": 6680,
+      "volumePc": 970,
+      "volumeMobile": 5710,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안대형카페",
+      "from": "천안맛집",
+      "volume": 6660,
+      "volumePc": 530,
+      "volumeMobile": 6130,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "봉명동",
+      "from": "청수동",
+      "volume": 6430,
+      "volumePc": 1360,
+      "volumeMobile": 5070,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안빵집",
+      "from": "천안맛집",
+      "volume": 6370,
+      "volumePc": 670,
+      "volumeMobile": 5700,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안키즈카페",
+      "from": "천안맛집",
+      "volume": 6020,
+      "volumePc": 420,
+      "volumeMobile": 5600,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안아산가볼만한곳",
+      "from": "천안역",
+      "volume": 6010,
+      "volumePc": 730,
+      "volumeMobile": 5280,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안역맛집",
+      "from": "천안맛집",
+      "volume": 5990,
+      "volumePc": 660,
+      "volumeMobile": 5330,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "골프존천안CC",
+      "from": "천안역",
+      "volume": 5760,
+      "volumePc": 650,
+      "volumeMobile": 5110,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안캠핑장",
+      "from": "천안맛집",
+      "volume": 5740,
+      "volumePc": 1150,
+      "volumeMobile": 4590,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "대흥동",
+      "from": "천안",
+      "volume": 5720,
+      "volumePc": 1090,
+      "volumeMobile": 4630,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "신부동술집",
+      "from": "천안맛집",
+      "volume": 5610,
+      "volumePc": 620,
+      "volumeMobile": 4990,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안뷔페",
+      "from": "천안맛집",
+      "volume": 5590,
+      "volumePc": 670,
+      "volumeMobile": 4920,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안쌍용동맛집",
+      "from": "천안역",
+      "volume": 5540,
+      "volumePc": 510,
+      "volumeMobile": 5030,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안소노벨리조트",
+      "from": "천안 소노벨",
+      "volume": 4890,
+      "volumePc": 610,
+      "volumeMobile": 4280,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안각원사",
+      "from": "천안역",
+      "volume": 4750,
+      "volumePc": 430,
+      "volumeMobile": 4320,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안아산맛집",
+      "from": "천안맛집",
+      "volume": 4560,
+      "volumePc": 580,
+      "volumeMobile": 3980,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안숙소",
+      "from": "천안역",
+      "volume": 4400,
+      "volumePc": 900,
+      "volumeMobile": 3500,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안목천맛집",
+      "from": "천안맛집",
+      "volume": 4380,
+      "volumePc": 390,
+      "volumeMobile": 3990,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안중앙시장맛집",
+      "from": "천안맛집",
+      "volume": 4310,
+      "volumePc": 380,
+      "volumeMobile": 3930,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안CGV펜타포트",
+      "from": "천안역",
+      "volume": 4280,
+      "volumePc": 380,
+      "volumeMobile": 3900,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안방탈출",
+      "from": "천안맛집",
+      "volume": 4210,
+      "volumePc": 510,
+      "volumeMobile": 3700,
+      "adComp": "중간",
+      "adDepth": 6
+    },
+    {
+      "keyword": "천안한정식",
+      "from": "천안맛집",
+      "volume": 4190,
+      "volumePc": 560,
+      "volumeMobile": 3630,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안신방동맛집",
+      "from": "천안맛집",
+      "volume": 4000,
+      "volumePc": 350,
+      "volumeMobile": 3650,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "신부동",
+      "from": "천안",
+      "volume": 3990,
+      "volumePc": 800,
+      "volumeMobile": 3190,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안수영장",
+      "from": "천안역",
+      "volume": 3950,
+      "volumePc": 620,
+      "volumeMobile": 3330,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안청당동맛집",
+      "from": "천안맛집",
+      "volume": 3660,
+      "volumePc": 440,
+      "volumeMobile": 3220,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안파라프라",
+      "from": "천안맛집",
+      "volume": 3640,
+      "volumePc": 320,
+      "volumeMobile": 3320,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안오마카세",
+      "from": "천안맛집",
+      "volume": 3580,
+      "volumePc": 680,
+      "volumeMobile": 2900,
+      "adComp": "낮음",
+      "adDepth": 2
+    },
+    {
+      "keyword": "청송소노벨온천",
+      "from": "청수동",
+      "volume": 3560,
+      "volumePc": 390,
+      "volumeMobile": 3170,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안중앙도서관",
+      "from": "천안역",
+      "volume": 3390,
+      "volumePc": 610,
+      "volumeMobile": 2780,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안점심맛집",
+      "from": "천안역",
+      "volume": 3370,
+      "volumePc": 530,
+      "volumeMobile": 2840,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안백석동맛집",
+      "from": "천안역",
+      "volume": 3280,
+      "volumePc": 420,
+      "volumeMobile": 2860,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안브런치카페",
+      "from": "천안맛집",
+      "volume": 3190,
+      "volumePc": 220,
+      "volumeMobile": 2970,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안여행",
+      "from": "천안역",
+      "volume": 3130,
+      "volumePc": 840,
+      "volumeMobile": 2290,
+      "adComp": "중간",
+      "adDepth": 5
+    },
+    {
+      "keyword": "천안소고기맛집",
+      "from": "천안역",
+      "volume": 3060,
+      "volumePc": 380,
+      "volumeMobile": 2680,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안신부동",
+      "from": "천안8경",
+      "volume": 2980,
+      "volumePc": 710,
+      "volumeMobile": 2270,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안홈플러스",
+      "from": "천안역",
+      "volume": 2970,
+      "volumePc": 320,
+      "volumeMobile": 2650,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안소노벨맛집",
+      "from": "천안맛집",
+      "volume": 2850,
+      "volumePc": 320,
+      "volumeMobile": 2530,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안데이트",
+      "from": "천안역",
+      "volume": 2810,
+      "volumePc": 450,
+      "volumeMobile": 2360,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안삼겹살",
+      "from": "천안맛집",
+      "volume": 2780,
+      "volumePc": 240,
+      "volumeMobile": 2540,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안중국집",
+      "from": "천안맛집",
+      "volume": 2570,
+      "volumePc": 250,
+      "volumeMobile": 2320,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안펜타포트식당",
+      "from": "천안역",
+      "volume": 2490,
+      "volumePc": 190,
+      "volumeMobile": 2300,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안아이랑가볼만한곳",
+      "from": "천안맛집",
+      "volume": 2490,
+      "volumePc": 220,
+      "volumeMobile": 2270,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안소고기",
+      "from": "천안맛집",
+      "volume": 2490,
+      "volumePc": 440,
+      "volumeMobile": 2050,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안풀빌라",
+      "from": "천안역",
+      "volume": 2360,
+      "volumePc": 350,
+      "volumeMobile": 2010,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안고기맛집",
+      "from": "천안맛집",
+      "volume": 2360,
+      "volumePc": 250,
+      "volumeMobile": 2110,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안삼겹살맛집",
+      "from": "천안맛집",
+      "volume": 2290,
+      "volumePc": 250,
+      "volumeMobile": 2040,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안내일날씨",
+      "from": "천안역",
+      "volume": 2260,
+      "volumePc": 240,
+      "volumeMobile": 2020,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안맛집추천",
+      "from": "천안맛집",
+      "volume": 2210,
+      "volumePc": 180,
+      "volumeMobile": 2030,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안빵빵데이",
+      "from": "천안역",
+      "volume": 2170,
+      "volumePc": 440,
+      "volumeMobile": 1730,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안청당정원",
+      "from": "천안역",
+      "volume": 2160,
+      "volumePc": 140,
+      "volumeMobile": 2020,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안고기집",
+      "from": "천안맛집",
+      "volume": 2150,
+      "volumePc": 220,
+      "volumeMobile": 1930,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안한정식맛집",
+      "from": "천안맛집",
+      "volume": 2130,
+      "volumePc": 130,
+      "volumeMobile": 2000,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안계곡",
+      "from": "천안맛집",
+      "volume": 2130,
+      "volumePc": 290,
+      "volumeMobile": 1840,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안애견동반식당",
+      "from": "천안맛집",
+      "volume": 2120,
+      "volumePc": 150,
+      "volumeMobile": 1970,
+      "adComp": "중간",
+      "adDepth": 8
+    },
+    {
+      "keyword": "천안청수동맛집",
+      "from": "천안맛집",
+      "volume": 2120,
+      "volumePc": 210,
+      "volumeMobile": 1910,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안식당",
+      "from": "천안맛집",
+      "volume": 2080,
+      "volumePc": 290,
+      "volumeMobile": 1790,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안교보문고",
+      "from": "천안역",
+      "volume": 2010,
+      "volumePc": 260,
+      "volumeMobile": 1750,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "목천",
+      "from": "청수동",
+      "volume": 1950,
+      "volumePc": 370,
+      "volumeMobile": 1580,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안짬뽕",
+      "from": "천안맛집",
+      "volume": 1940,
+      "volumePc": 180,
+      "volumeMobile": 1760,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안신불당맛집",
+      "from": "천안맛집",
+      "volume": 1940,
+      "volumePc": 210,
+      "volumeMobile": 1730,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안24시식당",
+      "from": "천안역",
+      "volume": 1880,
+      "volumePc": 140,
+      "volumeMobile": 1740,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "청수동맛집",
+      "from": "천안역",
+      "volume": 1850,
+      "volumePc": 300,
+      "volumeMobile": 1550,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "청당동",
+      "from": "천안",
+      "volume": 1840,
+      "volumePc": 500,
+      "volumeMobile": 1340,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안피자",
+      "from": "천안맛집",
+      "volume": 1790,
+      "volumePc": 210,
+      "volumeMobile": 1580,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안실내바다낚시터",
+      "from": "천안맛집",
+      "volume": 1770,
+      "volumePc": 40,
+      "volumeMobile": 1730,
+      "adComp": "낮음",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안근교가볼만한곳",
+      "from": "천안맛집",
+      "volume": 1710,
+      "volumePc": 240,
+      "volumeMobile": 1470,
+      "adComp": "중간",
+      "adDepth": 6
+    },
+    {
+      "keyword": "천안바베큐장",
+      "from": "천안맛집",
+      "volume": 1710,
+      "volumePc": 280,
+      "volumeMobile": 1430,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안한식맛집",
+      "from": "천안맛집",
+      "volume": 1700,
+      "volumePc": 140,
+      "volumeMobile": 1560,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안밥집",
+      "from": "천안맛집",
+      "volume": 1670,
+      "volumePc": 100,
+      "volumeMobile": 1570,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안란쌀국수",
+      "from": "천안역",
+      "volume": 1580,
+      "volumePc": 80,
+      "volumeMobile": 1500,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안파스타",
+      "from": "천안맛집",
+      "volume": 1550,
+      "volumePc": 200,
+      "volumeMobile": 1350,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "충남천안날씨",
+      "from": "천안맛집",
+      "volume": 1520,
+      "volumePc": 50,
+      "volumeMobile": 1470,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안한우",
+      "from": "천안맛집",
+      "volume": 1510,
+      "volumePc": 370,
+      "volumeMobile": 1140,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안한우맛집",
+      "from": "천안맛집",
+      "volume": 1500,
+      "volumePc": 290,
+      "volumeMobile": 1210,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안룸식당",
+      "from": "천안맛집",
+      "volume": 1490,
+      "volumePc": 240,
+      "volumeMobile": 1250,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안오피스텔",
+      "from": "천안역",
+      "volume": 1470,
+      "volumePc": 310,
+      "volumeMobile": 1160,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안농수산물도매시장",
+      "from": "천안역",
+      "volume": 1460,
+      "volumePc": 270,
+      "volumeMobile": 1190,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안갈만한곳",
+      "from": "천안맛집",
+      "volume": 1450,
+      "volumePc": 160,
+      "volumeMobile": 1290,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안증명사진",
+      "from": "천안맛집",
+      "volume": 1440,
+      "volumePc": 230,
+      "volumeMobile": 1210,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "목천맛집",
+      "from": "천안맛집",
+      "volume": 1430,
+      "volumePc": 190,
+      "volumeMobile": 1240,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안제일고",
+      "from": "천안역",
+      "volume": 1420,
+      "volumePc": 380,
+      "volumeMobile": 1040,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안400번버스",
+      "from": "천안역",
+      "volume": 1400,
+      "volumePc": 40,
+      "volumeMobile": 1360,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안아이와가볼만한곳",
+      "from": "천안맛집",
+      "volume": 1400,
+      "volumePc": 150,
+      "volumeMobile": 1250,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안대게",
+      "from": "천안맛집",
+      "volume": 1390,
+      "volumePc": 230,
+      "volumeMobile": 1160,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "소노벨청송조식",
+      "from": "청수동",
+      "volume": 1380,
+      "volumePc": 240,
+      "volumeMobile": 1140,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안나무향기",
+      "from": "천안역",
+      "volume": 1380,
+      "volumePc": 130,
+      "volumeMobile": 1250,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안피양옥",
+      "from": "천안역",
+      "volume": 1370,
+      "volumePc": 250,
+      "volumeMobile": 1120,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안공방",
+      "from": "천안맛집",
+      "volume": 1350,
+      "volumePc": 250,
+      "volumeMobile": 1100,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안광덕산",
+      "from": "천안맛집",
+      "volume": 1330,
+      "volumePc": 280,
+      "volumeMobile": 1050,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안다온스튜디오",
+      "from": "천안맛집",
+      "volume": 1330,
+      "volumePc": 90,
+      "volumeMobile": 1240,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "소노벨리조트",
+      "from": "청수동",
+      "volume": 1320,
+      "volumePc": 320,
+      "volumeMobile": 1000,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안실내데이트",
+      "from": "천안역",
+      "volume": 1320,
+      "volumePc": 130,
+      "volumeMobile": 1190,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안모텔",
+      "from": "천안역",
+      "volume": 1310,
+      "volumePc": 200,
+      "volumeMobile": 1110,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안가족사진",
+      "from": "천안맛집",
+      "volume": 1300,
+      "volumePc": 390,
+      "volumeMobile": 910,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안스테이크",
+      "from": "천안맛집",
+      "volume": 1290,
+      "volumePc": 160,
+      "volumeMobile": 1130,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "청당동롯데시네마",
+      "from": "천안맛집",
+      "volume": 1290,
+      "volumePc": 140,
+      "volumeMobile": 1150,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안셀프사진관",
+      "from": "천안맛집",
+      "volume": 1270,
+      "volumePc": 160,
+      "volumeMobile": 1110,
+      "adComp": "중간",
+      "adDepth": 4
+    },
+    {
+      "keyword": "천안소노벨조식",
+      "from": "천안 소노벨",
+      "volume": 1270,
+      "volumePc": 150,
+      "volumeMobile": 1120,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안코스요리",
+      "from": "천안맛집",
+      "volume": 1260,
+      "volumePc": 240,
+      "volumeMobile": 1020,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안키즈펜션",
+      "from": "천안역",
+      "volume": 1230,
+      "volumePc": 150,
+      "volumeMobile": 1080,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안대명리조트",
+      "from": "천안 소노벨",
+      "volume": 1200,
+      "volumePc": 200,
+      "volumeMobile": 1000,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "소노벨천안조식",
+      "from": "천안 소노벨",
+      "volume": 1190,
+      "volumePc": 140,
+      "volumeMobile": 1050,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안쌍용도서관",
+      "from": "천안맛집",
+      "volume": 1160,
+      "volumePc": 140,
+      "volumeMobile": 1020,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안맥도날드",
+      "from": "천안역",
+      "volume": 1150,
+      "volumePc": 130,
+      "volumeMobile": 1020,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안미술관",
+      "from": "천안역",
+      "volume": 1150,
+      "volumePc": 170,
+      "volumeMobile": 980,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안족발",
+      "from": "천안맛집",
+      "volume": 1150,
+      "volumePc": 120,
+      "volumeMobile": 1030,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안한식",
+      "from": "천안맛집",
+      "volume": 1140,
+      "volumePc": 80,
+      "volumeMobile": 1060,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안아산카페",
+      "from": "천안맛집",
+      "volume": 1130,
+      "volumePc": 90,
+      "volumeMobile": 1040,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안키즈풀빌라",
+      "from": "천안맛집",
+      "volume": 1120,
+      "volumePc": 100,
+      "volumeMobile": 1020,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안역아파트",
+      "from": "천안역",
+      "volume": 1110,
+      "volumePc": 140,
+      "volumeMobile": 970,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안고깃집",
+      "from": "천안맛집",
+      "volume": 1100,
+      "volumePc": 120,
+      "volumeMobile": 980,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안아산역근처맛집",
+      "from": "천안맛집",
+      "volume": 1100,
+      "volumePc": 140,
+      "volumeMobile": 960,
+      "adComp": "중간",
+      "adDepth": 4
+    },
+    {
+      "keyword": "천안신상카페",
+      "from": "천안맛집",
+      "volume": 1090,
+      "volumePc": 130,
+      "volumeMobile": 960,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안독채펜션",
+      "from": "천안맛집",
+      "volume": 1080,
+      "volumePc": 190,
+      "volumeMobile": 890,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안봉명동맛집",
+      "from": "천안맛집",
+      "volume": 1080,
+      "volumePc": 130,
+      "volumeMobile": 950,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안빵마을",
+      "from": "천안역",
+      "volume": 1050,
+      "volumePc": 100,
+      "volumeMobile": 950,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안아산펜션",
+      "from": "천안맛집",
+      "volume": 1040,
+      "volumePc": 150,
+      "volumeMobile": 890,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안족발맛집",
+      "from": "천안맛집",
+      "volume": 1040,
+      "volumePc": 120,
+      "volumeMobile": 920,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안차량등록사업소",
+      "from": "천안역",
+      "volume": 1030,
+      "volumePc": 260,
+      "volumeMobile": 770,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안핀스커피",
+      "from": "천안역",
+      "volume": 1010,
+      "volumePc": 80,
+      "volumeMobile": 930,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안청수도서관",
+      "from": "천안역",
+      "volume": 1010,
+      "volumePc": 130,
+      "volumeMobile": 880,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "청당동카페",
+      "from": "천안맛집",
+      "volume": 1010,
+      "volumePc": 90,
+      "volumeMobile": 920,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안실내가볼만한곳",
+      "from": "천안맛집",
+      "volume": 1000,
+      "volumePc": 60,
+      "volumeMobile": 940,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안쭈꾸미맛집",
+      "from": "천안맛집",
+      "volume": 980,
+      "volumePc": 60,
+      "volumeMobile": 920,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "트루엘시그니처천안역",
+      "from": "천안역",
+      "volume": 970,
+      "volumePc": 290,
+      "volumeMobile": 680,
+      "adComp": "중간",
+      "adDepth": 8
+    },
+    {
+      "keyword": "천안돌잔치",
+      "from": "천안맛집",
+      "volume": 970,
+      "volumePc": 150,
+      "volumeMobile": 820,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안목천",
+      "from": "천안 청당동",
+      "volume": 960,
+      "volumePc": 260,
+      "volumeMobile": 700,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안청당동",
+      "from": "천안 청당동",
+      "volume": 960,
+      "volumePc": 260,
+      "volumeMobile": 700,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안클라이밍",
+      "from": "천안역",
+      "volume": 950,
+      "volumePc": 160,
+      "volumeMobile": 790,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안데이트코스",
+      "from": "천안맛집",
+      "volume": 940,
+      "volumePc": 170,
+      "volumeMobile": 770,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안스튜디오",
+      "from": "천안맛집",
+      "volume": 930,
+      "volumePc": 140,
+      "volumeMobile": 790,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안물놀이",
+      "from": "천안맛집",
+      "volume": 920,
+      "volumePc": 110,
+      "volumeMobile": 810,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안도자기공방",
+      "from": "천안맛집",
+      "volume": 920,
+      "volumePc": 80,
+      "volumeMobile": 840,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "변산소노벨조식",
+      "from": "청수동",
+      "volume": 900,
+      "volumePc": 90,
+      "volumeMobile": 810,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안임대아파트",
+      "from": "천안역",
+      "volume": 900,
+      "volumePc": 180,
+      "volumeMobile": 720,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안역힐스테이트",
+      "from": "천안역",
+      "volume": 900,
+      "volumePc": 130,
+      "volumeMobile": 770,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안꽃비",
+      "from": "천안역",
+      "volume": 900,
+      "volumePc": 180,
+      "volumeMobile": 720,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안빵돌가마",
+      "from": "천안역",
+      "volume": 900,
+      "volumePc": 70,
+      "volumeMobile": 830,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안레스토랑",
+      "from": "천안맛집",
+      "volume": 900,
+      "volumePc": 100,
+      "volumeMobile": 800,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안브런치맛집",
+      "from": "천안맛집",
+      "volume": 890,
+      "volumePc": 50,
+      "volumeMobile": 840,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안주공6단지",
+      "from": "천안역",
+      "volume": 840,
+      "volumePc": 150,
+      "volumeMobile": 690,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안역필하우스에듀시티",
+      "from": "천안역",
+      "volume": 840,
+      "volumePc": 120,
+      "volumeMobile": 720,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안점심",
+      "from": "천안맛집",
+      "volume": 830,
+      "volumePc": 180,
+      "volumeMobile": 650,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안OK부동산",
+      "from": "천안역",
+      "volume": 820,
+      "volumePc": 290,
+      "volumeMobile": 530,
+      "adComp": "중간",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안태조석갈비",
+      "from": "천안역",
+      "volume": 810,
+      "volumePc": 70,
+      "volumeMobile": 740,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안방탈출카페",
+      "from": "천안맛집",
+      "volume": 810,
+      "volumePc": 70,
+      "volumeMobile": 740,
+      "adComp": "중간",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안찜질방추천",
+      "from": "천안역",
+      "volume": 800,
+      "volumePc": 50,
+      "volumeMobile": 750,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "청수동",
+      "from": "청수동",
+      "volume": 790,
+      "volumePc": 200,
+      "volumeMobile": 590,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안풍세맛집",
+      "from": "천안맛집",
+      "volume": 790,
+      "volumePc": 60,
+      "volumeMobile": 730,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "힐스테이트천안",
+      "from": "천안역",
+      "volume": 760,
+      "volumePc": 140,
+      "volumeMobile": 620,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안호텔추천",
+      "from": "천안역",
+      "volume": 740,
+      "volumePc": 110,
+      "volumeMobile": 630,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안단체펜션",
+      "from": "천안역",
+      "volume": 740,
+      "volumePc": 150,
+      "volumeMobile": 590,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안물놀이장",
+      "from": "천안맛집",
+      "volume": 740,
+      "volumePc": 60,
+      "volumeMobile": 680,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안광덕산계곡",
+      "from": "천안맛집",
+      "volume": 740,
+      "volumePc": 60,
+      "volumeMobile": 680,
+      "adComp": "낮음",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안애견동반",
+      "from": "천안역",
+      "volume": 720,
+      "volumePc": 70,
+      "volumeMobile": 650,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안한우오마카세",
+      "from": "천안맛집",
+      "volume": 720,
+      "volumePc": 130,
+      "volumeMobile": 590,
+      "adComp": "중간",
+      "adDepth": 5
+    },
+    {
+      "keyword": "천안팬션",
+      "from": "천안맛집",
+      "volume": 720,
+      "volumePc": 130,
+      "volumeMobile": 590,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안바베큐",
+      "from": "천안맛집",
+      "volume": 710,
+      "volumePc": 100,
+      "volumeMobile": 610,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안캠핑",
+      "from": "천안맛집",
+      "volume": 710,
+      "volumePc": 100,
+      "volumeMobile": 610,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안코리아나이트",
+      "from": "천안역",
+      "volume": 700,
+      "volumePc": 40,
+      "volumeMobile": 660,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안아산숙소",
+      "from": "천안역",
+      "volume": 690,
+      "volumePc": 110,
+      "volumeMobile": 580,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안숙소추천",
+      "from": "천안역",
+      "volume": 690,
+      "volumePc": 100,
+      "volumeMobile": 590,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안상견례",
+      "from": "천안맛집",
+      "volume": 690,
+      "volumePc": 180,
+      "volumeMobile": 510,
+      "adComp": "중간",
+      "adDepth": 8
+    },
+    {
+      "keyword": "천안콩국수맛집",
+      "from": "천안맛집",
+      "volume": 690,
+      "volumePc": 50,
+      "volumeMobile": 640,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안맑은물사업소",
+      "from": "천안역",
+      "volume": 660,
+      "volumePc": 410,
+      "volumeMobile": 250,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안카라반",
+      "from": "천안맛집",
+      "volume": 660,
+      "volumePc": 90,
+      "volumeMobile": 570,
+      "adComp": "높음",
+      "adDepth": 9
+    },
+    {
+      "keyword": "천안두부맛집",
+      "from": "천안맛집",
+      "volume": 660,
+      "volumePc": 40,
+      "volumeMobile": 620,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안먹거리",
+      "from": "천안맛집",
+      "volume": 650,
+      "volumePc": 60,
+      "volumeMobile": 590,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안롤러장",
+      "from": "천안맛집",
+      "volume": 650,
+      "volumePc": 40,
+      "volumeMobile": 610,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안저녁맛집",
+      "from": "천안맛집",
+      "volume": 650,
+      "volumePc": 90,
+      "volumeMobile": 560,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안투썸플레이스",
+      "from": "천안역",
+      "volume": 640,
+      "volumePc": 50,
+      "volumeMobile": 590,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안아침식사",
+      "from": "천안맛집",
+      "volume": 640,
+      "volumePc": 40,
+      "volumeMobile": 600,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안애견펜션",
+      "from": "천안역",
+      "volume": 630,
+      "volumePc": 70,
+      "volumeMobile": 560,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안아구찜맛집",
+      "from": "천안맛집",
+      "volume": 630,
+      "volumePc": 40,
+      "volumeMobile": 590,
+      "adComp": "중간",
+      "adDepth": 6
+    },
+    {
+      "keyword": "천안스파",
+      "from": "천안맛집",
+      "volume": 620,
+      "volumePc": 70,
+      "volumeMobile": 550,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "소노벨청송스위트",
+      "from": "청수동",
+      "volume": 610,
+      "volumePc": 140,
+      "volumeMobile": 470,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안무인텔",
+      "from": "천안역",
+      "volume": 610,
+      "volumePc": 60,
+      "volumeMobile": 550,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안뼈해장국맛집",
+      "from": "천안역",
+      "volume": 610,
+      "volumePc": 50,
+      "volumeMobile": 560,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안근교드라이브",
+      "from": "천안맛집",
+      "volume": 610,
+      "volumePc": 80,
+      "volumeMobile": 530,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안24시맛집",
+      "from": "천안역",
+      "volume": 600,
+      "volumePc": 60,
+      "volumeMobile": 540,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안놀만한곳",
+      "from": "천안역",
+      "volume": 590,
+      "volumePc": 90,
+      "volumeMobile": 500,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안아파트시세",
+      "from": "천안역",
+      "volume": 580,
+      "volumePc": 110,
+      "volumeMobile": 470,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안문화센터",
+      "from": "천안맛집",
+      "volume": 580,
+      "volumePc": 80,
+      "volumeMobile": 500,
+      "adComp": "중간",
+      "adDepth": 6
+    },
+    {
+      "keyword": "천안고기무한리필",
+      "from": "천안맛집",
+      "volume": 570,
+      "volumePc": 50,
+      "volumeMobile": 520,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안실내놀거리",
+      "from": "천안맛집",
+      "volume": 570,
+      "volumePc": 50,
+      "volumeMobile": 520,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안이색데이트",
+      "from": "천안맛집",
+      "volume": 560,
+      "volumePc": 80,
+      "volumeMobile": 480,
+      "adComp": "중간",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안고기",
+      "from": "천안맛집",
+      "volume": 560,
+      "volumePc": 60,
+      "volumeMobile": 500,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안애견동반숙소",
+      "from": "천안맛집",
+      "volume": 540,
+      "volumePc": 80,
+      "volumeMobile": 460,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안청수동",
+      "from": "천안 청당동",
+      "volume": 540,
+      "volumePc": 160,
+      "volumeMobile": 380,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안분양",
+      "from": "천안역",
+      "volume": 530,
+      "volumePc": 150,
+      "volumeMobile": 380,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안데이트맛집",
+      "from": "천안맛집",
+      "volume": 530,
+      "volumePc": 100,
+      "volumeMobile": 430,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안CGV상영시간표",
+      "from": "천안역",
+      "volume": 520,
+      "volumePc": 30,
+      "volumeMobile": 490,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안셀프스튜디오",
+      "from": "천안맛집",
+      "volume": 520,
+      "volumePc": 40,
+      "volumeMobile": 480,
+      "adComp": "중간",
+      "adDepth": 5
+    },
+    {
+      "keyword": "천안미분양아파트",
+      "from": "천안역",
+      "volume": 510,
+      "volumePc": 140,
+      "volumeMobile": 370,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안체험",
+      "from": "천안맛집",
+      "volume": 510,
+      "volumePc": 90,
+      "volumeMobile": 420,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안봉명동",
+      "from": "천안 청당동",
+      "volume": 510,
+      "volumePc": 120,
+      "volumeMobile": 390,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안숙박",
+      "from": "천안역",
+      "volume": 500,
+      "volumePc": 150,
+      "volumeMobile": 350,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안회식장소",
+      "from": "천안역",
+      "volume": 500,
+      "volumePc": 190,
+      "volumeMobile": 310,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "북천안자이",
+      "from": "천안역",
+      "volume": 500,
+      "volumePc": 70,
+      "volumeMobile": 430,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안애견동반펜션",
+      "from": "천안맛집",
+      "volume": 500,
+      "volumePc": 80,
+      "volumeMobile": 420,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "동남구",
+      "from": "천안",
+      "volume": 490,
+      "volumePc": 120,
+      "volumeMobile": 370,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안경남아너스빌",
+      "from": "천안역",
+      "volume": 480,
+      "volumePc": 70,
+      "volumeMobile": 410,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안호캉스",
+      "from": "천안역",
+      "volume": 470,
+      "volumePc": 120,
+      "volumeMobile": 350,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안역트루엘",
+      "from": "천안역",
+      "volume": 460,
+      "volumePc": 100,
+      "volumeMobile": 360,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안아산호텔",
+      "from": "천안역",
+      "volume": 460,
+      "volumePc": 80,
+      "volumeMobile": 380,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안해물탕",
+      "from": "천안맛집",
+      "volume": 460,
+      "volumePc": 40,
+      "volumeMobile": 420,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안농업기술센터",
+      "from": "천안역",
+      "volume": 450,
+      "volumePc": 190,
+      "volumeMobile": 260,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안흑염소맛집",
+      "from": "천안맛집",
+      "volume": 450,
+      "volumePc": 50,
+      "volumeMobile": 400,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안로컬맛집",
+      "from": "천안맛집",
+      "volume": 450,
+      "volumePc": 90,
+      "volumeMobile": 360,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안공간대여",
+      "from": "천안역",
+      "volume": 430,
+      "volumePc": 80,
+      "volumeMobile": 350,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안아산역숙소",
+      "from": "천안역",
+      "volume": 420,
+      "volumePc": 120,
+      "volumeMobile": 300,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안아파트경매",
+      "from": "천안역",
+      "volume": 410,
+      "volumePc": 90,
+      "volumeMobile": 320,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안아산역호텔",
+      "from": "천안역",
+      "volume": 400,
+      "volumePc": 120,
+      "volumeMobile": 280,
+      "adComp": "높음",
+      "adDepth": 9
+    },
+    {
+      "keyword": "천안시맛집",
+      "from": "천안맛집",
+      "volume": 400,
+      "volumePc": 70,
+      "volumeMobile": 330,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안가족외식",
+      "from": "천안맛집",
+      "volume": 400,
+      "volumePc": 40,
+      "volumeMobile": 360,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "소노벨회원권",
+      "from": "청수동",
+      "volume": 390,
+      "volumePc": 70,
+      "volumeMobile": 320,
+      "adComp": "높음",
+      "adDepth": 9
+    },
+    {
+      "keyword": "천안보쌈",
+      "from": "천안맛집",
+      "volume": 390,
+      "volumePc": 70,
+      "volumeMobile": 320,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안소규모돌잔치",
+      "from": "천안역",
+      "volume": 370,
+      "volumePc": 30,
+      "volumeMobile": 340,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "신부동데이트",
+      "from": "천안맛집",
+      "volume": 370,
+      "volumePc": 80,
+      "volumeMobile": 290,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안디저트카페",
+      "from": "천안맛집",
+      "volume": 370,
+      "volumePc": 40,
+      "volumeMobile": 330,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "E편한세상시티천안아산역",
+      "from": "천안역",
+      "volume": 360,
+      "volumePc": 130,
+      "volumeMobile": 230,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안회식",
+      "from": "천안맛집",
+      "volume": 360,
+      "volumePc": 170,
+      "volumeMobile": 190,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "이편한세상시티천안아산역",
+      "from": "천안역",
+      "volume": 350,
+      "volumePc": 100,
+      "volumeMobile": 250,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안상록리조트맛집",
+      "from": "천안맛집",
+      "volume": 350,
+      "volumePc": 60,
+      "volumeMobile": 290,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안렌탈스튜디오",
+      "from": "천안역",
+      "volume": 340,
+      "volumePc": 50,
+      "volumeMobile": 290,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안이색카페",
+      "from": "천안맛집",
+      "volume": 320,
+      "volumePc": 30,
+      "volumeMobile": 290,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안근교펜션",
+      "from": "천안맛집",
+      "volume": 320,
+      "volumePc": 70,
+      "volumeMobile": 250,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안스몰웨딩",
+      "from": "천안맛집",
+      "volume": 320,
+      "volumePc": 70,
+      "volumeMobile": 250,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안역경남아너스빌",
+      "from": "천안역",
+      "volume": 310,
+      "volumePc": 50,
+      "volumeMobile": 260,
+      "adComp": "낮음",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안돌사진",
+      "from": "천안맛집",
+      "volume": 310,
+      "volumePc": 40,
+      "volumeMobile": 270,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안신불당술집",
+      "from": "천안맛집",
+      "volume": 310,
+      "volumePc": 40,
+      "volumeMobile": 270,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안당일글램핑",
+      "from": "천안맛집",
+      "volume": 310,
+      "volumePc": 40,
+      "volumeMobile": 270,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안SDI",
+      "from": "천안역",
+      "volume": 300,
+      "volumePc": 120,
+      "volumeMobile": 180,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안뽕도리",
+      "from": "천안역",
+      "volume": 300,
+      "volumePc": 10,
+      "volumeMobile": 290,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안축협",
+      "from": "천안역",
+      "volume": 300,
+      "volumePc": 120,
+      "volumeMobile": 180,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안목천펜션",
+      "from": "천안맛집",
+      "volume": 300,
+      "volumePc": 70,
+      "volumeMobile": 230,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안놀곳",
+      "from": "천안맛집",
+      "volume": 300,
+      "volumePc": 30,
+      "volumeMobile": 270,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안셜록홈즈",
+      "from": "천안맛집",
+      "volume": 300,
+      "volumePc": 20,
+      "volumeMobile": 280,
+      "adComp": "낮음",
+      "adDepth": 2
+    },
+    {
+      "keyword": "소노벨천안올인클루시브",
+      "from": "천안맛집",
+      "volume": 300,
+      "volumePc": 50,
+      "volumeMobile": 250,
+      "adComp": "중간",
+      "adDepth": 5
+    },
+    {
+      "keyword": "천안스드메",
+      "from": "천안맛집",
+      "volume": 300,
+      "volumePc": 70,
+      "volumeMobile": 230,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안오피스텔매매",
+      "from": "천안역",
+      "volume": 290,
+      "volumePc": 40,
+      "volumeMobile": 250,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안소고기집",
+      "from": "천안맛집",
+      "volume": 290,
+      "volumePc": 60,
+      "volumeMobile": 230,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안일식집",
+      "from": "천안맛집",
+      "volume": 290,
+      "volumePc": 50,
+      "volumeMobile": 240,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안불당지웰푸르지오",
+      "from": "천안맛집",
+      "volume": 290,
+      "volumePc": 80,
+      "volumeMobile": 210,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안통정지구맛집",
+      "from": "천안맛집",
+      "volume": 290,
+      "volumePc": 30,
+      "volumeMobile": 260,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "소노벨청송패밀리",
+      "from": "청수동",
+      "volume": 280,
+      "volumePc": 80,
+      "volumeMobile": 200,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안두정동모텔",
+      "from": "천안역",
+      "volume": 280,
+      "volumePc": 50,
+      "volumeMobile": 230,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안분위기맛집",
+      "from": "천안맛집",
+      "volume": 280,
+      "volumePc": 50,
+      "volumeMobile": 230,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안단기임대",
+      "from": "천안역",
+      "volume": 270,
+      "volumePc": 60,
+      "volumeMobile": 210,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안단기월세",
+      "from": "천안역",
+      "volume": 270,
+      "volumePc": 40,
+      "volumeMobile": 230,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안민간임대",
+      "from": "천안역",
+      "volume": 270,
+      "volumePc": 90,
+      "volumeMobile": 180,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안꿈비채",
+      "from": "천안역",
+      "volume": 270,
+      "volumePc": 90,
+      "volumeMobile": 180,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "봉명동모텔",
+      "from": "천안역",
+      "volume": 270,
+      "volumePc": 30,
+      "volumeMobile": 240,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안웨딩",
+      "from": "천안맛집",
+      "volume": 270,
+      "volumePc": 70,
+      "volumeMobile": 200,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안트루엘",
+      "from": "천안역",
+      "volume": 260,
+      "volumePc": 50,
+      "volumeMobile": 210,
+      "adComp": "중간",
+      "adDepth": 6
+    },
+    {
+      "keyword": "천안신라스테이맛집",
+      "from": "천안맛집",
+      "volume": 260,
+      "volumePc": 30,
+      "volumeMobile": 230,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안역모텔",
+      "from": "천안역",
+      "volume": 250,
+      "volumePc": 30,
+      "volumeMobile": 220,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안만삭사진",
+      "from": "천안맛집",
+      "volume": 250,
+      "volumePc": 20,
+      "volumeMobile": 230,
+      "adComp": "중간",
+      "adDepth": 8
+    },
+    {
+      "keyword": "천안가족펜션",
+      "from": "천안맛집",
+      "volume": 250,
+      "volumePc": 40,
+      "volumeMobile": 210,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안아산브런치카페",
+      "from": "천안맛집",
+      "volume": 250,
+      "volumePc": 10,
+      "volumeMobile": 240,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안역GTX",
+      "from": "천안역",
+      "volume": 240,
+      "volumePc": 80,
+      "volumeMobile": 160,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안나들이",
+      "from": "천안맛집",
+      "volume": 240,
+      "volumePc": 30,
+      "volumeMobile": 210,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안아산역모텔",
+      "from": "천안역",
+      "volume": 230,
+      "volumePc": 40,
+      "volumeMobile": 190,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안계곡펜션",
+      "from": "천안맛집",
+      "volume": 230,
+      "volumePc": 50,
+      "volumeMobile": 180,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안제육볶음",
+      "from": "천안맛집",
+      "volume": 230,
+      "volumePc": 40,
+      "volumeMobile": 190,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안풀빌라펜션",
+      "from": "천안맛집",
+      "volume": 230,
+      "volumePc": 30,
+      "volumeMobile": 200,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안아산카페추천",
+      "from": "천안맛집",
+      "volume": 230,
+      "volumePc": 10,
+      "volumeMobile": 220,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "소노벨천안바베큐",
+      "from": "천안 소노벨",
+      "volume": 230,
+      "volumePc": 40,
+      "volumeMobile": 190,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안근교바다",
+      "from": "천안 소노벨",
+      "volume": 230,
+      "volumePc": 40,
+      "volumeMobile": 190,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안8경",
+      "from": "천안역",
+      "volume": 220,
+      "volumePc": 50,
+      "volumeMobile": 170,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안불당동모텔",
+      "from": "천안역",
+      "volume": 220,
+      "volumePc": 30,
+      "volumeMobile": 190,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안카페거리",
+      "from": "천안맛집",
+      "volume": 220,
+      "volumePc": 30,
+      "volumeMobile": 190,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안단체숙소",
+      "from": "천안맛집",
+      "volume": 220,
+      "volumePc": 50,
+      "volumeMobile": 170,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안웨딩촬영",
+      "from": "천안맛집",
+      "volume": 220,
+      "volumePc": 50,
+      "volumeMobile": 170,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안역오피스텔",
+      "from": "천안역",
+      "volume": 210,
+      "volumePc": 30,
+      "volumeMobile": 180,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "목천펜션",
+      "from": "천안맛집",
+      "volume": 210,
+      "volumePc": 40,
+      "volumeMobile": 170,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안소갈비맛집",
+      "from": "천안맛집",
+      "volume": 210,
+      "volumePc": 10,
+      "volumeMobile": 200,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안룸고기집",
+      "from": "천안맛집",
+      "volume": 210,
+      "volumePc": 40,
+      "volumeMobile": 170,
+      "adComp": "중간",
+      "adDepth": 6
+    },
+    {
+      "keyword": "천안역주변맛집",
+      "from": "천안맛집",
+      "volume": 210,
+      "volumePc": 20,
+      "volumeMobile": 190,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "소노벨천안패키지",
+      "from": "천안역",
+      "volume": 200,
+      "volumePc": 40,
+      "volumeMobile": 160,
+      "adComp": "높음",
+      "adDepth": 8
+    },
+    {
+      "keyword": "천안두정동호텔",
+      "from": "천안역",
+      "volume": 200,
+      "volumePc": 50,
+      "volumeMobile": 150,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안역호텔",
+      "from": "천안역",
+      "volume": 200,
+      "volumePc": 50,
+      "volumeMobile": 150,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안북면펜션",
+      "from": "천안맛집",
+      "volume": 200,
+      "volumePc": 20,
+      "volumeMobile": 180,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안광덕펜션",
+      "from": "천안맛집",
+      "volume": 200,
+      "volumePc": 20,
+      "volumeMobile": 180,
+      "adComp": "중간",
+      "adDepth": 4
+    },
+    {
+      "keyword": "천안점심추천",
+      "from": "천안맛집",
+      "volume": 200,
+      "volumePc": 40,
+      "volumeMobile": 160,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안트루엘시그니처",
+      "from": "천안역",
+      "volume": 190,
+      "volumePc": 50,
+      "volumeMobile": 140,
+      "adComp": "중간",
+      "adDepth": 4
+    },
+    {
+      "keyword": "힐스테이트천안역",
+      "from": "천안역",
+      "volume": 190,
+      "volumePc": 30,
+      "volumeMobile": 160,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안프로포즈",
+      "from": "천안맛집",
+      "volume": 190,
+      "volumePc": 40,
+      "volumeMobile": 150,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안가족모임",
+      "from": "천안맛집",
+      "volume": 190,
+      "volumePc": 30,
+      "volumeMobile": 160,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안방탈출추천",
+      "from": "천안맛집",
+      "volume": 190,
+      "volumePc": 20,
+      "volumeMobile": 170,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안축구센터맛집",
+      "from": "천안맛집",
+      "volume": 190,
+      "volumePc": 20,
+      "volumeMobile": 170,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안불당동오마카세",
+      "from": "천안맛집",
+      "volume": 190,
+      "volumePc": 30,
+      "volumeMobile": 160,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안소노벨올인클루시브",
+      "from": "천안 소노벨",
+      "volume": 190,
+      "volumePc": 30,
+      "volumeMobile": 160,
+      "adComp": "중간",
+      "adDepth": 4
+    },
+    {
+      "keyword": "천안IC맛집",
+      "from": "천안역",
+      "volume": 180,
+      "volumePc": 20,
+      "volumeMobile": 160,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안모텔추천",
+      "from": "천안역",
+      "volume": 180,
+      "volumePc": 10,
+      "volumeMobile": 170,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안역숙소",
+      "from": "천안역",
+      "volume": 180,
+      "volumePc": 40,
+      "volumeMobile": 140,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안롤러스케이트장",
+      "from": "천안맛집",
+      "volume": 180,
+      "volumePc": 10,
+      "volumeMobile": 170,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "청당동점심맛집",
+      "from": "천안맛집",
+      "volume": 180,
+      "volumePc": 40,
+      "volumeMobile": 140,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안쌍용동고기집",
+      "from": "천안맛집",
+      "volume": 180,
+      "volumePc": 20,
+      "volumeMobile": 160,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "독립기념관펜션",
+      "from": "천안맛집",
+      "volume": 180,
+      "volumePc": 30,
+      "volumeMobile": 150,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안S글램핑",
+      "from": "천안역",
+      "volume": 170,
+      "volumePc": 20,
+      "volumeMobile": 150,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안아산역주변맛집",
+      "from": "천안맛집",
+      "volume": 170,
+      "volumePc": 20,
+      "volumeMobile": 150,
+      "adComp": "중간",
+      "adDepth": 5
+    },
+    {
+      "keyword": "천안캠프닉",
+      "from": "천안맛집",
+      "volume": 170,
+      "volumePc": 30,
+      "volumeMobile": 140,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안대흥동",
+      "from": "천안8경",
+      "volume": 170,
+      "volumePc": 40,
+      "volumeMobile": 130,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안소노벨수영장",
+      "from": "천안 소노벨",
+      "volume": 170,
+      "volumePc": 20,
+      "volumeMobile": 150,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안비지니스호텔",
+      "from": "천안역",
+      "volume": 160,
+      "volumePc": 30,
+      "volumeMobile": 130,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안소노벨패키지",
+      "from": "천안역",
+      "volume": 160,
+      "volumePc": 20,
+      "volumeMobile": 140,
+      "adComp": "중간",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안근처펜션",
+      "from": "천안맛집",
+      "volume": 160,
+      "volumePc": 30,
+      "volumeMobile": 130,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "신부동파스타맛집",
+      "from": "천안맛집",
+      "volume": 160,
+      "volumePc": 10,
+      "volumeMobile": 150,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안한정식집",
+      "from": "천안맛집",
+      "volume": 160,
+      "volumePc": 30,
+      "volumeMobile": 130,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안아기사진",
+      "from": "천안맛집",
+      "volume": 160,
+      "volumePc": 60,
+      "volumeMobile": 100,
+      "adComp": "중간",
+      "adDepth": 8
+    },
+    {
+      "keyword": "천안아산역근처",
+      "from": "천안맛집",
+      "volume": 160,
+      "volumePc": 30,
+      "volumeMobile": 130,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안아산브런치",
+      "from": "천안맛집",
+      "volume": 160,
+      "volumePc": 10,
+      "volumeMobile": 150,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안스튜디오대여",
+      "from": "천안역",
+      "volume": 150,
+      "volumePc": 30,
+      "volumeMobile": 120,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안경남아너스빌어반하이츠",
+      "from": "천안역",
+      "volume": 150,
+      "volumePc": 10,
+      "volumeMobile": 140,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안가족숙소",
+      "from": "천안맛집",
+      "volume": 150,
+      "volumePc": 20,
+      "volumeMobile": 130,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안불당동삼겹살",
+      "from": "천안맛집",
+      "volume": 150,
+      "volumePc": 20,
+      "volumeMobile": 130,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안근처계곡",
+      "from": "천안맛집",
+      "volume": 150,
+      "volumePc": 20,
+      "volumeMobile": 130,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안백일사진",
+      "from": "천안맛집",
+      "volume": 150,
+      "volumePc": 10,
+      "volumeMobile": 140,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안역경남아너스빌어반하이츠",
+      "from": "천안역",
+      "volume": 140,
+      "volumePc": 50,
+      "volumeMobile": 90,
+      "adComp": "중간",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안장소대여",
+      "from": "천안역",
+      "volume": 140,
+      "volumePc": 30,
+      "volumeMobile": 110,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안역트루엘시그니처",
+      "from": "천안역",
+      "volume": 140,
+      "volumePc": 70,
+      "volumeMobile": 70,
+      "adComp": "중간",
+      "adDepth": 5
+    },
+    {
+      "keyword": "천안민박",
+      "from": "천안맛집",
+      "volume": 140,
+      "volumePc": 40,
+      "volumeMobile": 100,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안가족식사",
+      "from": "천안맛집",
+      "volume": 140,
+      "volumePc": 20,
+      "volumeMobile": 120,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안칠순잔치",
+      "from": "천안맛집",
+      "volume": 140,
+      "volumePc": 20,
+      "volumeMobile": 120,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안단기원룸",
+      "from": "천안역",
+      "volume": 130,
+      "volumePc": 30,
+      "volumeMobile": 100,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "청당동모텔",
+      "from": "천안역",
+      "volume": 130,
+      "volumePc": 10,
+      "volumeMobile": 120,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안PC텔",
+      "from": "천안역",
+      "volume": 130,
+      "volumePc": 20,
+      "volumeMobile": 110,
+      "adComp": "중간",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안신부동모텔",
+      "from": "천안역",
+      "volume": 130,
+      "volumePc": 20,
+      "volumeMobile": 110,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안터미널모텔",
+      "from": "천안역",
+      "volume": 130,
+      "volumePc": 10,
+      "volumeMobile": 120,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안단체식당",
+      "from": "천안맛집",
+      "volume": 130,
+      "volumePc": 50,
+      "volumeMobile": 80,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안생일맛집",
+      "from": "천안맛집",
+      "volume": 130,
+      "volumePc": 20,
+      "volumeMobile": 110,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안아산독채펜션",
+      "from": "천안맛집",
+      "volume": 130,
+      "volumePc": 20,
+      "volumeMobile": 110,
+      "adComp": "높음",
+      "adDepth": 9
+    },
+    {
+      "keyword": "천안파티룸대여",
+      "from": "천안맛집",
+      "volume": 130,
+      "volumePc": 20,
+      "volumeMobile": 110,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안상록회관",
+      "from": "천안 소노벨",
+      "volume": 130,
+      "volumePc": 30,
+      "volumeMobile": 100,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안맛집베스트",
+      "from": "천안역",
+      "volume": 120,
+      "volumePc": 10,
+      "volumeMobile": 110,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안모텔달방",
+      "from": "천안역",
+      "volume": 120,
+      "volumePc": 10,
+      "volumeMobile": 110,
+      "adComp": "중간",
+      "adDepth": 8
+    },
+    {
+      "keyword": "천안스파게티",
+      "from": "천안맛집",
+      "volume": 120,
+      "volumePc": 10,
+      "volumeMobile": 110,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안근처맛집",
+      "from": "천안맛집",
+      "volume": 120,
+      "volumePc": 10,
+      "volumeMobile": 110,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안신불당동맛집",
+      "from": "천안맛집",
+      "volume": 120,
+      "volumePc": 20,
+      "volumeMobile": 100,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안카라반캠핑장",
+      "from": "천안맛집",
+      "volume": 120,
+      "volumePc": 10,
+      "volumeMobile": 110,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안소노벨할인",
+      "from": "천안 소노벨",
+      "volume": 120,
+      "volumePc": 10,
+      "volumeMobile": 110,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안터미널호텔",
+      "from": "천안역",
+      "volume": 110,
+      "volumePc": 50,
+      "volumeMobile": 60,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안단체회식",
+      "from": "천안맛집",
+      "volume": 110,
+      "volumePc": 40,
+      "volumeMobile": 70,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안도자기체험",
+      "from": "천안맛집",
+      "volume": 110,
+      "volumePc": 10,
+      "volumeMobile": 100,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안광덕산펜션",
+      "from": "천안맛집",
+      "volume": 110,
+      "volumePc": 10,
+      "volumeMobile": 100,
+      "adComp": "중간",
+      "adDepth": 6
+    },
+    {
+      "keyword": "천안근교데이트",
+      "from": "천안맛집",
+      "volume": 110,
+      "volumePc": 20,
+      "volumeMobile": 90,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안바디프로필",
+      "from": "천안맛집",
+      "volume": 110,
+      "volumePc": 30,
+      "volumeMobile": 80,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안미싱",
+      "from": "천안맛집",
+      "volume": 110,
+      "volumePc": 10,
+      "volumeMobile": 100,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안시호텔",
+      "from": "천안역",
+      "volume": 100,
+      "volumePc": 20,
+      "volumeMobile": 80,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안이색모텔",
+      "from": "천안역",
+      "volume": 100,
+      "volumePc": 10,
+      "volumeMobile": 90,
+      "adComp": "중간",
+      "adDepth": 8
+    },
+    {
+      "keyword": "천안도자기",
+      "from": "천안맛집",
+      "volume": 100,
+      "volumePc": 10,
+      "volumeMobile": 90,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "소노벨천안할인",
+      "from": "천안 소노벨",
+      "volume": 100,
+      "volumePc": 10,
+      "volumeMobile": 90,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "소노벨청송스위트플러스",
+      "from": "청수동",
+      "volume": 90,
+      "volumePc": 30,
+      "volumeMobile": 60,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안레지던스",
+      "from": "천안역",
+      "volume": 90,
+      "volumePc": 10,
+      "volumeMobile": 80,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안꽃구경",
+      "from": "천안역",
+      "volume": 90,
+      "volumePc": 10,
+      "volumeMobile": 80,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안역더브리즈",
+      "from": "천안역",
+      "volume": 90,
+      "volumePc": 40,
+      "volumeMobile": 50,
+      "adComp": "중간",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안7080",
+      "from": "천안역",
+      "volume": 90,
+      "volumePc": 10,
+      "volumeMobile": 80,
+      "adComp": "낮음",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안HD조명",
+      "from": "천안역",
+      "volume": 90,
+      "volumePc": 10,
+      "volumeMobile": 80,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안역근처숙소",
+      "from": "천안역",
+      "volume": 90,
+      "volumePc": 20,
+      "volumeMobile": 70,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안백일잔치",
+      "from": "천안맛집",
+      "volume": 90,
+      "volumePc": 10,
+      "volumeMobile": 80,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안두정동삼겹살맛집",
+      "from": "천안맛집",
+      "volume": 90,
+      "volumePc": 10,
+      "volumeMobile": 80,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안근처",
+      "from": "천안맛집",
+      "volume": 90,
+      "volumePc": 10,
+      "volumeMobile": 80,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "청당동회식",
+      "from": "천안맛집",
+      "volume": 90,
+      "volumePc": 40,
+      "volumeMobile": 50,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안근교나들이",
+      "from": "천안맛집",
+      "volume": 90,
+      "volumePc": 10,
+      "volumeMobile": 80,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안독립기념관펜션",
+      "from": "천안맛집",
+      "volume": 90,
+      "volumePc": 10,
+      "volumeMobile": 80,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안시캠핑장",
+      "from": "천안맛집",
+      "volume": 90,
+      "volumePc": 20,
+      "volumeMobile": 70,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안리마인드웨딩",
+      "from": "천안맛집",
+      "volume": 90,
+      "volumePc": 20,
+      "volumeMobile": 70,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안아기스튜디오",
+      "from": "천안맛집",
+      "volume": 90,
+      "volumePc": 10,
+      "volumeMobile": 80,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안가까운바다",
+      "from": "천안 소노벨",
+      "volume": 90,
+      "volumePc": 10,
+      "volumeMobile": 80,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안생일파티",
+      "from": "천안역",
+      "volume": 80,
+      "volumePc": 10,
+      "volumeMobile": 70,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안아산역근처호텔",
+      "from": "천안역",
+      "volume": 80,
+      "volumePc": 10,
+      "volumeMobile": 70,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안역E편한세상",
+      "from": "천안역",
+      "volume": 80,
+      "volumePc": 20,
+      "volumeMobile": 60,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안투어",
+      "from": "천안역",
+      "volume": 80,
+      "volumePc": 10,
+      "volumeMobile": 70,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안대관",
+      "from": "천안맛집",
+      "volume": 80,
+      "volumePc": 40,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안칠순",
+      "from": "천안맛집",
+      "volume": 80,
+      "volumePc": 10,
+      "volumeMobile": 70,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안한상차림",
+      "from": "천안맛집",
+      "volume": 80,
+      "volumePc": 10,
+      "volumeMobile": 70,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안튀김맛집",
+      "from": "천안맛집",
+      "volume": 80,
+      "volumePc": 10,
+      "volumeMobile": 70,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안미태리",
+      "from": "천안맛집",
+      "volume": 80,
+      "volumePc": 10,
+      "volumeMobile": 70,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안워크샵",
+      "from": "천안맛집",
+      "volume": 80,
+      "volumePc": 40,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안모임",
+      "from": "천안맛집",
+      "volume": 80,
+      "volumePc": 10,
+      "volumeMobile": 70,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안모임장소",
+      "from": "천안역",
+      "volume": 70,
+      "volumePc": 10,
+      "volumeMobile": 60,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안실내스포츠",
+      "from": "천안맛집",
+      "volume": 70,
+      "volumePc": 10,
+      "volumeMobile": 60,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안가족호텔",
+      "from": "천안맛집",
+      "volume": 70,
+      "volumePc": 10,
+      "volumeMobile": 60,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안실내낚시",
+      "from": "천안맛집",
+      "volume": 70,
+      "volumePc": 10,
+      "volumeMobile": 60,
+      "adComp": "중간",
+      "adDepth": 4
+    },
+    {
+      "keyword": "천안펜션추천",
+      "from": "천안맛집",
+      "volume": 70,
+      "volumePc": 30,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안아산단체펜션",
+      "from": "천안맛집",
+      "volume": 70,
+      "volumePc": 20,
+      "volumeMobile": 50,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "소노벨변산예약",
+      "from": "청수동",
+      "volume": 60,
+      "volumePc": 20,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안스터디룸",
+      "from": "천안역",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "중간",
+      "adDepth": 8
+    },
+    {
+      "keyword": "천안시원룸",
+      "from": "천안역",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안아산역근처모텔",
+      "from": "천안역",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안짬뽕파크",
+      "from": "천안역",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "트루엘시그니처천안",
+      "from": "천안역",
+      "volume": 60,
+      "volumePc": 20,
+      "volumeMobile": 40,
+      "adComp": "중간",
+      "adDepth": 5
+    },
+    {
+      "keyword": "천안결혼기념일",
+      "from": "천안맛집",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안아산레스토랑",
+      "from": "천안맛집",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안아산스테이크",
+      "from": "천안맛집",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안파티",
+      "from": "천안맛집",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안대실",
+      "from": "천안맛집",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "중간",
+      "adDepth": 5
+    },
+    {
+      "keyword": "천안팔순잔치",
+      "from": "천안맛집",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안모임맛집",
+      "from": "천안맛집",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안아산공방",
+      "from": "천안맛집",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안점심맛집추천",
+      "from": "천안맛집",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "중간",
+      "adDepth": 4
+    },
+    {
+      "keyword": "천안프라이빗",
+      "from": "천안맛집",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안아산사진관",
+      "from": "천안맛집",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안커플사진",
+      "from": "천안맛집",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안100일사진",
+      "from": "천안맛집",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안돌상",
+      "from": "천안맛집",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안백일상",
+      "from": "천안맛집",
+      "volume": 60,
+      "volumePc": 10,
+      "volumeMobile": 50,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안시모텔",
+      "from": "천안역",
+      "volume": 50,
+      "volumePc": 10,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안아산아파트분양",
+      "from": "천안역",
+      "volume": 50,
+      "volumePc": 10,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안GDR",
+      "from": "천안역",
+      "volume": 50,
+      "volumePc": 10,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "독립기념관근처숙소",
+      "from": "천안역",
+      "volume": 50,
+      "volumePc": 10,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안빵집맛집",
+      "from": "천안역",
+      "volume": 50,
+      "volumePc": 10,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안테마모텔",
+      "from": "천안역",
+      "volume": 50,
+      "volumePc": 10,
+      "volumeMobile": 40,
+      "adComp": "중간",
+      "adDepth": 5
+    },
+    {
+      "keyword": "청수동모텔",
+      "from": "천안역",
+      "volume": 50,
+      "volumePc": 10,
+      "volumeMobile": 40,
+      "adComp": "중간",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안파비안에듀",
+      "from": "천안역",
+      "volume": 50,
+      "volumePc": 20,
+      "volumeMobile": 30,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안마스터키",
+      "from": "천안맛집",
+      "volume": 50,
+      "volumePc": 10,
+      "volumeMobile": 40,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안불당동고기맛집",
+      "from": "천안맛집",
+      "volume": 50,
+      "volumePc": 10,
+      "volumeMobile": 40,
+      "adComp": "중간",
+      "adDepth": 4
+    },
+    {
+      "keyword": "천안도예",
+      "from": "천안맛집",
+      "volume": 50,
+      "volumePc": 10,
+      "volumeMobile": 40,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안백석동소고기",
+      "from": "천안맛집",
+      "volume": 50,
+      "volumePc": 10,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안시펜션",
+      "from": "천안맛집",
+      "volume": 50,
+      "volumePc": 10,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안하늘과나무펜션",
+      "from": "천안맛집",
+      "volume": 50,
+      "volumePc": 10,
+      "volumeMobile": 40,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안족구장펜션",
+      "from": "천안맛집",
+      "volume": 50,
+      "volumePc": 20,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안아산파티룸",
+      "from": "천안맛집",
+      "volume": 50,
+      "volumePc": 10,
+      "volumeMobile": 40,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안아산카라반",
+      "from": "천안맛집",
+      "volume": 50,
+      "volumePc": 10,
+      "volumeMobile": 40,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안한달살기",
+      "from": "천안역",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안역파비안에듀",
+      "from": "천안역",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안서북구모텔",
+      "from": "천안역",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안아산모텔",
+      "from": "천안역",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안백석동모텔",
+      "from": "천안역",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안역근처모텔",
+      "from": "천안역",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안시임대아파트",
+      "from": "천안역",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안할로윈",
+      "from": "천안맛집",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안역근처호텔",
+      "from": "천안맛집",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안한식코스요리",
+      "from": "천안맛집",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안시한정식",
+      "from": "천안맛집",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안역고깃집",
+      "from": "천안맛집",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안소노벨근처펜션",
+      "from": "천안맛집",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "독립기념관근처펜션",
+      "from": "천안맛집",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안키즈파티룸",
+      "from": "천안맛집",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안강아지펜션",
+      "from": "천안맛집",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안우정사진",
+      "from": "천안맛집",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안가족사진관",
+      "from": "천안맛집",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안근교애견펜션",
+      "from": "천안맛집",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안도고스파",
+      "from": "천안 소노벨",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "중간",
+      "adDepth": 5
+    },
+    {
+      "keyword": "동남구신부동",
+      "from": "천안 천안여행",
+      "volume": 40,
+      "volumePc": 10,
+      "volumeMobile": 30,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안아산역분양",
+      "from": "천안역",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안장기숙박",
+      "from": "천안역",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안5단지시장",
+      "from": "천안역",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안모텔촌",
+      "from": "천안역",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안역세권아파트",
+      "from": "천안역",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안아산미분양",
+      "from": "천안역",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안PC모텔",
+      "from": "천안역",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "중간",
+      "adDepth": 5
+    },
+    {
+      "keyword": "신부동데이트코스",
+      "from": "천안맛집",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안롤러스케이트",
+      "from": "천안맛집",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안관광호텔",
+      "from": "천안맛집",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안인근펜션",
+      "from": "천안맛집",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안퓨전한정식",
+      "from": "천안맛집",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안환갑잔치",
+      "from": "천안맛집",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안커플데이트",
+      "from": "천안맛집",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안셀프바베큐",
+      "from": "천안맛집",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안셀프사진",
+      "from": "천안맛집",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안단체모임",
+      "from": "천안맛집",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안소노벨펜션",
+      "from": "천안맛집",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안독립기념관근처펜션",
+      "from": "천안맛집",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안프랑스자수",
+      "from": "천안맛집",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안사랑이야기",
+      "from": "천안맛집",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "소노벨천안실버스위트",
+      "from": "천안 소노벨",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "홍천소노벨A",
+      "from": "천안 소노벨",
+      "volume": 30,
+      "volumePc": 10,
+      "volumeMobile": 20,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안소노벨더함",
+      "from": "청수동",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "펜션천안",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "중간",
+      "adDepth": 5
+    },
+    {
+      "keyword": "천안히노끼탕",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안두정동숙박",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "중간",
+      "adDepth": 6
+    },
+    {
+      "keyword": "천안일성트루엘",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안송년회",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안역아파트분양",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안딸기체험",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안크리스마스축제",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안단기오피스텔",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안장소대관",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안역일성트루엘",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안연말모임",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안역숙박",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안단체숙박",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안시숙박",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안아산역숙박",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안숙박업소",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안단기투룸",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안원룸단기임대",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안게임모텔",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안역펜션",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안워크샵펜션",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안분양정보",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안역분양",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안역파비안",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안파비안",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안역민간임대",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안역경남아너스빌어반하이츠모델하우스",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안스파모텔",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 8
+    },
+    {
+      "keyword": "천안신축모텔",
+      "from": "천안역",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안크리스마스",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안세미나",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안가족모임장소",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안공간",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "신부동이색데이트",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "중간",
+      "adDepth": 1
+    },
+    {
+      "keyword": "천안이벤트룸",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안송년회장소",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안카페대관",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안환갑식사",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안가족모임맛집",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안연말회식",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안실내데이트코스",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안실내갈만한곳",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안이색놀거리",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안도자기원데이클래스",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안여름데이트",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안크리스마스데이트",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안아산단체회식",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안아산회식",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안아산회식장소",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안실내캠핑",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안엠티펜션",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안MT펜션",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "독립기념관주변펜션",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안MT장소",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안엠티",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "독립기념관숙박",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안MT",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 10
+    },
+    {
+      "keyword": "천안엠티장소",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 9
+    },
+    {
+      "keyword": "천안워크숍장소",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안야유회",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안워크샵장소",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안워크숍",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안주변펜션",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안대형파티룸",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안세미나룸",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안연회장",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안리마인드",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 7
+    },
+    {
+      "keyword": "천안크리스마스카페",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안더홍스튜디오",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안포시즌패밀리",
+      "from": "천안맛집",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안천안",
+      "from": "천안8경",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안천안숙소",
+      "from": "천안 소노벨",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안천안역",
+      "from": "천안 소노벨",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안천안터미널",
+      "from": "천안 소노벨",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안천안호텔",
+      "from": "천안 소노벨",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안소노벨스위트룸",
+      "from": "천안 소노벨",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "중간",
+      "adDepth": 4
+    },
+    {
+      "keyword": "천안대명리조트수영장",
+      "from": "천안 소노벨",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "천안소노벨실버스위트",
+      "from": "천안 소노벨",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "천안천안가볼만한곳",
+      "from": "천안 천안모텔",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안천안놀거리",
+      "from": "천안 천안모텔",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안천안맛집",
+      "from": "천안 천안모텔",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안천안모텔",
+      "from": "천안 천안모텔",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안천안카페",
+      "from": "천안 천안모텔",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "동남구대흥동",
+      "from": "천안 천안여행",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "동남구동남구",
+      "from": "천안 천안여행",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "동남구천안",
+      "from": "천안 천안여행",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "천안천안여행",
+      "from": "천안 천안여행",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "동남구독립기념관",
+      "from": "동남구 청당동",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "동남구목천",
+      "from": "동남구 청당동",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "중간",
+      "adDepth": 2
+    },
+    {
+      "keyword": "동남구봉명동",
+      "from": "동남구 청당동",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "동남구청당동",
+      "from": "동남구 청당동",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "동남구청수동",
+      "from": "동남구 청당동",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "동남구소노벨",
+      "from": "동남구 소노벨",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "동남구천안숙소",
+      "from": "동남구 소노벨",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "동남구천안역",
+      "from": "동남구 소노벨",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "동남구천안터미널",
+      "from": "동남구 소노벨",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "동남구천안호텔",
+      "from": "동남구 소노벨",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "동남구천안가볼만한곳",
+      "from": "동남구 천안모텔",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "동남구천안놀거리",
+      "from": "동남구 천안모텔",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "동남구천안맛집",
+      "from": "동남구 천안모텔",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "동남구천안모텔",
+      "from": "동남구 천안모텔",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "동남구천안카페",
+      "from": "동남구 천안모텔",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "동남구천안여행",
+      "from": "동남구 천안여행",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "서북구대흥동",
+      "from": "동남구 천안여행",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "서북구동남구",
+      "from": "동남구 천안여행",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "서북구신부동",
+      "from": "동남구 천안여행",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "높음",
+      "adDepth": 3
+    },
+    {
+      "keyword": "서북구천안",
+      "from": "동남구 천안여행",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "서북구독립기념관",
+      "from": "서북구 청당동",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "서북구목천",
+      "from": "서북구 청당동",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "서북구봉명동",
+      "from": "서북구 청당동",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "서북구청당동",
+      "from": "서북구 청당동",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "서북구청수동",
+      "from": "서북구 청당동",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "서북구소노벨",
+      "from": "서북구 소노벨",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "서북구천안숙소",
+      "from": "서북구 소노벨",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "서북구천안역",
+      "from": "서북구 소노벨",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "서북구천안터미널",
+      "from": "서북구 소노벨",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "서북구천안호텔",
+      "from": "서북구 소노벨",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "서북구천안가볼만한곳",
+      "from": "서북구 천안모텔",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "서북구천안놀거리",
+      "from": "서북구 천안모텔",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "서북구천안맛집",
+      "from": "서북구 천안모텔",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "서북구천안모텔",
+      "from": "서북구 천안모텔",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "서북구천안카페",
+      "from": "서북구 천안모텔",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    },
+    {
+      "keyword": "서북구천안여행",
+      "from": "서북구 천안여행",
+      "volume": 20,
+      "volumePc": 10,
+      "volumeMobile": 10,
+      "adComp": "낮음",
+      "adDepth": 0
+    }
+  ]
+}
