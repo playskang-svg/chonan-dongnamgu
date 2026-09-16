@@ -12,5 +12,7 @@
     "public/sitemap.xml",
     "public/travel.html"
   ],
-  "patch": "2026-09-15T09-28-29-181Z-002.patch"
+  "patch": "2026-09-15T09-28-29-181Z-002.patch",
+  "blocked": "발행 후 라이브 검증 실패로 되돌림 — 원인 확인 전까지 다시 꺼내지 않는다",
+  "blockedAt": "2026-09-16T04:54:09.575Z"
 }
