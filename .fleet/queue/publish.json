@@ -5,8 +5,8 @@
   "repo": "playskang-svg/chonan-dongnamgu",
   "type": "publish",
   "createdAt": "2026-09-10T21:30:04.475Z",
-  "updatedAt": "2026-09-16T21:59:02.258Z",
-  "createdBy": "actions/35155038018",
+  "updatedAt": "2026-09-17T21:59:17.072Z",
+  "createdBy": "actions/35279383194",
   "titles": [
     {
       "keyword": "천안나무향기",
@@ -662,6 +662,65 @@
     },
     {
       "collected_at": "2026-09-16T21:59:02.236Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안쌍용도서관",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-17T21:59:16.866Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "청당동롯데시네마",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-17T21:59:16.918Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안나무향기",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-17T21:59:16.966Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안소노벨조식",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-17T21:59:17.012Z",
       "site": "chonan",
       "domain": "chonan-dongnamgu.noluga.com",
       "keyword": "천안쌍용도서관",
