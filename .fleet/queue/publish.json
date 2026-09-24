@@ -5,8 +5,8 @@
   "repo": "playskang-svg/chonan-dongnamgu",
   "type": "publish",
   "createdAt": "2026-09-10T21:30:04.475Z",
-  "updatedAt": "2026-09-23T22:08:52.833Z",
-  "createdBy": "actions/35926371111",
+  "updatedAt": "2026-09-24T22:04:43.920Z",
+  "createdBy": "actions/36065044300",
   "titles": [
     {
       "keyword": "천안나무향기",
@@ -1053,6 +1053,33 @@
           "url": "https://www.cheonan.go.kr/tour.do"
         }
       ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-24T22:04:43.831Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안차량등록사업소",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-09-24T22:04:43.875Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "청당동롯데시네마",
+      "slug": null,
+      "internal": [],
+      "external": [],
       "affiliate": [],
       "coupang": []
     }
