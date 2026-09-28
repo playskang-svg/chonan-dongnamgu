@@ -3,15 +3,14 @@
   "label": "천안 동남구",
   "domain": "chonan-dongnamgu.noluga.com",
   "repo": "playskang-svg/chonan-dongnamgu",
-  "scannedAt": "2026-09-17T23:49:59.648Z",
+  "scannedAt": "2026-09-28T00:05:56.810Z",
   "pagesCrawled": 47,
   "sitemapUrls": 15,
   "externalChecked": 40,
   "summary": {
-    "medium": 2,
-    "low": 2
+    "medium": 2
   },
-  "occurrences": 84,
+  "occurrences": 82,
   "findings": [
     {
       "severity": "medium",
@@ -60,24 +59,6 @@
       "refs": 1,
       "text": "국가법령정보센터의 자동차등록령 원문",
       "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
-    },
-    {
-      "severity": "low",
-      "kind": "external-unreachable",
-      "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-vehicle-registration-office",
-      "href": "https://cheonan.go.kr/car.do",
-      "status": 0,
-      "error": "fetch failed",
-      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
-    },
-    {
-      "severity": "low",
-      "kind": "external-unreachable",
-      "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-kids-poolvilla",
-      "href": "https://www.cheonan.go.kr/tour.do",
-      "status": 0,
-      "error": "fetch failed",
-      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
     }
   ],
   "detail": {
