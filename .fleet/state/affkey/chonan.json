@@ -3,7 +3,7 @@
   "label": "천안 동남구",
   "domain": "chonan-dongnamgu.noluga.com",
   "repo": "playskang-svg/chonan-dongnamgu",
-  "updatedAt": "2026-09-28T23:48:02.765Z",
+  "updatedAt": "2026-09-29T22:53:19.412Z",
   "updatedBy": "actions",
   "networks": [
     "야놀자·여기어때 실시간 예약",
@@ -145,6 +145,13 @@
     },
     {
       "at": "2026-09-28T23:48:02.765Z",
+      "by": "actions",
+      "open": 0,
+      "new": 0,
+      "resolved": 0
+    },
+    {
+      "at": "2026-09-29T22:53:19.412Z",
       "by": "actions",
       "open": 0,
       "new": 0,
