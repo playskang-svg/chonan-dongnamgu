@@ -3,14 +3,14 @@
   "label": "천안 동남구",
   "domain": "chonan-dongnamgu.noluga.com",
   "repo": "playskang-svg/chonan-dongnamgu",
-  "scannedAt": "2026-09-30T00:51:20.906Z",
+  "scannedAt": "2026-10-01T00:55:09.049Z",
   "pagesCrawled": 47,
   "sitemapUrls": 15,
   "externalChecked": 40,
   "summary": {
-    "medium": 1
+    "medium": 2
   },
-  "occurrences": 81,
+  "occurrences": 82,
   "findings": [
     {
       "severity": "medium",
@@ -49,6 +49,16 @@
         }
       ],
       "note": "46쪽 81건에 같은 결함이 있다. 페이지마다 고칠 문제가 아니라 공통 컴포넌트·레이아웃 한 곳의 문제다."
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-vehicle-registration-office",
+      "href": "https://www.law.go.kr/lsInfoP.do?lsiSeq=190371",
+      "status": 404,
+      "refs": 1,
+      "text": "국가법령정보센터의 자동차등록령 원문",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     }
   ],
   "detail": {
