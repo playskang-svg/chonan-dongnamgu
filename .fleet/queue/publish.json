@@ -5,8 +5,8 @@
   "repo": "playskang-svg/chonan-dongnamgu",
   "type": "publish",
   "createdAt": "2026-10-08T23:42:23.471Z",
-  "updatedAt": "2026-10-10T22:18:08.330Z",
-  "createdBy": "actions/38090701884",
+  "updatedAt": "2026-10-11T22:44:37.550Z",
+  "createdBy": "actions/38181421247",
   "titles": [
     {
       "keyword": "청당동롯데시네마",
@@ -123,6 +123,19 @@
         "천안아산카페, 터미널 도보 5분 출장·가족 숙박 최적 조건",
         "천안아산카페, 신부동 먹자골목 vs 천안역 역세권 어디가 맞을까?",
         "천안아산카페, 금요일 현장 결제보다 3만원 아끼는 예약 요령"
+      ]
+    },
+    {
+      "keyword": "목천맛집",
+      "volume": 1220,
+      "grade": "1위가능",
+      "title": "목천맛집, 신부동 먹자골목 vs 천안역 역세권 어디가 맞을까?",
+      "hook": "위치 선택의 갈등 정면 해결",
+      "intent": "식사/유흥 위주 vs 기차 이동 편의 위주 비교",
+      "alternatives": [
+        "목천맛집, 3대 OTA 실시간 가격비교와 주차 편한 곳",
+        "목천맛집, 터미널 도보 5분 출장·가족 숙박 최적 조건",
+        "목천맛집, 금요일 현장 결제보다 3만원 아끼는 예약 요령"
       ]
     }
   ],
@@ -394,6 +407,81 @@
         {
           "name": "천안시 문화관광 공식 포털",
           "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-11T22:44:37.322Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안쌍용도서관",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-11T22:44:37.365Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안나무향기",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-11T22:44:37.407Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "소노벨청송조식",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-11T22:44:37.466Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안대명리조트",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-10-11T22:44:37.512Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "목천맛집",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "독립기념관 공식 사이트",
+          "url": "https://i815.or.kr"
         }
       ],
       "affiliate": [],
