@@ -4,8 +4,8 @@
   "domain": "chonan-dongnamgu.noluga.com",
   "repo": "playskang-svg/chonan-dongnamgu",
   "type": "linkfix",
-  "createdAt": "2026-10-18T23:47:26.832Z",
-  "createdBy": "actions/39177808582",
+  "createdAt": "2026-10-20T00:48:35.696Z",
+  "createdBy": "actions/39349566564",
   "fixable": 1,
   "instructions": "# 링크·구조 결함 수정 — 천안 동남구\n\n너는 GitHub Actions 안에서 무인으로 돌고 있다. 사람에게 물어볼 수 없다.\n\n## 규칙 — 이걸 어기면 사이트가 더 망가진다\n\n1. **아래 목록에 있는 결함만 고친다.** 다른 게 눈에 띄어도 손대지 않는다.\n2. **URL을 지어내지 않는다.** 대체 주소를 모르면 링크를 걷어내고 텍스트만 남긴다.\n3. 소스에서 고친다. 빌드 산출물(`dist/`, `build/`)은 건드리지 않는다 — 다음 빌드에 덮어써진다.\n4. 결함이 있는 URL 문자열을 `Grep` 으로 찾아 그 정의부를 고친다. 라우팅·메뉴 정의 파일이 대개 원인이다.\n5. 커밋하지 않는다. 배포하지 않는다.\n\n## 이 저장소\n\n- 먼저 읽을 문서: `CHEONAN_DONGNAMGU_ACCOMMODATION_GUIDE.md`\n- 사이트: https://chonan-dongnamgu.noluga.com\n\n## 고칠 것 (1건)\n\n### empty-href — 전역 (46쪽 81건)\n\n> **페이지를 하나씩 고치지 마라.** 같은 결함이 46쪽에 퍼져 있다는 것은\n> 레이아웃·헤더·푸터·공통 컴포넌트 **한 곳**이 원인이라는 뜻이다.\n> 그 한 곳을 찾아 고치면 81건이 한 번에 사라진다.\n\n`href=\"#\"` 또는 빈 href다. 실제 목적지를 찾아 넣는다. 목적지가 없으면 `<a>` 를 걷어내고 텍스트만 남긴다.\n\n문제가 되는 값 (`Grep` 으로 이걸 찾으면 공통 컴포넌트가 나온다):\n- `#`\n\n나타나는 곳 예시:\n- https://chonan-dongnamgu.noluga.com → `#`  **[메뉴]**\n- https://chonan-dongnamgu.noluga.com/about → `#`  **[메뉴]**\n- https://chonan-dongnamgu.noluga.com/privacy → `#`  **[메뉴]**\n- https://chonan-dongnamgu.noluga.com/food → `#`  **[메뉴]**\n\n---\n\n## 고치지 말 것 (1건 — 참고용)\n\n아래는 판단이 필요해 사람에게 남긴다. **건드리지 않는다.**\n\n- dead-external-link: 1건\n\n---\n\n작업이 끝나면 `git diff --stat` 으로 무엇을 바꿨는지 출력하고 끝낸다."
 }
