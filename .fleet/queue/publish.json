@@ -1,0 +1,200 @@
+{
+  "site": "chonan",
+  "label": "천안 동남구",
+  "domain": "chonan-dongnamgu.noluga.com",
+  "repo": "playskang-svg/chonan-dongnamgu",
+  "type": "publish",
+  "createdAt": "2026-11-12T01:22:38.564Z",
+  "updatedAt": "2026-11-12T01:22:38.564Z",
+  "createdBy": "actions/43133718492",
+  "titles": [
+    {
+      "keyword": "E편한세상시티천안아산역",
+      "volume": 1140,
+      "grade": "1위가능",
+      "title": "E편한세상시티천안아산역, 3대 OTA 실시간 가격비교와 주차 편한 곳",
+      "hook": "여기어때·야놀자·아고다 가격비교와 주차 걱정 해결",
+      "intent": "가격 거품 빼고 주차 스트레스 없는 숙소 선정",
+      "alternatives": [
+        "E편한세상시티천안아산역, 터미널 도보 5분 출장·가족 숙박 최적 조건",
+        "E편한세상시티천안아산역, 신부동 먹자골목 vs 천안역 역세권 어디가 맞을까?",
+        "E편한세상시티천안아산역, 금요일 현장 결제보다 3만원 아끼는 예약 요령"
+      ]
+    },
+    {
+      "keyword": "천안맛집추천",
+      "volume": 1290,
+      "grade": "1위가능",
+      "title": "천안맛집추천, 3대 OTA 실시간 가격비교와 주차 편한 곳",
+      "hook": "여기어때·야놀자·아고다 가격비교와 주차 걱정 해결",
+      "intent": "가격 거품 빼고 주차 스트레스 없는 숙소 선정",
+      "alternatives": [
+        "천안맛집추천, 터미널 도보 5분 출장·가족 숙박 최적 조건",
+        "천안맛집추천, 신부동 먹자골목 vs 천안역 역세권 어디가 맞을까?",
+        "천안맛집추천, 금요일 현장 결제보다 3만원 아끼는 예약 요령"
+      ]
+    },
+    {
+      "keyword": "천안역아파트",
+      "volume": 1390,
+      "grade": "1위가능",
+      "title": "천안역아파트, 3대 OTA 실시간 가격비교와 주차 편한 곳",
+      "hook": "여기어때·야놀자·아고다 가격비교와 주차 걱정 해결",
+      "intent": "가격 거품 빼고 주차 스트레스 없는 숙소 선정",
+      "alternatives": [
+        "천안역아파트, 터미널 도보 5분 출장·가족 숙박 최적 조건",
+        "천안역아파트, 신부동 먹자골목 vs 천안역 역세권 어디가 맞을까?",
+        "천안역아파트, 금요일 현장 결제보다 3만원 아끼는 예약 요령"
+      ]
+    },
+    {
+      "keyword": "천안파스타",
+      "volume": 1380,
+      "grade": "1위가능",
+      "title": "천안파스타, 신부동 먹자골목 vs 천안역 역세권 어디가 맞을까?",
+      "hook": "위치 선택의 갈등 정면 해결",
+      "intent": "식사/유흥 위주 vs 기차 이동 편의 위주 비교",
+      "alternatives": [
+        "천안파스타, 금요일 현장 결제보다 3만원 아끼는 예약 요령",
+        "천안파스타, 3대 OTA 실시간 가격비교와 주차 편한 곳",
+        "천안파스타, 터미널 도보 5분 출장·가족 숙박 최적 조건"
+      ]
+    },
+    {
+      "keyword": "천안맥도날드",
+      "volume": 1120,
+      "grade": "1위가능",
+      "title": "천안맥도날드, 3대 OTA 실시간 가격비교와 주차 편한 곳",
+      "hook": "여기어때·야놀자·아고다 가격비교와 주차 걱정 해결",
+      "intent": "가격 거품 빼고 주차 스트레스 없는 숙소 선정",
+      "alternatives": [
+        "천안맥도날드, 터미널 도보 5분 출장·가족 숙박 최적 조건",
+        "천안맥도날드, 신부동 먹자골목 vs 천안역 역세권 어디가 맞을까?",
+        "천안맥도날드, 금요일 현장 결제보다 3만원 아끼는 예약 요령"
+      ]
+    },
+    {
+      "keyword": "충남천안날씨",
+      "volume": 1480,
+      "grade": "상위가능",
+      "title": "충남천안날씨, 3대 OTA 실시간 가격비교와 주차 편한 곳",
+      "hook": "여기어때·야놀자·아고다 가격비교와 주차 걱정 해결",
+      "intent": "가격 거품 빼고 주차 스트레스 없는 숙소 선정",
+      "alternatives": [
+        "충남천안날씨, 터미널 도보 5분 출장·가족 숙박 최적 조건",
+        "충남천안날씨, 신부동 먹자골목 vs 천안역 역세권 어디가 맞을까?",
+        "충남천안날씨, 금요일 현장 결제보다 3만원 아끼는 예약 요령"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "collected_at": "2026-11-12T01:22:38.250Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "E편한세상시티천안아산역",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        },
+        {
+          "name": "코레일 레츠코레일 (KTX/SRT 천안아산역·천안역)",
+          "url": "https://www.letskorail.com"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-12T01:22:38.292Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안맛집추천",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-12T01:22:38.348Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안역아파트",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        },
+        {
+          "name": "코레일 레츠코레일 (KTX/SRT 천안아산역·천안역)",
+          "url": "https://www.letskorail.com"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-12T01:22:38.417Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안파스타",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-12T01:22:38.480Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안맥도날드",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-12T01:22:38.526Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "충남천안날씨",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "일본 기상청 (날씨·지진·태풍)",
+          "url": "https://www.jma.go.jp/jma/indexe.html"
+        },
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    }
+  ]
+}
