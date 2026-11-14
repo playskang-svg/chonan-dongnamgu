@@ -5,8 +5,8 @@
   "repo": "playskang-svg/chonan-dongnamgu",
   "type": "publish",
   "createdAt": "2026-11-12T01:22:38.564Z",
-  "updatedAt": "2026-11-14T00:16:01.845Z",
-  "createdBy": "actions/43532615865",
+  "updatedAt": "2026-11-14T22:55:07.088Z",
+  "createdBy": "actions/43650363347",
   "titles": [
     {
       "keyword": "E편한세상시티천안아산역",
@@ -136,6 +136,19 @@
         "천안대명리조트, 터미널 도보 5분 출장·가족 숙박 최적 조건",
         "천안대명리조트, 신부동 먹자골목 vs 천안역 역세권 어디가 맞을까?",
         "천안대명리조트, 금요일 현장 결제보다 3만원 아끼는 예약 요령"
+      ]
+    },
+    {
+      "keyword": "천안고깃집",
+      "volume": 1210,
+      "grade": "상위가능",
+      "title": "천안고깃집, 신부동 먹자골목 vs 천안역 역세권 어디가 맞을까?",
+      "hook": "위치 선택의 갈등 정면 해결",
+      "intent": "식사/유흥 위주 vs 기차 이동 편의 위주 비교",
+      "alternatives": [
+        "천안고깃집, 금요일 현장 결제보다 3만원 아끼는 예약 요령",
+        "천안고깃집, 3대 OTA 실시간 가격비교와 주차 편한 곳",
+        "천안고깃집, 터미널 도보 5분 출장·가족 숙박 최적 조건"
       ]
     }
   ],
@@ -425,6 +438,22 @@
       "site": "chonan",
       "domain": "chonan-dongnamgu.noluga.com",
       "keyword": "천안갈만한곳",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-14T22:55:07.044Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안고깃집",
       "slug": null,
       "internal": [],
       "external": [
