@@ -3,7 +3,7 @@
   "label": "천안 동남구",
   "domain": "chonan-dongnamgu.noluga.com",
   "repo": "playskang-svg/chonan-dongnamgu",
-  "scannedAt": "2026-11-18T03:10:50.115Z",
+  "scannedAt": "2026-11-19T02:51:48.792Z",
   "pagesCrawled": 15,
   "sitemapUrls": 15,
   "externalChecked": 0,
@@ -113,8 +113,8 @@
       "severity": "high",
       "kind": "page-dead",
       "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-accommodations-guide",
-      "status": 404,
-      "error": null,
+      "status": 0,
+      "error": "fetch failed",
       "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
     },
     {
