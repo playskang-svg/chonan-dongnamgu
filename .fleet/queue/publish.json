@@ -5,8 +5,8 @@
   "repo": "playskang-svg/chonan-dongnamgu",
   "type": "publish",
   "createdAt": "2026-11-17T02:22:45.152Z",
-  "updatedAt": "2026-11-18T01:32:49.710Z",
-  "createdBy": "actions/44216213694",
+  "updatedAt": "2026-11-19T01:01:24.014Z",
+  "createdBy": "actions/44433247977",
   "titles": [
     {
       "keyword": "천안역아파트",
@@ -110,6 +110,19 @@
         "천안고깃집, 금요일 현장 결제보다 3만원 아끼는 예약 요령",
         "천안고깃집, 3대 OTA 실시간 가격비교와 주차 편한 곳",
         "천안고깃집, 터미널 도보 5분 출장·가족 숙박 최적 조건"
+      ]
+    },
+    {
+      "keyword": "소노벨청송조식",
+      "volume": 1480,
+      "grade": "1위가능",
+      "title": "소노벨청송조식, 3대 OTA 실시간 가격비교와 주차 편한 곳",
+      "hook": "여기어때·야놀자·아고다 가격비교와 주차 걱정 해결",
+      "intent": "가격 거품 빼고 주차 스트레스 없는 숙소 선정",
+      "alternatives": [
+        "소노벨청송조식, 터미널 도보 5분 출장·가족 숙박 최적 조건",
+        "소노벨청송조식, 신부동 먹자골목 vs 천안역 역세권 어디가 맞을까?",
+        "소노벨청송조식, 금요일 현장 결제보다 3만원 아끼는 예약 요령"
       ]
     }
   ],
@@ -303,6 +316,101 @@
       "site": "chonan",
       "domain": "chonan-dongnamgu.noluga.com",
       "keyword": "천안펜타포트식당",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-19T01:01:23.800Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "소노벨청송조식",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-19T01:01:23.837Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안역아파트",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        },
+        {
+          "name": "코레일 레츠코레일 (KTX/SRT 천안아산역·천안역)",
+          "url": "https://www.letskorail.com"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-19T01:01:23.873Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안파스타",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-19T01:01:23.911Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안대명리조트",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-19T01:01:23.946Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안꽃비",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-11-19T01:01:23.981Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안고깃집",
       "slug": null,
       "internal": [],
       "external": [
