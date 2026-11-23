@@ -1,64 +1,64 @@
 {
   "site": "chonan",
   "domain": "chonan-dongnamgu.noluga.com",
-  "checkedAt": "2026-11-18T01:30:42.563Z",
+  "checkedAt": "2026-11-23T00:00:55.025Z",
   "engine": "naver",
   "results": [
     {
       "keyword": "천안",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "동남구",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "신부동",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "대흥동",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "청당동",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "청수동",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "봉명동",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "목천",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "독립기념관",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "소노벨",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "천안역",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "천안터미널",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "천안숙소",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "천안호텔",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "천안모텔",
