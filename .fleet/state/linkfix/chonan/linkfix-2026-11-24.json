@@ -1,0 +1,237 @@
+{
+  "site": "chonan",
+  "label": "천안 동남구",
+  "domain": "chonan-dongnamgu.noluga.com",
+  "repo": "playskang-svg/chonan-dongnamgu",
+  "scannedAt": "2026-11-24T05:38:09.386Z",
+  "pagesCrawled": 15,
+  "sitemapUrls": 15,
+  "externalChecked": 0,
+  "summary": {
+    "high": 15,
+    "medium": 14
+  },
+  "occurrences": 29,
+  "findings": [
+    {
+      "severity": "high",
+      "kind": "page-dead",
+      "page": "https://chonan-dongnamgu.noluga.com",
+      "status": 404,
+      "error": null,
+      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+    },
+    {
+      "severity": "high",
+      "kind": "page-dead",
+      "page": "https://chonan-dongnamgu.noluga.com/about",
+      "status": 404,
+      "error": null,
+      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+    },
+    {
+      "severity": "high",
+      "kind": "page-dead",
+      "page": "https://chonan-dongnamgu.noluga.com/privacy",
+      "status": 404,
+      "error": null,
+      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+    },
+    {
+      "severity": "high",
+      "kind": "page-dead",
+      "page": "https://chonan-dongnamgu.noluga.com/stay",
+      "status": 404,
+      "error": null,
+      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+    },
+    {
+      "severity": "high",
+      "kind": "page-dead",
+      "page": "https://chonan-dongnamgu.noluga.com/food",
+      "status": 404,
+      "error": null,
+      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+    },
+    {
+      "severity": "high",
+      "kind": "page-dead",
+      "page": "https://chonan-dongnamgu.noluga.com/travel",
+      "status": 404,
+      "error": null,
+      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+    },
+    {
+      "severity": "high",
+      "kind": "page-dead",
+      "page": "https://chonan-dongnamgu.noluga.com/life",
+      "status": 404,
+      "error": null,
+      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+    },
+    {
+      "severity": "high",
+      "kind": "page-dead",
+      "page": "https://chonan-dongnamgu.noluga.com/dong",
+      "status": 404,
+      "error": null,
+      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+    },
+    {
+      "severity": "high",
+      "kind": "page-dead",
+      "page": "https://chonan-dongnamgu.noluga.com/events",
+      "status": 404,
+      "error": null,
+      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+    },
+    {
+      "severity": "high",
+      "kind": "page-dead",
+      "page": "https://chonan-dongnamgu.noluga.com/stories",
+      "status": 404,
+      "error": null,
+      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+    },
+    {
+      "severity": "high",
+      "kind": "page-dead",
+      "page": "https://chonan-dongnamgu.noluga.com/articles/sinbudong-cafe-street",
+      "status": 404,
+      "error": null,
+      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+    },
+    {
+      "severity": "high",
+      "kind": "page-dead",
+      "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-vehicle-registration-office",
+      "status": 404,
+      "error": null,
+      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+    },
+    {
+      "severity": "high",
+      "kind": "page-dead",
+      "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-accommodations-guide",
+      "status": 404,
+      "error": null,
+      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+    },
+    {
+      "severity": "high",
+      "kind": "page-dead",
+      "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-food-guide",
+      "status": 404,
+      "error": null,
+      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+    },
+    {
+      "severity": "high",
+      "kind": "page-dead",
+      "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-kids-poolvilla",
+      "status": 404,
+      "error": null,
+      "note": "사이트맵이나 내부 링크가 가리키는데 열리지 않는다"
+    },
+    {
+      "severity": "medium",
+      "kind": "orphan-page",
+      "page": "https://chonan-dongnamgu.noluga.com/about",
+      "note": "사이트맵에는 있으나 내부 링크가 하나도 없다. 크롤러가 도달하기 어렵다"
+    },
+    {
+      "severity": "medium",
+      "kind": "orphan-page",
+      "page": "https://chonan-dongnamgu.noluga.com/privacy",
+      "note": "사이트맵에는 있으나 내부 링크가 하나도 없다. 크롤러가 도달하기 어렵다"
+    },
+    {
+      "severity": "medium",
+      "kind": "orphan-page",
+      "page": "https://chonan-dongnamgu.noluga.com/stay",
+      "note": "사이트맵에는 있으나 내부 링크가 하나도 없다. 크롤러가 도달하기 어렵다"
+    },
+    {
+      "severity": "medium",
+      "kind": "orphan-page",
+      "page": "https://chonan-dongnamgu.noluga.com/food",
+      "note": "사이트맵에는 있으나 내부 링크가 하나도 없다. 크롤러가 도달하기 어렵다"
+    },
+    {
+      "severity": "medium",
+      "kind": "orphan-page",
+      "page": "https://chonan-dongnamgu.noluga.com/travel",
+      "note": "사이트맵에는 있으나 내부 링크가 하나도 없다. 크롤러가 도달하기 어렵다"
+    },
+    {
+      "severity": "medium",
+      "kind": "orphan-page",
+      "page": "https://chonan-dongnamgu.noluga.com/life",
+      "note": "사이트맵에는 있으나 내부 링크가 하나도 없다. 크롤러가 도달하기 어렵다"
+    },
+    {
+      "severity": "medium",
+      "kind": "orphan-page",
+      "page": "https://chonan-dongnamgu.noluga.com/dong",
+      "note": "사이트맵에는 있으나 내부 링크가 하나도 없다. 크롤러가 도달하기 어렵다"
+    },
+    {
+      "severity": "medium",
+      "kind": "orphan-page",
+      "page": "https://chonan-dongnamgu.noluga.com/events",
+      "note": "사이트맵에는 있으나 내부 링크가 하나도 없다. 크롤러가 도달하기 어렵다"
+    },
+    {
+      "severity": "medium",
+      "kind": "orphan-page",
+      "page": "https://chonan-dongnamgu.noluga.com/stories",
+      "note": "사이트맵에는 있으나 내부 링크가 하나도 없다. 크롤러가 도달하기 어렵다"
+    },
+    {
+      "severity": "medium",
+      "kind": "orphan-page",
+      "page": "https://chonan-dongnamgu.noluga.com/articles/sinbudong-cafe-street",
+      "note": "사이트맵에는 있으나 내부 링크가 하나도 없다. 크롤러가 도달하기 어렵다"
+    },
+    {
+      "severity": "medium",
+      "kind": "orphan-page",
+      "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-vehicle-registration-office",
+      "note": "사이트맵에는 있으나 내부 링크가 하나도 없다. 크롤러가 도달하기 어렵다"
+    },
+    {
+      "severity": "medium",
+      "kind": "orphan-page",
+      "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-accommodations-guide",
+      "note": "사이트맵에는 있으나 내부 링크가 하나도 없다. 크롤러가 도달하기 어렵다"
+    },
+    {
+      "severity": "medium",
+      "kind": "orphan-page",
+      "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-food-guide",
+      "note": "사이트맵에는 있으나 내부 링크가 하나도 없다. 크롤러가 도달하기 어렵다"
+    },
+    {
+      "severity": "medium",
+      "kind": "orphan-page",
+      "page": "https://chonan-dongnamgu.noluga.com/articles/cheonan-kids-poolvilla",
+      "note": "사이트맵에는 있으나 내부 링크가 하나도 없다. 크롤러가 도달하기 어렵다"
+    }
+  ],
+  "detail": {},
+  "autoFixable": [
+    "dead-anchor",
+    "empty-href",
+    "javascript-void",
+    "placeholder-url",
+    "http-to-https",
+    "double-slash"
+  ],
+  "reportOnly": [
+    "dead-external-link",
+    "external-unreachable",
+    "orphan-page",
+    "redirect-chain",
+    "noindex"
+  ]
+}
