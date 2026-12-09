@@ -1,32 +1,32 @@
 {
   "site": "chonan",
   "domain": "chonan-dongnamgu.noluga.com",
-  "checkedAt": "2026-11-20T01:04:29.560Z",
+  "checkedAt": "2026-12-09T04:02:06.737Z",
   "engine": "naver",
   "results": [
     {
       "keyword": "천안",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "동남구",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "신부동",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "대흥동",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "청당동",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "청수동",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "봉명동",
