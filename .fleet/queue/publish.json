@@ -5,8 +5,8 @@
   "repo": "playskang-svg/chonan-dongnamgu",
   "type": "publish",
   "createdAt": "2026-12-06T00:50:42.531Z",
-  "updatedAt": "2026-12-09T04:04:05.490Z",
-  "createdBy": "actions/48225222523",
+  "updatedAt": "2026-12-10T08:07:43.987Z",
+  "createdBy": "actions/48501215102",
   "titles": [
     {
       "keyword": "천안실내가볼만한곳",
@@ -149,6 +149,19 @@
         "천안아산역근처맛집, 터미널 도보 5분 출장·가족 숙박 최적 조건",
         "천안아산역근처맛집, 신부동 먹자골목 vs 천안역 역세권 어디가 맞을까?",
         "천안아산역근처맛집, 금요일 현장 결제보다 3만원 아끼는 예약 요령"
+      ]
+    },
+    {
+      "keyword": "천안스테이크",
+      "volume": 1350,
+      "grade": "1위가능",
+      "title": "천안스테이크, 3대 OTA 실시간 가격비교와 주차 편한 곳",
+      "hook": "여기어때·야놀자·아고다 가격비교와 주차 걱정 해결",
+      "intent": "가격 거품 빼고 주차 스트레스 없는 숙소 선정",
+      "alternatives": [
+        "천안스테이크, 터미널 도보 5분 출장·가족 숙박 최적 조건",
+        "천안스테이크, 신부동 먹자골목 vs 천안역 역세권 어디가 맞을까?",
+        "천안스테이크, 금요일 현장 결제보다 3만원 아끼는 예약 요령"
       ]
     }
   ],
@@ -493,6 +506,54 @@
       "site": "chonan",
       "domain": "chonan-dongnamgu.noluga.com",
       "keyword": "천안키즈펜션",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-10T08:07:43.851Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안400번버스",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-10T08:07:43.901Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안스테이크",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-10T08:07:43.948Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안대명리조트",
       "slug": null,
       "internal": [],
       "external": [
