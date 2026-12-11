@@ -5,8 +5,8 @@
   "repo": "playskang-svg/chonan-dongnamgu",
   "type": "publish",
   "createdAt": "2026-12-06T00:50:42.531Z",
-  "updatedAt": "2026-12-10T08:07:43.987Z",
-  "createdBy": "actions/48501215102",
+  "updatedAt": "2026-12-11T09:38:31.249Z",
+  "createdBy": "actions/48755507006",
   "titles": [
     {
       "keyword": "천안실내가볼만한곳",
@@ -554,6 +554,38 @@
       "site": "chonan",
       "domain": "chonan-dongnamgu.noluga.com",
       "keyword": "천안대명리조트",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-11T09:38:31.169Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안400번버스",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-11T09:38:31.211Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안스테이크",
       "slug": null,
       "internal": [],
       "external": [
