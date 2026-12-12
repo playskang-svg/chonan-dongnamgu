@@ -1,92 +1,92 @@
 {
   "site": "chonan",
   "domain": "chonan-dongnamgu.noluga.com",
-  "checkedAt": "2026-10-13T23:12:24.465Z",
+  "checkedAt": "2026-12-12T10:02:12.523Z",
   "engine": "naver",
   "results": [
     {
       "keyword": "천안",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "동남구",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "신부동",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "대흥동",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "청당동",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "청수동",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "봉명동",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "목천",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "독립기념관",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "소노벨",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "천안역",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "천안터미널",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "천안숙소",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "천안호텔",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "천안모텔",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "천안맛집",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "천안카페",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "천안가볼만한곳",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "천안놀거리",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "천안여행",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "천안8경",
-      "error": "HTTP 403"
+      "hit": false
     }
   ]
 }
