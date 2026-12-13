@@ -5,8 +5,8 @@
   "repo": "playskang-svg/chonan-dongnamgu",
   "type": "publish",
   "createdAt": "2026-12-06T00:50:42.531Z",
-  "updatedAt": "2026-12-12T10:04:13.309Z",
-  "createdBy": "actions/48960820898",
+  "updatedAt": "2026-12-13T07:55:57.230Z",
+  "createdBy": "actions/49084085755",
   "titles": [
     {
       "keyword": "천안실내가볼만한곳",
@@ -615,6 +615,38 @@
     },
     {
       "collected_at": "2026-12-12T10:04:13.279Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안스테이크",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-13T07:55:57.148Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안펜타포트식당",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-13T07:55:57.191Z",
       "site": "chonan",
       "domain": "chonan-dongnamgu.noluga.com",
       "keyword": "천안스테이크",
