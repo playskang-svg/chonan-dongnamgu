@@ -5,8 +5,8 @@
   "repo": "playskang-svg/chonan-dongnamgu",
   "type": "publish",
   "createdAt": "2026-12-06T00:50:42.531Z",
-  "updatedAt": "2026-12-14T08:33:21.249Z",
-  "createdBy": "actions/49244718074",
+  "updatedAt": "2026-12-15T14:37:03.746Z",
+  "createdBy": "actions/49564436050",
   "titles": [
     {
       "keyword": "천안실내가볼만한곳",
@@ -695,6 +695,22 @@
       "site": "chonan",
       "domain": "chonan-dongnamgu.noluga.com",
       "keyword": "천안스테이크",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-15T14:37:03.714Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안농수산물도매시장",
       "slug": null,
       "internal": [],
       "external": [
