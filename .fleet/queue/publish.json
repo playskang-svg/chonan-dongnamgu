@@ -5,8 +5,8 @@
   "repo": "playskang-svg/chonan-dongnamgu",
   "type": "publish",
   "createdAt": "2026-12-06T00:50:42.531Z",
-  "updatedAt": "2026-12-16T08:56:26.241Z",
-  "createdBy": "actions/49757839423",
+  "updatedAt": "2026-12-17T00:48:03.125Z",
+  "createdBy": "actions/49944233573",
   "titles": [
     {
       "keyword": "천안실내가볼만한곳",
@@ -175,6 +175,19 @@
         "천안농수산물도매시장, 터미널 도보 5분 출장·가족 숙박 최적 조건",
         "천안농수산물도매시장, 신부동 먹자골목 vs 천안역 역세권 어디가 맞을까?",
         "천안농수산물도매시장, 금요일 현장 결제보다 3만원 아끼는 예약 요령"
+      ]
+    },
+    {
+      "keyword": "천안CGV펜타포트",
+      "volume": 950,
+      "grade": "1위가능",
+      "title": "천안CGV펜타포트, 3대 OTA 실시간 가격비교와 주차 편한 곳",
+      "hook": "여기어때·야놀자·아고다 가격비교와 주차 걱정 해결",
+      "intent": "가격 거품 빼고 주차 스트레스 없는 숙소 선정",
+      "alternatives": [
+        "천안CGV펜타포트, 터미널 도보 5분 출장·가족 숙박 최적 조건",
+        "천안CGV펜타포트, 신부동 먹자골목 vs 천안역 역세권 어디가 맞을까?",
+        "천안CGV펜타포트, 금요일 현장 결제보다 3만원 아끼는 예약 요령"
       ]
     }
   ],
@@ -727,6 +740,22 @@
       "site": "chonan",
       "domain": "chonan-dongnamgu.noluga.com",
       "keyword": "천안농수산물도매시장",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "천안시 문화관광 공식 포털",
+          "url": "https://www.cheonan.go.kr/tour.do"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-17T00:48:03.090Z",
+      "site": "chonan",
+      "domain": "chonan-dongnamgu.noluga.com",
+      "keyword": "천안CGV펜타포트",
       "slug": null,
       "internal": [],
       "external": [
