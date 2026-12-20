@@ -1,0 +1,1066 @@
+{
+  "site": "chonan",
+  "scoredAt": "2026-12-20T22:11:43.322Z",
+  "rows": [
+    {
+      "keyword": "천안CGV펜타포트",
+      "from": "천안역",
+      "volume": 1380,
+      "volumePc": 150,
+      "volumeMobile": 1230,
+      "adComp": "중간",
+      "adDepth": 1,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "cgv.co.kr",
+          1
+        ],
+        [
+          "namu.wiki",
+          2
+        ],
+        [
+          "cnc.cacf.or.kr",
+          3
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 0,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "1위가능",
+      "why": "질의어를 정면으로 겨냥한 글이 없다 · 1위 전문사이트(cgv.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안실내가볼만한곳",
+      "from": "천안맛집",
+      "volume": 1040,
+      "volumePc": 110,
+      "volumeMobile": 930,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.chungnam.go.kr",
+          1
+        ],
+        [
+          "tour.chungnam.go.kr",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 0,
+      "ourRank": null,
+      "domainCount": 2,
+      "grade": "1위가능",
+      "why": "1위 관공서(www.chungnam.go.kr) — 신청 절차만 있고 비용·준비물·소요시간을 정리해주지 않는다. 실용 콘텐츠로 비집을 수 있다.",
+      "incumbent": "관공서"
+    },
+    {
+      "keyword": "천안400번버스",
+      "from": "천안역",
+      "volume": 1210,
+      "volumePc": 30,
+      "volumeMobile": 1180,
+      "adComp": "낮음",
+      "adDepth": 1,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "namu.wiki",
+          1
+        ],
+        [
+          "tagobus.com",
+          2
+        ],
+        [
+          "bustrain.kr",
+          2
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 3,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "1위가능",
+      "why": "1위 백과(namu.wiki) — 정의만 있고 실행 정보가 없다.",
+      "incumbent": "백과"
+    },
+    {
+      "keyword": "천안청수도서관",
+      "from": "천안역",
+      "volume": 1280,
+      "volumePc": 150,
+      "volumeMobile": 1130,
+      "adComp": "중간",
+      "adDepth": 1,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "libmate.cheonan.go.kr",
+          1
+        ],
+        [
+          "ko.wikipedia.org",
+          2
+        ],
+        [
+          "www.cheonan.go.kr",
+          3
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 3,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "1위가능",
+      "why": "1위 관공서(libmate.cheonan.go.kr) — 신청 절차만 있고 비용·준비물·소요시간을 정리해주지 않는다. 실용 콘텐츠로 비집을 수 있다.",
+      "incumbent": "관공서"
+    },
+    {
+      "keyword": "천안봉명동맛집",
+      "from": "천안맛집",
+      "volume": 950,
+      "volumePc": 110,
+      "volumeMobile": 840,
+      "adComp": "중간",
+      "adDepth": 5,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "call.cheonan.go.kr",
+          1
+        ],
+        [
+          "www.tripadvisor.co.kr",
+          4
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 3,
+      "ourRank": null,
+      "domainCount": 2,
+      "grade": "1위가능",
+      "why": "1위 관공서(call.cheonan.go.kr) — 신청 절차만 있고 비용·준비물·소요시간을 정리해주지 않는다. 실용 콘텐츠로 비집을 수 있다.",
+      "incumbent": "관공서"
+    },
+    {
+      "keyword": "천안오피스텔",
+      "from": "천안역",
+      "volume": 1490,
+      "volumePc": 300,
+      "volumeMobile": 1190,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.zigbang.com",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 0,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "1위가능",
+      "why": "질의어를 정면으로 겨냥한 글이 없다 · 1위 전문사이트(www.zigbang.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안맛집추천",
+      "from": "천안맛집",
+      "volume": 1150,
+      "volumePc": 160,
+      "volumeMobile": 990,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.siksinhot.com",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 0,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "1위가능",
+      "why": "질의어를 정면으로 겨냥한 글이 없다 · 1위 전문사이트(www.siksinhot.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안역아파트",
+      "from": "천안역",
+      "volume": 1130,
+      "volumePc": 150,
+      "volumeMobile": 980,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.zigbang.com",
+          1
+        ],
+        [
+          "namu.wiki",
+          4
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 0,
+      "ourRank": null,
+      "domainCount": 2,
+      "grade": "1위가능",
+      "why": "질의어를 정면으로 겨냥한 글이 없다 · 1위 전문사이트(www.zigbang.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안갈만한곳",
+      "from": "천안맛집",
+      "volume": 1010,
+      "volumePc": 120,
+      "volumeMobile": 890,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.tripadvisor.co.kr",
+          2
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 0,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "1위가능",
+      "why": "질의어를 정면으로 겨냥한 글이 없다 · 1위 전문사이트(www.tripadvisor.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안피양옥",
+      "from": "천안역",
+      "volume": 1220,
+      "volumePc": 210,
+      "volumeMobile": 1010,
+      "adComp": "낮음",
+      "adDepth": 0,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "tour.chungnam.go.kr",
+          1
+        ],
+        [
+          "korean.visitkorea.or.kr",
+          2
+        ],
+        [
+          "polle.com",
+          3
+        ],
+        [
+          "www.piyangokmall.co.kr",
+          4
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 2,
+      "ourRank": null,
+      "domainCount": 4,
+      "grade": "1위가능",
+      "why": "1위 관공서(tour.chungnam.go.kr) — 신청 절차만 있고 비용·준비물·소요시간을 정리해주지 않는다. 실용 콘텐츠로 비집을 수 있다.",
+      "incumbent": "관공서"
+    },
+    {
+      "keyword": "청당동카페",
+      "from": "천안맛집",
+      "volume": 990,
+      "volumePc": 80,
+      "volumeMobile": 910,
+      "adComp": "중간",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "tour.chungnam.go.kr",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 3,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "1위가능",
+      "why": "1위 관공서(tour.chungnam.go.kr) — 신청 절차만 있고 비용·준비물·소요시간을 정리해주지 않는다. 실용 콘텐츠로 비집을 수 있다.",
+      "incumbent": "관공서"
+    },
+    {
+      "keyword": "천안꽃비",
+      "from": "천안역",
+      "volume": 1480,
+      "volumePc": 250,
+      "volumeMobile": 1230,
+      "adComp": "높음",
+      "adDepth": 3,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "tour.chungnam.go.kr",
+          1
+        ],
+        [
+          "travel.rocketmap.kr",
+          1
+        ],
+        [
+          "korean.visitkorea.or.kr",
+          2
+        ],
+        [
+          "www.ktourmap.com",
+          3
+        ],
+        [
+          "campingfriend.co.kr",
+          4
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 0,
+      "ourRank": null,
+      "domainCount": 5,
+      "grade": "1위가능",
+      "why": "1위 관공서(tour.chungnam.go.kr) — 신청 절차만 있고 비용·준비물·소요시간을 정리해주지 않는다. 실용 콘텐츠로 비집을 수 있다.",
+      "incumbent": "관공서"
+    },
+    {
+      "keyword": "천안아산역근처맛집",
+      "from": "천안맛집",
+      "volume": 1040,
+      "volumePc": 150,
+      "volumeMobile": 890,
+      "adComp": "중간",
+      "adDepth": 4,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.tripadvisor.co.kr",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 1,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "상위가능",
+      "why": "겨냥한 글 1건 · 1위 전문사이트(www.tripadvisor.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안코리아나이트",
+      "from": "천안역",
+      "volume": 1440,
+      "volumePc": 70,
+      "volumeMobile": 1370,
+      "adComp": "낮음",
+      "adDepth": 0,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.daangn.com",
+          1
+        ],
+        [
+          "rockpin.ai",
+          1
+        ],
+        [
+          "www.114.co.kr",
+          1
+        ],
+        [
+          "www.snname.com",
+          2
+        ],
+        [
+          "www.cinematheque.co.kr",
+          2
+        ],
+        [
+          "xn--hq1bk10a0wb12g.kr",
+          3
+        ],
+        [
+          "moneypin.biz",
+          3
+        ],
+        [
+          "disco.re",
+          4
+        ],
+        [
+          "localmap.co.kr",
+          5
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 2,
+      "ourRank": null,
+      "domainCount": 9,
+      "grade": "상위가능",
+      "why": "겨냥한 글 2건 · 1위 대형플랫폼(www.daangn.com)",
+      "incumbent": "대형플랫폼"
+    },
+    {
+      "keyword": "청수동맛집",
+      "from": "천안역",
+      "volume": 1470,
+      "volumePc": 250,
+      "volumeMobile": 1220,
+      "adComp": "높음",
+      "adDepth": 9,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.siksinhot.com",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 2,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "상위가능",
+      "why": "겨냥한 글 2건 · 1위 전문사이트(www.siksinhot.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안고깃집",
+      "from": "천안맛집",
+      "volume": 1190,
+      "volumePc": 150,
+      "volumeMobile": 1040,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.bluer.co.kr",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 1,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "상위가능",
+      "why": "겨냥한 글 1건 · 1위 전문사이트(www.bluer.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안족발",
+      "from": "천안맛집",
+      "volume": 980,
+      "volumePc": 120,
+      "volumeMobile": 860,
+      "adComp": "높음",
+      "adDepth": 3,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.bluer.co.kr",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 2,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "상위가능",
+      "why": "겨냥한 글 2건 · 1위 전문사이트(www.bluer.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안근교가볼만한곳",
+      "from": "천안맛집",
+      "volume": 1160,
+      "volumePc": 160,
+      "volumeMobile": 1000,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "todayall.co.kr",
+          1
+        ],
+        [
+          "view.nate.com",
+          3
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 5,
+      "ourRank": null,
+      "domainCount": 2,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 5건 · 1위 전문사이트(todayall.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안다온스튜디오",
+      "from": "천안맛집",
+      "volume": 1420,
+      "volumePc": 80,
+      "volumeMobile": 1340,
+      "adComp": "낮음",
+      "adDepth": 0,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "daonstudio.co.kr",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 14,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 14건 · 1위 전문사이트(daonstudio.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안키즈풀빌라",
+      "from": "천안맛집",
+      "volume": 1370,
+      "volumePc": 110,
+      "volumeMobile": 1260,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "xn--m01b77bd5fdub91a251boqd8tsdoi.com",
+          1
+        ],
+        [
+          "xn--vg1bl9g80blxh75kxvf8no4ph.com",
+          3
+        ],
+        [
+          "nol.yanolja.com",
+          5
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 3,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 3건 · 1위 전문사이트(xn--m01b77bd5fdub91a251boqd8tsdoi.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "소노벨천안조식",
+      "from": "천안 소노벨",
+      "volume": 1350,
+      "volumePc": 250,
+      "volumeMobile": 1100,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.sonohotelsresorts.com",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 3,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 3건 · 1위 전문사이트(www.sonohotelsresorts.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안대명리조트",
+      "from": "천안 소노벨",
+      "volume": 1320,
+      "volumePc": 250,
+      "volumeMobile": 1070,
+      "adComp": "중간",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.sonohotelsresorts.com",
+          1
+        ],
+        [
+          "www.tripadvisor.co.kr",
+          1
+        ],
+        [
+          "autoreserve.com",
+          2
+        ],
+        [
+          "namu.wiki",
+          3
+        ],
+        [
+          "www.stay1.co.kr",
+          3
+        ],
+        [
+          "www.agoda.com",
+          4
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 3,
+      "ourRank": null,
+      "domainCount": 6,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 3건 · 1위 전문사이트(www.sonohotelsresorts.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안소노벨조식",
+      "from": "천안 소노벨",
+      "volume": 1130,
+      "volumePc": 140,
+      "volumeMobile": 990,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.sonohotelsresorts.com",
+          4
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 6,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 6건 · 1위 전문사이트(www.sonohotelsresorts.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안한식맛집",
+      "from": "천안맛집",
+      "volume": 1370,
+      "volumePc": 130,
+      "volumeMobile": 1240,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.siksinhot.com",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 3,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 3건 · 1위 전문사이트(www.siksinhot.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안아산펜션",
+      "from": "천안맛집",
+      "volume": 1030,
+      "volumePc": 130,
+      "volumeMobile": 900,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.expedia.co.kr",
+          1
+        ],
+        [
+          "xn--hz2bi2l67eiogw2jinb.com",
+          2
+        ],
+        [
+          "www.teamblind.com",
+          3
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 5,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 5건 · 1위 전문사이트(www.expedia.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "소노벨리조트",
+      "from": "청수동",
+      "volume": 1020,
+      "volumePc": 260,
+      "volumeMobile": 760,
+      "adComp": "높음",
+      "adDepth": 9,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.sonohotelsresorts.com",
+          1
+        ],
+        [
+          "korean.visitkorea.or.kr",
+          2
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 3,
+      "ourRank": null,
+      "domainCount": 2,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 3건 · 1위 전문사이트(www.sonohotelsresorts.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안제일고",
+      "from": "천안역",
+      "volume": 1430,
+      "volumePc": 440,
+      "volumeMobile": 990,
+      "adComp": "낮음",
+      "adDepth": 0,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.cj.caehs.kr",
+          1
+        ],
+        [
+          "namu.wiki",
+          2
+        ],
+        [
+          "band.us",
+          3
+        ],
+        [
+          "weseb.com",
+          3
+        ],
+        [
+          "ko.wikipedia.org",
+          4
+        ],
+        [
+          "encykorea.aks.ac.kr",
+          5
+        ]
+      ],
+      "bigCount": 2,
+      "targeted": 19,
+      "ourRank": null,
+      "domainCount": 6,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 19건 · 1위 전문사이트(www.cj.caehs.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안광덕산",
+      "from": "천안맛집",
+      "volume": 1270,
+      "volumePc": 160,
+      "volumeMobile": 1110,
+      "adComp": "중간",
+      "adDepth": 2,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.cheonan.go.kr",
+          1
+        ],
+        [
+          "namu.wiki",
+          2
+        ],
+        [
+          "tour.chungnam.go.kr",
+          3
+        ],
+        [
+          "korean.visitkorea.or.kr",
+          4
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 12,
+      "ourRank": null,
+      "domainCount": 4,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 12건 · 1위 관공서(www.cheonan.go.kr)",
+      "incumbent": "관공서"
+    },
+    {
+      "keyword": "천안롤러장",
+      "from": "천안맛집",
+      "volume": 990,
+      "volumePc": 40,
+      "volumeMobile": 950,
+      "adComp": "중간",
+      "adDepth": 3,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.ktourmap.com",
+          3
+        ],
+        [
+          "korean.visitkorea.or.kr",
+          5
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 4,
+      "ourRank": null,
+      "domainCount": 2,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 4건 · 1위 전문사이트(www.ktourmap.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안모텔",
+      "from": "천안역",
+      "volume": 1340,
+      "volumePc": 230,
+      "volumeMobile": 1110,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "kr.trip.com",
+          1
+        ],
+        [
+          "www.expedia.co.kr",
+          2
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 7,
+      "ourRank": null,
+      "domainCount": 2,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 7건 · 1위 전문사이트(kr.trip.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천안한식",
+      "from": "천안맛집",
+      "volume": 950,
+      "volumePc": 80,
+      "volumeMobile": 870,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.siksinhot.com",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 3,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 3건 · 1위 전문사이트(www.siksinhot.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "목천",
+      "from": "청수동",
+      "volume": 1500,
+      "volumePc": 310,
+      "volumeMobile": 1190,
+      "adComp": "낮음",
+      "adDepth": 0,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "ko.wikipedia.org",
+          1
+        ],
+        [
+          "namu.wiki",
+          2
+        ],
+        [
+          "encykorea.aks.ac.kr",
+          3
+        ]
+      ],
+      "bigCount": 2,
+      "targeted": 12,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 12건 · 1위 백과(ko.wikipedia.org)",
+      "incumbent": "백과"
+    },
+    {
+      "keyword": "천안셀프사진관",
+      "from": "천안맛집",
+      "volume": 1470,
+      "volumePc": 170,
+      "volumeMobile": 1300,
+      "adComp": "중간",
+      "adDepth": 4,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 6,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "천안가족사진",
+      "from": "천안맛집",
+      "volume": 1420,
+      "volumePc": 350,
+      "volumeMobile": 1070,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 12,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "천안바베큐장",
+      "from": "천안맛집",
+      "volume": 1200,
+      "volumePc": 170,
+      "volumeMobile": 1030,
+      "adComp": "높음",
+      "adDepth": 9,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 8,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "천안아산카페",
+      "from": "천안맛집",
+      "volume": 1000,
+      "volumePc": 90,
+      "volumeMobile": 910,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 4,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "천안독채펜션",
+      "from": "천안맛집",
+      "volume": 910,
+      "volumePc": 170,
+      "volumeMobile": 740,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 8,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "천안공방",
+      "from": "천안맛집",
+      "volume": 1450,
+      "volumePc": 290,
+      "volumeMobile": 1160,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 1,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "천안밥집",
+      "from": "천안맛집",
+      "volume": 1270,
+      "volumePc": 90,
+      "volumeMobile": 1180,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 0,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "천안스파",
+      "from": "천안맛집",
+      "volume": 1050,
+      "volumePc": 150,
+      "volumeMobile": 900,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 1,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    }
+  ]
+}
